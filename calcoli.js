@@ -1244,6 +1244,7 @@ function ottieniNomeImmagineOmbra(valoreOmbra) {
 
 // Mappa diretta per i nomi delle ombre se i database non sono pronti
 const nomiOmbreDefault = {
+    0: "L'Angelo caduto (L'ombra del Liberatore)",
     1: "Il Ribelle (L'ombra del Guerriero)",
     2: "L'Orfano (L'ombra del Fanciullo)",
     3: "Lo Straniero (L'ombra del Giullare)",
