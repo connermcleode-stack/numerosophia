@@ -915,21 +915,17 @@ window.apriModalPersona = apriModalPersona;
 // ============================================================================
 let numQuintessenzaVal = 0;
 
-// Recupero valore da variabile globale, elemento DOM o calcolo (Destino + Persona)
-if (typeof numeroQuintessenza !== 'undefined' && numeroQuintessenza) {
-    numQuintessenzaVal = parseInt(numeroQuintessenza, 10);
-} else if (window.numeroQuintessenza) {
-    numQuintessenzaVal = parseInt(window.numeroQuintessenza, 10);
+if (window.numeroQuintessenza) {
+    numQuintessenzaVal = parseInt(String(window.numeroQuintessenza).split('/')[0], 10);
 } else if (document.getElementById('numQuintessenza') && document.getElementById('numQuintessenza').innerText) {
-    numQuintessenzaVal = parseInt(document.getElementById('numQuintessenza').innerText, 10);
+    numQuintessenzaVal = parseInt(document.getElementById('numQuintessenza').innerText.split('/')[0], 10);
 } else {
-    // Calcolo di riserva: Somma di Destino e Persona (Io)
-    const dVal = parseInt(window.numeroDestino || document.getElementById('numDestino')?.innerText || 0, 10);
-    const pVal = parseInt(window.numeroPersona || document.getElementById('numPersona')?.innerText || 0, 10);
-    if (dVal && pVal) {
-        let somma = dVal + pVal;
-        // Riduzione teosofica preservando Maestri e Karmici
-        while (somma > 9 && somma !== 11 && somma !== 22 && somma !== 33 && somma !== 44 && somma !== 13 && somma !== 14 && somma !== 16 && somma !== 19) {
+    const dVal = parseInt(String(window.numeroDestino || document.getElementById('numCammino')?.innerText || 0).split('/')[0], 10);
+    const ioVal = parseInt(String(window.numeroIo || document.getElementById('numEspressione')?.innerText || 0).split('/')[0], 10);
+    const protettiQ = [11, 22, 33, 44, 13, 14, 16, 19];
+    if (dVal && ioVal) {
+        let somma = dVal + ioVal;
+        while (somma > 9 && !protettiQ.includes(somma)) {
             somma = String(somma).split('').reduce((acc, digit) => acc + parseInt(digit, 10), 0);
         }
         numQuintessenzaVal = somma;
@@ -937,19 +933,17 @@ if (typeof numeroQuintessenza !== 'undefined' && numeroQuintessenza) {
 }
 
 if (numQuintessenzaVal && !isNaN(numQuintessenzaVal)) {
+    window.numeroQuintessenza = numQuintessenzaVal;
 
-    // 1. Aggiorna il numero nella card della Quintessenza
     if (document.getElementById('numQuintessenza')) {
-        document.getElementById('numQuintessenza').innerText = numQuintessenzaVal;
+        document.getElementById('numQuintessenza').innerText = typeof format === 'function' ? format(numQuintessenzaVal) : numQuintessenzaVal;
     }
 
-    // 2. Recupero sorgente dati dal ramo .quintessenza
-    const mappaQuintessenza = window.DESTINO_ANIMA?.quintessenza || 
+    const mappaQuintessenza = window.DESTINO_ANIMA?.quintessenza ||
                               (window.TESTI_PITAGORA || TESTI_PITAGORA)?.quintessenza;
 
     const datiQuintessenza = mappaQuintessenza ? (mappaQuintessenza[numQuintessenzaVal] || mappaQuintessenza[String(numQuintessenzaVal)]) : null;
 
-    // 3. Iniezione dell'anteprima cliccabile dentro descQuintessenza
     if (document.getElementById('descQuintessenza') && datiQuintessenza) {
         const nomeQuintessenza = datiQuintessenza.nome || "";
         const nomeFormattato = (nomeQuintessenza || '').replace(/\s*\(/, '<br>(');
@@ -1486,22 +1480,34 @@ if (typeof oGiov !== 'undefined' && typeof oMat !== 'undefined' && typeof oPrinc
         if (document.getElementById('bloccoData')) document.getElementById('bloccoData').style.display = 'none';
     }
 
-    // 4. Calcolo della Quintessenza
-    let quintessenza = "";
-    if (datiTesto.espressione && destino) {
-        const espStretta = riduciMonocifraStretta(datiTesto.espressione);
-        const destStretto = riduciMonocifraStretta(destino);
-        quintessenza = riduciNumero(espStretta + destStretto, true);
+  // 4. Calcolo della Quintessenza (preserva 11, 22, 33, 44 e karmici 13, 14, 16, 19)
+let quintessenza = "";
+if (datiTesto.espressione && destino) {
+    const ioNum = parseInt(String(datiTesto.espressione).split('/')[0], 10) || 0;
+    const destNum = parseInt(String(destino).split('/')[0], 10) || 0;
+    const protettiQ = [11, 22, 33, 44, 13, 14, 16, 19];
+    let q = ioNum + destNum;
+    while (q > 9 && !protettiQ.includes(q)) {
+        q = String(q).split('').reduce((acc, d) => acc + parseInt(d, 10), 0);
     }
+    quintessenza = q;
+    window.numeroQuintessenza = q;
+}
 
-    if (quintessenza) {
-        if (document.getElementById('numQuintessenza')) document.getElementById('numQuintessenza').innerText = format(quintessenza);
-        if (document.getElementById('descQuintessenza')) document.getElementById('descQuintessenza').innerHTML = compilaSchedaSicura(quintessenza);
-        if (document.getElementById('sezioneQuintessenza')) document.getElementById('sezioneQuintessenza').style.display = 'block';
-        testoCopiaGlobale += `Quintessenza: ${format(quintessenza)} (${estraiNomeArchetipo(quintessenza)})\n`;
-    } else {
-        if (document.getElementById('sezioneQuintessenza')) document.getElementById('sezioneQuintessenza').style.display = 'none';
+if (quintessenza) {
+    if (document.getElementById('numQuintessenza')) {
+        document.getElementById('numQuintessenza').innerText = format(quintessenza);
     }
+    if (document.getElementById('descQuintessenza')) {
+        document.getElementById('descQuintessenza').innerHTML = compilaSchedaSicura(quintessenza);
+    }
+    if (document.getElementById('sezioneQuintessenza')) {
+        document.getElementById('sezioneQuintessenza').style.display = 'block';
+    }
+    testoCopiaGlobale += `Quintessenza: ${format(quintessenza)} (${estraiNomeArchetipo(quintessenza)})\n`;
+} else if (document.getElementById('sezioneQuintessenza')) {
+    document.getElementById('sezioneQuintessenza').style.display = 'none';
+}
 
     // 5. SOPRANNOME / FIRMA ALTERNATIVA
     if (soprannome) {

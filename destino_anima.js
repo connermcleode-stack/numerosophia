@@ -572,9 +572,9 @@ anima: {
   carriera: "Guida spirituale o filosofica, ricerca d'avanguardia, counseling e discipline olistiche, invenzione tecnologica o artistica, psicologia profonda e contesti di innovazione ideativa."
 },
 22: {
-  nome: "Il Creatore (La Quintessenza del Architetto Cosmico)",
+  nome: "Il Creatore (La Quintessenza dell'Architetto Cosmico)",
   sottotitolo: "Integrazione della grande manifestazione, maestria di struttura, visione globale e concretezza",
-  introduzione: "Quando numero del Destino e numero dell'Io convergono nella Quintessenza 22, il punto d'equilibrio e di sintesi si trova nell'Archetipo del Creatore (o Mastro Costruttore). Questa frequenza unisce la grande intuizione spirituale con una capacità pratica fuori dal comune. La centratura si ottiene traducendo ideali elevati e progetti di vasta portata in strutture concrete capaci di portare beneficio a un'intera comunità o sistema.",
+  introduzione: "Quando numero del Destino e numero dell'Io convergono nella Quintessenza 22, il punto d'equilibrio e di sintesi si trova nell'Archetipo del Creatore. Questa frequenza unisce la grande intuizione spirituale con una capacità pratica fuori dal comune. La centratura si ottiene traducendo ideali elevati e progetti di vasta portata in strutture concrete capaci di portare beneficio a un'intera comunità o sistema.",
   opportunita: "Geniale visione sistemica, straordinaria efficienza realizzativa, talento nel combinare utopia e pragmatismo, e spiccata attitudine alla leadership su progetti complessi a lungo termine.",
   sfide: "Rischio di cadere in un perfezionismo patologico, sovraccarico di responsabilità, stress da controllo o scivolamento nelle ombre della rigidità del numero base 4 di fronte al timore del fallimento.",
   consigliPratici: "Fai un passo alla volta: applica la tua immensa visione ideale a tappe concrete e pratiche. Non caricare sulle tue sole spalle il peso dell'opera intera e impara a delegare con fiducia.",
