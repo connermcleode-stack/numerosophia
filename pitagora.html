@@ -19,7 +19,7 @@
         
         html, body {
             max-width: 100%;
-            overflow-x: hidden; /* Previene lo scorrimento orizzontale imprevisto */
+            overflow-x: hidden;
         }
 
         body { 
@@ -28,14 +28,12 @@
             color: #e0dbd1; 
             margin: 0; 
             padding: 20px 10px; 
-            
-            /* CENTRATURA PERFETTA VERTICALE E ORIZZONTALE */
             display: flex; 
             flex-direction: column;
             justify-content: center; 
             align-items: center;
             min-height: 100vh;
-            min-height: 100dvh; /* Ottimizzato per barre di navigazione mobile */
+            min-height: 100dvh;
         }
 
         body::before {
@@ -61,7 +59,6 @@
             border: 1px solid rgba(212, 175, 55, 0.25); 
         }
         
-        /* Titolo principale */
         h1 {
             font-family: 'Cinzel', serif; 
             font-weight: 400;
@@ -77,7 +74,6 @@
             word-wrap: break-word;
         }
         
-        /* Sottotitolo e distanziamento dal form */
         .subtitle {
             text-align: center !important;  
             font-family: 'Cormorant Garamond', 'Playfair Display', serif;
@@ -92,7 +88,6 @@
             color: #a69f95;
         }
 
-        /* Divisore Elegante con Rombo Centrale */
         .gold-divider {
             display: flex;
             align-items: center;
@@ -123,7 +118,6 @@
             flex-shrink: 0;
         }
 
-        /* ETICHETTE (LABEL) IN STILE CINZEL/DORATO */
         label { 
             font-family: 'Cinzel', serif;
             font-size: 11px;
@@ -137,7 +131,6 @@
             text-shadow: 0 1px 2px rgba(0,0,0,0.5);
         }
 
-        /* QUADRANTI E CAMPI DI INPUT ELEGANTI */
         input, textarea, .input-flessibile { 
             width: 100%; 
             padding: 12px 14px; 
@@ -155,7 +148,6 @@
             box-sizing: border-box;
         }
 
-        /* PLACEHOLDER DISCRETO ED ELEGANTE */
         input::placeholder, textarea::placeholder {
             color: rgba(224, 219, 209, 0.35);
             font-style: italic;
@@ -163,7 +155,6 @@
             font-size: 16px;
         }
 
-        /* STATO FOCUS CON GLOW DORATO */
         input:focus, textarea:focus, .input-flessibile:focus { 
             border-color: #d4af37 !important; 
             outline: none; 
@@ -184,20 +175,40 @@
         .btn-secondary { background: #14223a; color: #c4beb3; border: 1px solid rgba(212, 175, 55, 0.2); margin-top: 15px; }
         .btn-secondary:hover { background: #1c2f4f; color: #f5f2eb; }
         
-        /* RISULTATI E SEZIONE TITOLO (MODIFICATI PER RIDURRE LO SPAZIO) */
         .risultati { margin-top: 15px; border-top: 1px solid rgba(142, 115, 85, 0.2); padding-top: 15px; display: none; }
         .sezione-titolo { font-size: 18px; color: #d4af37; font-family: 'Cinzel', serif; border-bottom: 1px solid rgba(142, 115, 85, 0.3); padding-bottom: 6px; margin-top: 15px; margin-bottom: 15px; font-weight: 600; }
         
+        /* Righe orizzontali raggruppate per sezione */
         .grid-cards { 
-            display: grid; 
-            grid-template-columns: repeat(2, 1fr); 
-            gap: 15px; 
+            display: flex !important; 
+            flex-direction: column !important; 
+            gap: 10px !important; 
         } 
         
-        .card { background: #0f192b; border: 1px solid rgba(212, 175, 55, 0.2); padding: 18px; border-radius: 10px; border-left: 4px solid #8e7355; text-align: center !important; }
-        .card h3 { margin: 0 0 8px 0; font-size: 14px; color: #c4beb3; text-transform: uppercase; letter-spacing: 0.5px; }
-        .numero-evidenziato { font-size: 22px; font-weight: bold; color: #d4af37; margin-bottom: 5px; }
-        .archetipo-nome { font-weight: bold; color: #e8e3d9; font-size: 15px; display: block; margin-bottom: 5px; }
+        .card { 
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 12px !important;
+            background: #0f192b; 
+            border: 1px solid rgba(212, 175, 55, 0.2); 
+            border-left-width: 4px !important;
+            border-left-style: solid !important;
+            padding: 10px 14px !important; 
+            border-radius: 10px; 
+            text-align: left !important; 
+            cursor: pointer;
+            width: 100% !important;
+        }
+
+        .card > div:not(.card-header-flex) {
+            flex: 1 1 auto !important;
+            min-width: 0;
+            text-align: left !important;
+        }
+
+        .card h3 { margin: 0 0 4px 0; font-size: 12px; color: #c4beb3; text-transform: uppercase; letter-spacing: 0.5px; text-align: left !important; }
         .descrizione { font-size: 13.5px; color: #c4beb3; line-height: 1.5; }
         .ombra-testo { font-size: 13px; color: #8a94a6; margin-top: 6px; font-style: italic; }
         .btn-home { background: #14223a; color: #c4beb3; border: 1px solid rgba(212, 175, 55, 0.2); max-width: 200px; margin: 20px auto 0 auto; display: block; text-align: center; text-decoration: none; padding: 10px; border-radius: 8px; font-size: 14px; }
@@ -207,357 +218,498 @@
             to { transform: scale(1); opacity: 1; }
         }
 
-/* Layout flessibile per la riga superiore della card (Titolo + Numero) */
-.card-header-flex {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap; /* Permette il passaggio a capo se il titolo è lungo */
-    gap: 6px;
-    margin-bottom: 2px;
-    width: 100%;
-}
+        .card-header-flex {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            justify-content: center !important;
+            gap: 2px !important;
+            flex: 1 1 auto !important;
+            min-width: 0;
+            width: auto !important;
+            margin-bottom: 0 !important;
+        }
 
-/* Titolo della card: testo adattabile al contenitore */
-.card-header-flex h3 {
-    margin: 0;
-    font-size: 11.5px !important;
-    white-space: normal !important; /* Permette al testo di andare a capo se non entra */
-    text-align: center !important;
-    flex: 0 1 auto;
-    word-break: break-word;
-}
+        .card-header-flex h3 {
+            margin: 0 !important;
+            font-size: 12px !important;
+            white-space: normal !important;
+            text-align: left !important;
+            word-break: break-word;
+        }
 
-/* Numero evidenziato affiancato al titolo */
-.card-header-flex .numero-evidenziato {
-    font-size: 14px;
-    line-height: 1;
-    flex-shrink: 0;
-    margin-bottom: 0;
-}
+        .card-sottotitolo {
+            display: block !important;
+            width: 100% !important;
+            font-weight: 500;
+            font-size: 11px !important;
+            color: #a69f95 !important;
+            margin-top: 2px !important;
+            margin-bottom: 4px !important;
+            text-align: left !important;
+        }
 
-/* Sottotitolo età: sempre centrato sotto l'intestazione */
-.card-sottotitolo {
-    display: block !important;
-    width: 100% !important;
-    font-weight: 500;
-    font-size: 11px !important;
-    color: #a69f95 !important;
-    margin-top: 2px !important;
-    margin-bottom: 8px !important;
-    text-align: center !important;
-}
+        .anteprima-card,
+        .card .ns-level-container,
+        .card .card-cliccabile,
+        .card .scheda-preview {
+            text-align: left !important;
+            cursor: pointer;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: flex-start !important;
+            gap: 12px !important;
+            width: 100% !important;
+            padding: 4px 0 0 0 !important;
+        }
 
-/* --- STILI PER LE CARTE E ANTEPRIME GENERATE DA JS --- */
-.anteprima-card {
-    text-align: center !important;
-    cursor: pointer;
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-}
+        .card .carte-mini-container {
+            margin: 0 !important;
+            gap: 0 !important;
+            justify-content: flex-start !important;
+            flex-shrink: 0;
+        }
 
-.img-carta {
-    width: 75px; /* Dimensione carte nelle schede principali */
-    height: auto;
-    margin: 10px auto;
-    display: block;
-    border-radius: 6px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
-}
+        .img-carta,
+        .mini-carta-archetipo {
+            width: 46px !important;
+            min-width: 46px !important;
+            height: 68px !important;
+            object-fit: cover !important;
+            margin: 0 !important;
+            display: block !important;
+            border-radius: 5px;
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+            flex-shrink: 0;
+        }
 
-/* Uniforma tutti i titoli degli archetipi (panna, centrati, senza corsivo) */
-.anteprima-card .titolo-archetipo,
-.anteprima-card h4,
-.archetipo-nome {
-    color: #ebd197 !important;
-    font-style: normal !important;
-    font-weight: 600;
-    margin: 8px 0 4px 0 !important;
-    font-size: 15px !important;
-    text-align: center !important;
-    width: 100% !important;
-    display: block !important;
-}
+        .anteprima-card .titolo-archetipo,
+        .anteprima-card h4,
+        .archetipo-nome,
+        .card .info-responso {
+            color: #ebd197 !important;
+            font-style: normal !important;
+            font-weight: 600 !important;
+            margin: 0 0 2px 0 !important;
+            font-size: 13.5px !important;
+            text-align: left !important;
+            width: auto !important;
+            display: block !important;
+        }
 
-/* Gestione e centratura del sottotitolo tra parentesi */
-.anteprima-card .sottotitolo-archetipo {
-    display: block !important;
-    text-align: center !important;
-    color: #ebd197 !important;
-    font-weight: normal !important;
-    font-size: 0.9em !important;
-    margin-top: 3px !important;
-}
+        .anteprima-card .sottotitolo-archetipo {
+            display: block !important;
+            text-align: left !important;
+            color: #ebd197 !important;
+            font-weight: normal !important;
+            font-size: 0.9em !important;
+            margin-top: 2px !important;
+        }
 
-.anteprima-card .testo-clicca,
-p.testo-clicca {
-    font-size: 12px !important;
-    opacity: 0.6 !important;
-    margin-top: 4px !important;
-    color: #a69f95 !important;
-    text-align: center !important;
-    display: block !important;
-}
+        .anteprima-card .testo-clicca,
+        p.testo-clicca,
+        .card small {
+            font-size: 11px !important;
+            opacity: 0.7 !important;
+            margin-top: 3px !important;
+            color: #a69f95 !important;
+            text-align: left !important;
+            display: block !important;
+        }
 
-/* Limita la dimensione di qualsiasi carta/immagine all'interno dei popup/modali */
-#modaleApprofondimento img,
-.testo-segreto img,
-.modal-ciclo-esteso img {
-    max-width: 130px !important;
-    height: auto !important;
-    display: block;
-    margin: 10px auto;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
+        .card .numero-evidenziato {
+            order: 99;
+            margin-left: auto !important;
+            margin-bottom: 0 !important;
+            min-width: 42px;
+            height: 42px;
+            padding: 0 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            background: rgba(12, 49, 111, 0.55);
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            font-size: 16px !important;
+            font-weight: 700 !important;
+            line-height: 1;
+            flex-shrink: 0;
+        }
 
-/* Forzatura per tutte le scritte Archetipo dentro le card */
-.card .anteprima-card *, 
-.card div[id^="desc"] *,
-.card em, 
-.card b, 
-.card i {
-    color: #ebd197 !important;
-    font-style: normal !important;
-}
+        .card em, 
+        .card b, 
+        .card i {
+            color: #ebd197 !important;
+            font-style: normal !important;
+        }
 
-/* Forzatura centratura per le sezioni con span.info-responso (Anima, Persona, Destino, ecc.) */
-.card .info-responso,
-span.info-responso {
-    text-align: center !important;
-    width: 100% !important;
-    display: block !important;
-    margin: 8px auto 4px auto !important;
-}
+        #modaleApprofondimento img,
+        .testo-segreto img,
+        .modal-ciclo-esteso img {
+            max-width: 130px !important;
+            height: auto !important;
+            display: block;
+            margin: 10px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
 
-/* ============================================================================
-   STILE UNIFICATO MODELLO OMBRA PER TUTTI I POPUP
-   ============================================================================ */
+        /* ============================================================================
+           STILE UNIFICATO MODELLO OMBRA PER TUTTI I POPUP
+           ============================================================================ */
 
-/* 1. Titolo principale e sottotitolo nella testata della modale */
-#modaleTitolo,
-#modaleSottotitolo {
-    text-align: center !important;
-    color: #ebd197 !important;
-    width: 100% !important;
-}
+        #modaleTitolo,
+        #modaleSottotitolo {
+            text-align: center !important;
+            color: #ebd197 !important;
+            width: 100% !important;
+        }
 
-/* Sottotitolo della Quintessenza */
-.sottotitolo-quintessenza {
-    font-size: 14px;
-    font-weight: normal;
-    opacity: 0.85;
-    color: #ebd197 !important;
-    display: block;
-    text-align: center !important;
-}
+        .sottotitolo-quintessenza {
+            font-size: 14px;
+            font-weight: normal;
+            opacity: 0.85;
+            color: #ebd197 !important;
+            display: block;
+            text-align: center !important;
+        }
 
-/* 2. Contenitori principali delle schede */
-.scheda-ombra-container,
-.modal-ciclo-esteso,
-#modaleContenuto > div {
-    text-align: center !important;
-    width: 100%;
-}
+        .scheda-ombra-container,
+        .modal-ciclo-esteso,
+        #modaleContenuto > div {
+            text-align: center !important;
+            width: 100%;
+        }
 
-/* 3. Nome dell'Archetipo e tutti i titoli/sottotitoli interni */
-.archetipo-nome,
-#modaleContenuto h2,
-#modaleContenuto h3,
-#modaleContenuto h4,
-#modaleContenuto h5,
-#modaleContenuto div > h3,
-#modaleContenuto div > h4,
-#modaleContenuto strong {
-    display: block !important;
-    margin-bottom: 8px !important;
-    font-weight: bold !important;
-    color: #ebd197 !important;
-    text-align: center !important;
-    width: 100% !important;
-}
+        .archetipo-nome,
+        #modaleContenuto h2,
+        #modaleContenuto h3,
+        #modaleContenuto h4,
+        #modaleContenuto h5,
+        #modaleContenuto div > h3,
+        #modaleContenuto div > h4,
+        #modaleContenuto strong {
+            display: block !important;
+            margin-bottom: 8px !important;
+            font-weight: bold !important;
+            color: #ebd197 !important;
+            text-align: center !important;
+            width: 100% !important;
+        }
 
-/* 4. Box scuro interno (SFIDA PRINCIPALE / SIGNIFICATO / LEZIONI) */
-#modaleContenuto div[style*="background"],
-#modaleContenuto .box-sfida,
-#modaleContenuto .box-contenuto {
-    border-radius: 8px;
-    padding: 15px;
-    margin-top: 15px;
-    text-align: center !important;
-}
+        #modaleContenuto div[style*="background"],
+        #modaleContenuto .box-sfida,
+        #modaleContenuto .box-contenuto {
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+            text-align: center !important;
+        }
 
-/* 5. Centratura di tutti i testi, paragrafi ed elementi descrittivi */
-#modaleContenuto p,
-#modaleContenuto em,
-#modaleContenuto div {
-    text-align: center !important;
-    line-height: 1.6;
-}
+        #modaleContenuto p,
+        #modaleContenuto em,
+        #modaleContenuto div {
+            text-align: center !important;
+            line-height: 1.6;
+        }
 
-/* Styling box e titolo Karmico unificato */
-.box-karmico {
-    background: rgba(211, 84, 0, 0.08);
-    border: 1px solid #d35400;
-    padding: 12px;
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
+        .box-karmico {
+            background: rgba(211, 84, 0, 0.08);
+            border: 1px solid #d35400;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
 
-.titolo-karmico {
-    color: #ebd197 !important;
-    text-align: center !important;
-    margin-top: 0;
-    margin-bottom: 12px;
-    font-size: 0.95rem !important; /* Stessa dimensione Foto 8 */
-    font-weight: bold !important;
-    text-transform: none !important; /* Toglie il tutto MAIUSCOLO */
-}
+        .titolo-karmico {
+            color: #ebd197 !important;
+            text-align: center !important;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+            text-transform: none !important;
+        }
 
-/* --- GERARCHIA TESTI UNIFORMATA PER TUTTI I POPUP --- */
+        #modaleContenuto .archetipo-nome,
+        .titolo-karmico {
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+        }
 
-/* 1. Titolo dell'Archetipo sotto la carta */
-#modaleContenuto .archetipo-nome,
-.titolo-karmico {
-    font-size: 0.95rem !important; /* ~15px */
-    font-weight: bold !important;
-}
+        #modaleContenuto h4,
+        .box-karmico strong {
+            font-size: 0.85rem !important;
+            letter-spacing: 0.5px;
+        }
 
-/* 2. Titoli dei Box interni (es. DOTI, SIGNIFICATO, OMBRA) */
-#modaleContenuto h4,
-.box-karmico strong {
-    font-size: 0.85rem !important; /* ~13.5px */
-    letter-spacing: 0.5px;
-}
+        #modaleContenuto p,
+        #modaleContenuto div[style*="font-size"],
+        .box-karmico div {
+            font-size: 0.82rem !important;
+            line-height: 1.5 !important;
+        }
 
-/* 3. Testo descrittivo dentro i box */
-#modaleContenuto p,
-#modaleContenuto div[style*="font-size"],
-.box-karmico div {
-    font-size: 0.82rem !important; /* ~13px */
-    line-height: 1.5 !important;
-}
+        .archetipo-nome {
+            white-space: pre-line !important;
+        }
 
-/* --- FORZATURA A CAPO E SPAZIATURA PER LE PARENTESI --- */
+        .archetipo-nome .sottotitolo,
+        .archetipo-nome span {
+            display: block !important;
+            margin-top: 4px !important;
+            font-weight: normal !important;
+            font-size: 0.9em !important;
+        }
 
-/* Permette al tag <br> di funzionare correttamente dentro l'archetipo */
-.archetipo-nome {
-    white-space: pre-line !important;
-}
+        /* ============================================================================
+           STILE BOX INTRODUTTIVO PER LE 3 INFLUENZE FONDAMENTALI NEI POPUP
+           ============================================================================ */
 
-/* Se la parentesi è racchiusa in un tag span o ha una classe sottotitolo */
-.archetipo-nome .sottotitolo,
-.archetipo-nome span {
-    display: block !important;
-    margin-top: 4px !important;
-    font-weight: normal !important;
-    font-size: 0.9em !important;
-}
+        .box-intro-influenza {
+            background: #0f192b !important;
+            border: 1px solid rgba(22, 160, 133, 0.4) !important;
+            border-left: 4px solid #16a085 !important;
+            border-radius: 8px !important;
+            padding: 12px 15px !important;
+            margin: 10px auto 15px auto !important;
+            text-align: center !important;
+            width: 100% !important;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3) !important;
+            font-size: 0.82rem !important;
+            line-height: 1.5 !important;
+            color: #c4beb3 !important;
+        }
 
-/* BLOCCO ANTI-INVERSIONE PER IMMAGINI SU MOBILE */
-img, 
-.mini-carta-archetipo, 
-.carte-mini-container img, 
-.carte-popup-container img {
-    color-scheme: only light !important;
-    forced-color-adjust: none !important;
-    -webkit-filter: opacity(0.99) !important;
-    filter: opacity(0.99) !important;
-}
+        .box-intro-influenza strong {
+            display: block !important;
+            font-family: 'Cinzel', serif !important;
+            color: #ebd197 !important;
+            font-size: 0.88rem !important;
+            font-weight: 600 !important;
+            margin-bottom: 6px !important;
+            letter-spacing: 0.5px !important;
+            text-transform: uppercase !important;
+        }
 
-/* ============================================================================
-   STILE BOX INTRODUTTIVO PER LE 3 INFLUENZE FONDAMENTALI NEI POPUP
-   ============================================================================ */
+        /* ============================================================================
+           FIX DEFINITIVO STRABORDAMENTO MODALE / POPUP
+           ============================================================================ */
 
-.box-intro-influenza {
-    background: #0f192b !important;
-    border: 1px solid rgba(22, 160, 133, 0.4) !important;
-    border-left: 4px solid #16a085 !important;
-    border-radius: 8px !important;
-    padding: 12px 15px !important;
-    margin: 10px auto 15px auto !important;
-    text-align: center !important;
-    width: 100% !important;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3) !important;
-    font-size: 0.82rem !important; /* Allineato al testo dei box ~13px */
-    line-height: 1.5 !important;
-    color: #c4beb3 !important;
-}
+        #modaleApprofondimento,
+        #modaleApprofondimento *,
+        #modaleContenuto,
+        #modaleContenuto *,
+        #modaleContenuto div[style*="background"] {
+            box-sizing: border-box !important;
+            max-width: 100% !important;
+        }
 
-/* Titolo evidenziato dentro l'introduzione */
-.box-intro-influenza strong {
-    display: block !important;
-    font-family: 'Cinzel', serif !important;
-    color: #ebd197 !important;
-    font-size: 0.88rem !important;
-    font-weight: 600 !important;
-    margin-bottom: 6px !important;
-    letter-spacing: 0.5px !important;
-    text-transform: uppercase !important;
-}
+        #modaleApprofondimento .modal-content,
+        #modaleApprofondimento > div {
+            max-width: 90vw !important;
+            width: 600px !important;
+            padding: 20px 15px !important;
+            overflow-x: hidden !important;
+        }
 
-/* ============================================================================
-   CORREZIONE BOX CONTENUTI NELLA MODALE (PREVIENE LO STRABORDAMENTO)
-   ============================================================================ */
+        #modaleContenuto {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
 
-/* Forza il box-sizing corretto su tutti gli elementi e box interni alla modale */
-#modaleContenuto,
-#modaleContenuto *,
-#modaleContenuto div[style*="background"] {
-    box-sizing: border-box !important;
+        #modaleContenuto div[style*="background"],
+        #modaleContenuto .box-contenuto,
+        #modaleContenuto .box-karmico {
+            width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding: 12px 14px !important;
+        }
+
+        /* BLOCCO ANTI-INVERSIONE PER IMMAGINI SU MOBILE */
+        img, 
+        .mini-carta-archetipo, 
+        .carte-mini-container img, 
+        .carte-popup-container img {
+            color-scheme: only light !important;
+            forced-color-adjust: none !important;
+            -webkit-filter: opacity(0.99) !important;
+            filter: opacity(0.99) !important;
+        }
+/* Evita che la card o i suoi figli escano dai bordi su schermi stretti (320px-360px) */
+.card,
+.card > div,
+.card .anteprima-card,
+.card .card-header-flex {
+    min-width: 0 !important;
     max-width: 100% !important;
 }
 
-/* Regola specifica per i box con background dentro il contenuto modale */
-#modaleContenuto div[style*="background"] {
-    width: 100% !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    padding: 12px 14px !important;
+.card,
+.card > div,
+.card .anteprima-card,
+.card .card-header-flex,
+.card .card-body-destra,
+.card .img-carta,
+.card .titolo-archetipo {
+    pointer-events: auto !important;
 }
 
-/* ============================================================================
-   FIX DEFINITIVO STRABORDAMENTO MODALE / POPUP
-   ============================================================================ */
-
-/* 1. Blocca lo strabordamento dell'intero contenitore popup */
-#modaleApprofondimento,
-#modaleApprofondimento * {
-    box-sizing: border-box !important;
+.card {
+    overflow: hidden !important;
+    gap: 8px !important;
+    padding: 10px !important;
 }
 
-/* 2. Assicura che la finestra interna del popup gestisca correttamente il padding */
-#modaleApprofondimento .modal-content,
-#modaleApprofondimento > div {
-    max-width: 90vw !important;
-    width: 600px !important;
-    padding: 20px 15px !important; /* Ridotto il padding laterale interno */
-    overflow-x: hidden !important; /* Impedisce qualsiasi fuoriuscita orizzontale */
+/* Colonna sinistra: etichetta + numero in basso o a lato senza spaccare le parole */
+.card-header-flex {
+    flex: 0 0 74px !important;
+    width: 74px !important;
+    align-items: center !important;
+    text-align: center !important;
 }
 
-/* 3. Corregge tutti i box interni (Analisi Specifica, Profilo Archetipo, ecc.) */
-#modaleContenuto {
-    width: 100% !important;
+.card-header-flex h3,
+.card h3 {
+    font-size: 10.5px !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+.card .numero-evidenziato {
+    order: 0 !important;
+    margin: 6px auto 0 auto !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    font-size: 14px !important;
+}
+
+/* Blocco centrale + destra: carta, titolo archetipo e invito al clic sempre dentro la card */
+.card .anteprima-card {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
     padding: 0 !important;
+}
+
+.card .anteprima-card > div:last-child {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+.card .anteprima-card .titolo-archetipo,
+.card .anteprima-card h4,
+.archetipo-nome {
+    font-size: 12.5px !important;
+    line-height: 1.25 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+.card .anteprima-card .testo-clicca,
+p.testo-clicca {
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    max-width: 100% !important;
+}
+/* 1. Rimuove parentesi e dettagli lunghi nell'anteprima della card (restano nella modale) */
+.card .sottotitolo-archetipo,
+.card .anteprima-card .sottotitolo-archetipo {
+    display: none !important;
+}
+
+/* Riduce il font del titolo archetipo così "Il Sovrano" / "Il Liberatore" sta pulito su 1-2 righe */
+.card .anteprima-card .titolo-archetipo,
+.card .anteprima-card h4,
+.archetipo-nome {
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+    margin: 0 0 4px 0 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* 2. Colonna sinistra: etichetta pulita (es. ANIMA, PERSONA, IO) + cerchio numero */
+.card-header-flex {
+    flex: 0 0 68px !important;
+    width: 68px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 6px !important;
+}
+
+.card-header-flex h3,
+.card h3 {
+    font-size: 10px !important;
+    letter-spacing: 0.6px !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
     margin: 0 !important;
 }
 
-#modaleContenuto div {
-    max-width: 100% !important;
-    box-sizing: border-box !important;
+.card .numero-evidenziato {
+    order: 0 !important;
+    margin: 0 auto !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    font-size: 14px !important;
 }
 
-/* 4. Mantiene i box interni perfettamente allineati e contenuti */
-#modaleContenuto div[style*="background"],
-#modaleContenuto .box-contenuto,
-#modaleContenuto .box-karmico {
-    width: 100% !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    padding: 12px 12px !important; /* Padding contenuto */
+/* 3. Riga interna: carta a sinistra, testi a destra senza mai uscire dal bordo */
+.card {
+    overflow: hidden !important;
+    gap: 10px !important;
+    padding: 10px 12px !important;
+}
+
+.card,
+.card > div,
+.card .anteprima-card {
+    min-width: 0 !important;
+}
+
+.card .anteprima-card {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    width: auto !important;
+}
+
+.card .anteprima-card > div:last-child {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+}
+
+.card .anteprima-card .testo-clicca,
+p.testo-clicca {
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    max-width: 100% !important;
+    margin-top: 2px !important;
 }
 
         /* --- MEDIA QUERY PER DISPOSITIVI MOBILI (Fino a 768px) --- */
@@ -577,18 +729,25 @@ img,
                 padding: 20px 15px !important;
             }
 
-            /* Passa la griglia a colonna singola per smartphone e schermi stretti */
             .grid-cards, [class*="grid"] {
-                grid-template-columns: 1fr !important;
-                gap: 12px !important;
+                flex-direction: column !important;
+                gap: 10px !important;
             }
             
-            .card, .grid-cards div {
-                grid-column: span 1 !important;
+            .card {
+                flex-direction: row !important;
+                align-items: center !important;
+                justify-content: space-between !important;
                 width: 100% !important;
+                padding: 10px 12px !important;
             }
 
-            /* Modale per Mobile */
+            .card .anteprima-card {
+                flex-direction: row !important;
+                align-items: center !important;
+                justify-content: flex-start !important;
+            }
+
             #modaleApprofondimento {
                 padding: 10px !important; 
             }
@@ -617,6 +776,370 @@ img,
                 font-size: 14px !important;
             }
         }
+
+/* Evita che la card o i suoi figli escano dai bordi su schermi stretti (320px-360px) */
+.card,
+.card > div,
+.card .anteprima-card,
+.card .card-header-flex {
+    min-width: 0 !important;
+    max-width: 100% !important;
+}
+
+.card {
+    overflow: hidden !important;
+    gap: 8px !important;
+    padding: 10px !important;
+}
+
+/* Colonna sinistra: etichetta + numero in basso o a lato senza spaccare le parole */
+.card-header-flex {
+    flex: 0 0 74px !important;
+    width: 74px !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.card-header-flex h3,
+.card h3 {
+    font-size: 10.5px !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+.card .numero-evidenziato {
+    order: 0 !important;
+    margin: 6px auto 0 auto !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    font-size: 14px !important;
+}
+
+/* Blocco centrale + destra: carta, titolo archetipo e invito al clic sempre dentro la card */
+.card .anteprima-card {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 0 !important;
+}
+
+.card .anteprima-card > div:last-child {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+.card .anteprima-card .titolo-archetipo,
+.card .anteprima-card h4,
+.archetipo-nome {
+    font-size: 12.5px !important;
+    line-height: 1.25 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+.card .anteprima-card .testo-clicca,
+p.testo-clicca {
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    max-width: 100% !important;
+}
+/* 1. Rimuove parentesi e dettagli lunghi nell'anteprima della card (restano nella modale) */
+.card .sottotitolo-archetipo,
+.card .anteprima-card .sottotitolo-archetipo {
+    display: none !important;
+}
+
+/* Riduce il font del titolo archetipo così "Il Sovrano" / "Il Liberatore" sta pulito su 1-2 righe */
+.card .anteprima-card .titolo-archetipo,
+.card .anteprima-card h4,
+.archetipo-nome {
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+    margin: 0 0 4px 0 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* 2. Colonna sinistra: etichetta pulita (es. ANIMA, PERSONA, IO) + cerchio numero */
+.card-header-flex {
+    flex: 0 0 68px !important;
+    width: 68px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 6px !important;
+}
+
+.card-header-flex h3,
+.card h3 {
+    font-size: 10px !important;
+    letter-spacing: 0.6px !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    margin: 0 !important;
+}
+
+.card .numero-evidenziato {
+    order: 0 !important;
+    margin: 0 auto !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    font-size: 14px !important;
+}
+
+/* 3. Riga interna: carta a sinistra, testi a destra senza mai uscire dal bordo */
+.card {
+    overflow: hidden !important;
+    gap: 10px !important;
+    padding: 10px 12px !important;
+}
+
+.card,
+.card > div,
+.card .anteprima-card {
+    min-width: 0 !important;
+}
+
+.card .anteprima-card {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    width: auto !important;
+}
+
+.card .anteprima-card > div:last-child {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+}
+
+.card .anteprima-card .testo-clicca,
+p.testo-clicca {
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    max-width: 100% !important;
+    margin-top: 2px !important;
+}
+/* ============================================================================
+   LAYOUT ORIZZONTALE UNIFICATO PER TUTTE LE SEZIONI (STILE SCHEDE DI RIFERIMENTO)
+   ============================================================================ */
+.card {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px 14px !important;
+    overflow: hidden !important;
+}
+
+/* Colonna sinistra: etichetta sopra e cerchio numero sotto */
+.card-header-flex {
+    flex: 0 0 82px !important;
+    width: 82px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    text-align: center !important;
+    margin-bottom: 0 !important;
+}
+
+.card-header-flex h3,
+.card h3 {
+    margin: 0 !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    text-align: center !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+.card .numero-evidenziato {
+    order: 1 !important;
+    margin: 0 auto !important;
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    border-radius: 50% !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    background: rgba(12, 49, 111, 0.55) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    flex-shrink: 0 !important;
+}
+
+/* Blocco centrale + destra: carta a sinistra, testi impilati a destra */
+.card .card-body-destra {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 4px !important;
+}
+
+.card .anteprima-card,
+.card .scheda-preview,
+.card .ns-level-container,
+.card .card-cliccabile {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+    cursor: pointer !important;
+}
+
+.card .carte-mini-container {
+    margin: 0 !important;
+    gap: 0 !important;
+    justify-content: flex-start !important;
+    flex-shrink: 0 !important;
+}
+
+.card .img-carta,
+.card .mini-carta-archetipo {
+    width: 48px !important;
+    min-width: 48px !important;
+    height: 72px !important;
+    object-fit: cover !important;
+    border-radius: 6px !important;
+    border: 1px solid rgba(212, 175, 55, 0.35) !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45) !important;
+    flex-shrink: 0 !important;
+}
+
+.card .card-testi-col,
+.card .anteprima-card > div:not(.testo-segreto):not(.carte-mini-container),
+.card .scheda-preview > div:not(.testo-segreto) {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+}
+
+.card .titolo-archetipo,
+.card .archetipo-nome,
+.card .info-responso,
+.card .anteprima-card h4 {
+    color: #ebd197 !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    text-align: left !important;
+    width: 100% !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Sottotitolo / età / impronta sotto il nome dell'archetipo */
+.card .card-sottotitolo,
+.card .sottotitolo-archetipo {
+    display: block !important;
+    width: 100% !important;
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.25 !important;
+    color: #a69f95 !important;
+    text-align: left !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Nasconde eventuali inviti al clic residui nell'anteprima */
+.card .testo-clicca,
+p.testo-clicca {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    .card {
+        gap: 8px !important;
+        padding: 10px !important;
+    }
+
+    .card-header-flex {
+        flex: 0 0 68px !important;
+        width: 68px !important;
+        gap: 6px !important;
+    }
+
+    .card-header-flex h3,
+    .card h3 {
+        font-size: 10px !important;
+    }
+
+    .card .numero-evidenziato {
+        width: 34px !important;
+        height: 34px !important;
+        min-width: 34px !important;
+        font-size: 14px !important;
+    }
+
+    .card .img-carta,
+    .card .mini-carta-archetipo {
+        width: 42px !important;
+        min-width: 42px !important;
+        height: 64px !important;
+    }
+
+    .card .titolo-archetipo,
+    .card .archetipo-nome,
+    .card .info-responso,
+    .card .anteprima-card h4 {
+        font-size: 14px !important;
+    }
+
+    .card .card-sottotitolo {
+        font-size: 11.5px !important;
+    }
+}
+
+
     </style> 
 
     <script>
@@ -629,7 +1152,7 @@ img,
             document.getElementById('modaleApprofondimento').style.display = 'none';
         }
     </script>
- <script>
+    <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
                 navigator.serviceWorker.register('./sw.js')
@@ -729,187 +1252,207 @@ img,
         </div>
         
         <div id="risultati" class="risultati">
-            
-            <div id="bloccoAnagrafica" style="display:none;">
-    <div class="sezione-titolo" style="color: #8e7355; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">I Numeri Fondamentali</div>
-    <div class="grid-cards">
-        <!-- Card Anima Aggiornata -->
-        <div class="card" style="border-left-color: #8e7355;">
-            <div class="card-header-flex">
-                <h3>Anima (Chi sei dentro)</h3>
-                <div id="numAnima" class="numero-evidenziato" style="color: #8e7355;"></div>
-            </div>
-            <div id="descAnima"></div>
-        </div>
-                    <div class="card" style="border-left-color: #8e7355;">
-    <div class="card-header-flex">
-        <h3>Persona (Come appari)</h3>
-        <div id="numPersona" class="numero-evidenziato" style="color: #8e7355;"></div>
-    </div>
-    <div id="descPersona"></div>
-</div>
-                    <div class="card" style="border-left-color: #8e7355;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Io (Il Talento Nativo)</h3>
-                            <div id="numEspressione" class="numero-evidenziato" style="color: #8e7355;"></div>
-                        </div>
-                        <div id="descEspressione"></div>
-                    </div>
+    <div id="bloccoAnagrafica" style="display:none;">
+        <div class="sezione-titolo" style="color: #8e7355; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">I Numeri Fondamentali</div>
+        <div class="grid-cards">
+            <div class="card" style="border-left-color: #8e7355;">
+                <div class="card-header-flex">
+                    <h3>Anima</h3>
+                    <div id="numAnima" class="numero-evidenziato" style="color: #8e7355;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descAnima"></div>
                 </div>
             </div>
-
-            <div id="bloccoData" style="display:none;">
-                <div class="sezione-titolo" style="color: #e67e22; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">Destino e Carattere</div>
-                <div class="grid-cards">
-                    <div class="card" style="border-left-color: #e67e22;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Giorno di Nascita</h3>
-                            <div id="numGiornoIsolato" class="numero-evidenziato" style="color: #e67e22;"></div>
-                        </div>
-                        <div id="descGiornoIsolato"></div>
-                    </div>
-                  <div class="card" style="border-left-color: #e67e22;">
-    <div class="card-header-flex">
-        <h3>Destino</h3>
-        <div id="numCammino" class="numero-evidenziato" style="color: #e67e22;"></div>
-    </div>
-    <div id="descCammino"></div>
-</div>
-                    <div class="card" style="border-left-color: #e67e22;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Anno Personale</h3>
-                            <div id="numAnnoPers" class="numero-evidenziato" style="color: #e67e22;"></div>
-                        </div>
-                        <div id="descAnnoPers"></div>
-                    </div>
-                    <div class="card" style="border-left-color: #e67e22;">
-    <div class="card-header-flex">
-        <h3>Giorno Personale</h3>
-        <div id="numGiornoPers" class="numero-evidenziato" style="color: #e67e22;"></div>
-    </div>
-    <div id="descGiornoPers"></div>
-</div>
+            <div class="card" style="border-left-color: #8e7355;">
+                <div class="card-header-flex">
+                    <h3>Persona</h3>
+                    <div id="numPersona" class="numero-evidenziato" style="color: #8e7355;"></div>
                 </div>
-
-          <div class="sezione-titolo" style="color: #16a085; border-bottom-color: #d1f2eb; text-align: center; margin-top: 40px;">
-    Le 3 influenze fondamentali
-</div>
-
-<div class="grid-cards">
-    <!-- Influenza Emotiva (Mese) -->
-    <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('mese')">
-        <div class="card-header-flex">
-            <h3>Influenza Emotiva<br>(Mese)</h3>
-            <div id="numCicloForm" class="numero-evidenziato" style="color: #16a085;"></div>
-        </div>
-        <div class="card-sottotitolo">L'Impronta della Relazione e della Memoria</div>
-        <div id="descCicloForm"></div>
-    </div>
-
-    <!-- Influenza Operativa (Giorno) -->
-    <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('giorno')">
-        <div class="card-header-flex">
-            <h3>Influenza Operativa<br>(Giorno)</h3>
-            <div id="numCicloProd" class="numero-evidenziato" style="color: #16a085;"></div>
-        </div>
-        <div class="card-sottotitolo">L'Impronta d'Azione e il Talento Pratico</div>
-        <div id="descCicloProd"></div>
-    </div>
-
-    <!-- Influenza Generazionale (Anno) -->
-    <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('anno')">
-        <div class="card-header-flex">
-            <h3>Influenza Generazionale<br>(Anno)</h3>
-            <div id="numCicloConc" class="numero-evidenziato" style="color: #16a085;"></div>
-        </div>
-        <div class="card-sottotitolo">La Vibrazione di Sfondo e la Visione</div>
-        <div id="descCicloConc"></div>
-    </div>
-</div>
-
-                <div id="infoEtaGrandiCicli" style="font-size: 13px; font-style: italic; color: #7f8c8d; margin-top: 8px; text-align: center;"></div>
-
-           <div class="sezione-titolo" style="color: #2980b9; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">I 4 Cicli di Realizzazione</div>
-<div class="grid-cards">
-   <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
-    <div class="card-header-flex">
-        <h3>1° - Ciclo Formativo</h3>
-        <div id="numCiclo1" class="numero-evidenziato" style="color: #2980b9;"></div>
-    </div>
-    <div id="etaCiclo1" class="card-sottotitolo"></div>
-    <div id="descCiclo1"></div>
-</div>
-    
-    <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
-        <div class="card-header-flex">
-            <h3>2° - Ciclo della Crescita</h3>
-            <div id="numCiclo2" class="numero-evidenziato" style="color: #2980b9;"></div>
-        </div>
-        <div id="etaCiclo2" class="card-sottotitolo"></div>
-        <div id="descCiclo2"></div>
-    </div>
-    
-    <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
-        <div class="card-header-flex">
-            <h3>3° - Ciclo della Produttività</h3>
-            <div id="numCiclo3" class="numero-evidenziato" style="color: #2980b9;"></div>
-        </div>
-        <div id="etaCiclo3" class="card-sottotitolo"></div>
-        <div id="descCiclo3"></div>
-    </div>
-    
-    <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
-        <div class="card-header-flex">
-            <h3>4° - Ciclo della Raccolta</h3>
-            <div id="numCiclo4" class="numero-evidenziato" style="color: #2980b9;"></div>
-        </div>
-        <div id="etaCiclo4" class="card-sottotitolo"></div>
-        <div id="descCiclo4"></div>
-    </div>
-</div>
-
-                <div class="sezione-titolo" style="color: #c0392b; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">Le Ombre (Sfide Evolutive)</div>
-                <div class="grid-cards">
-                    <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Ombra Giovinezza</h3>
-                            <div id="numOmbraGiov" class="numero-evidenziato" style="color: #c0392b;"></div>
-                        </div>
-                        <div id="descOmbraGiov"></div>
-                    </div>
-                    <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Ombra Maturità</h3>
-                            <div id="numOmbraMat" class="numero-evidenziato" style="color: #c0392b;"></div>
-                        </div>
-                        <div id="descOmbraMat"></div>
-                    </div>
-                    <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
-                        <div class="card-header-flex">
-                            <h3>Ombra Principale</h3>
-                            <div id="numOmbraPrinc" class="numero-evidenziato" style="color: #c0392b;"></div>
-                        </div>
-                        <div id="descOmbraPrinc"></div>
-                    </div>
+                <div class="card-body-destra">
+                    <div id="descPersona"></div>
                 </div>
             </div>
-
-   <div id="sezioneQuintessenza" style="display:none;">
-    <div class="sezione-titolo" style="color: #8e44ad; border-bottom-color: #e8daef; text-align: center; margin-top: 40px;">Il Punto d'Arrivo</div>
-    <div class="grid-cards">
-        <div class="card card-quintessenza" 
-             style="border-left-color: #8e44ad; cursor: pointer;" 
-             onclick="event.stopPropagation(); apriModalQuintessenza(window.numeroQuintessenza);">
-            <div class="card-header-flex">
-                <h3>Quintessenza (Armonia Finale)</h3>
-                <div id="numQuintessenza" class="numero-evidenziato" style="color: #8e44ad;"></div>
+            <div class="card" style="border-left-color: #8e7355;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Io</h3>
+                    <div id="numEspressione" class="numero-evidenziato" style="color: #8e7355;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descEspressione"></div>
+                </div>
             </div>
-            <div id="descQuintessenza"></div>
+        </div>
+    </div>
+
+    <div id="bloccoData" style="display:none;">
+        <div class="sezione-titolo" style="color: #e67e22; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">Destino e Carattere</div>
+        <div class="grid-cards">
+            <div class="card" style="border-left-color: #e67e22;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Giorno di Nascita</h3>
+                    <div id="numGiornoIsolato" class="numero-evidenziato" style="color: #e67e22;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descGiornoIsolato"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #e67e22;">
+                <div class="card-header-flex">
+                    <h3>Destino</h3>
+                    <div id="numCammino" class="numero-evidenziato" style="color: #e67e22;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCammino"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #e67e22;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Anno Personale</h3>
+                    <div id="numAnnoPers" class="numero-evidenziato" style="color: #e67e22;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descAnnoPers"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #e67e22;">
+                <div class="card-header-flex">
+                    <h3>Giorno Personale</h3>
+                    <div id="numGiornoPers" class="numero-evidenziato" style="color: #e67e22;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descGiornoPers"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sezione-titolo" style="color: #16a085; border-bottom-color: #d1f2eb; text-align: center; margin-top: 40px;">Le 3 influenze fondamentali</div>
+        <div class="grid-cards">
+            <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('mese')">
+                <div class="card-header-flex">
+                    <h3>Mese</h3>
+                    <div id="numCicloForm" class="numero-evidenziato" style="color: #16a085;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCicloForm"></div>
+                    <div class="card-sottotitolo">L'Impronta della Relazione e della Memoria</div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('giorno')">
+                <div class="card-header-flex">
+                    <h3>Giorno</h3>
+                    <div id="numCicloProd" class="numero-evidenziato" style="color: #16a085;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCicloProd"></div>
+                    <div class="card-sottotitolo">L'Impronta d'Azione e il Talento Pratico</div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #16a085;" onclick="apriModalInfluenze('anno')">
+                <div class="card-header-flex">
+                    <h3>Anno</h3>
+                    <div id="numCicloConc" class="numero-evidenziato" style="color: #16a085;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCicloConc"></div>
+                    <div class="card-sottotitolo">La Vibrazione di Sfondo e la Visione</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="infoEtaGrandiCicli" style="font-size: 13px; font-style: italic; color: #7f8c8d; margin-top: 8px; text-align: center;"></div>
+
+        <div class="sezione-titolo" style="color: #2980b9; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">I 4 Cicli di Realizzazione</div>
+        <div class="grid-cards">
+            <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>1° - Ciclo Formativo</h3>
+                    <div id="numCiclo1" class="numero-evidenziato" style="color: #2980b9;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCiclo1"></div>
+                    <div id="etaCiclo1" class="card-sottotitolo"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>2° - Ciclo della Crescita</h3>
+                    <div id="numCiclo2" class="numero-evidenziato" style="color: #2980b9;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCiclo2"></div>
+                    <div id="etaCiclo2" class="card-sottotitolo"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>3° - Ciclo della Produttività</h3>
+                    <div id="numCiclo3" class="numero-evidenziato" style="color: #2980b9;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCiclo3"></div>
+                    <div id="etaCiclo3" class="card-sottotitolo"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #2980b9;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>4° - Ciclo della Raccolta</h3>
+                    <div id="numCiclo4" class="numero-evidenziato" style="color: #2980b9;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descCiclo4"></div>
+                    <div id="etaCiclo4" class="card-sottotitolo"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sezione-titolo" style="color: #c0392b; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">Le Ombre (Sfide Evolutive)</div>
+        <div class="grid-cards">
+            <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Ombra Giovinezza</h3>
+                    <div id="numOmbraGiov" class="numero-evidenziato" style="color: #c0392b;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descOmbraGiov"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Ombra Maturità</h3>
+                    <div id="numOmbraMat" class="numero-evidenziato" style="color: #c0392b;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descOmbraMat"></div>
+                </div>
+            </div>
+            <div class="card" style="border-left-color: #c0392b;" onclick="apriApprofondimento(this)">
+                <div class="card-header-flex">
+                    <h3>Ombra Principale</h3>
+                    <div id="numOmbraPrinc" class="numero-evidenziato" style="color: #c0392b;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descOmbraPrinc"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sezioneQuintessenza" style="display:none;">
+        <div class="sezione-titolo" style="color: #8e44ad; border-bottom-color: #e8daef; text-align: center; margin-top: 40px;">Il Punto d'Arrivo</div>
+        <div class="grid-cards">
+            <div class="card card-quintessenza" style="border-left-color: #8e44ad; cursor: pointer;" onclick="event.stopPropagation(); apriModalQuintessenza(window.numeroQuintessenza);">
+                <div class="card-header-flex">
+                    <h3>Quintessenza</h3>
+                    <div id="numQuintessenza" class="numero-evidenziato" style="color: #8e44ad;"></div>
+                </div>
+                <div class="card-body-destra">
+                    <div id="descQuintessenza"></div>
+                </div>
+            </div>
         </div>
     </div>
 </div>
-        </div>
-    </div>
 </div>
 
 <script>
@@ -1835,18 +2378,23 @@ schedaKarmicaHTML = `
                 <div class="descrizione" style="font-size:12px; line-height:1.3; opacity: 0.8;">${luceTesto.substring(0, 80)}...</div>
                 
                 <div class="testo-segreto" style="display: none;">
-                    <div class="carte-popup-container" style="display: flex; justify-content: center; margin-bottom: 25px;">
-                        <img src="${imgCarta}" alt="Carta ${numeroPulito}" onerror="this.style.display='none';" style="width: 140px; max-width: 50%; height: auto; border-radius: 10px; border: 2px solid var(--accent-gold); box-shadow: 0 8px 20px rgba(0,0,0,0.6);">
-                    </div>
-                    ${quadrantiPopupHTML}
+                <div class="carte-popup-container" style="display: flex; justify-content: center; margin-bottom: 15px;">
+                    <img src="${imgCarta}" alt="Carta ${numeroPulito}" onerror="this.style.display='none';" style="width: 140px; max-width: 50%; height: auto; border-radius: 10px; border: 2px solid var(--accent-gold); box-shadow: 0 8px 20px rgba(0,0,0,0.6);">
                 </div>
+                ${quadrantiPopupHTML}
+            </div>
             </div>
         `;
     }
 
-    // VERSIONE ESTESA STANDARD
-    // Formatta il titolo inserendo un <br> prima della parentesi aperta
-    let titoloFormattato = titoloAnteprima ? titoloAnteprima.replace(/\s*\(/, '<br>(') : '';
+ // VERSIONE ESTESA STANDARD
+    // Anteprima pulita per la card (senza "Archetipo:" e senza parentesi)
+    let titoloCard = titoloAnteprima
+        ? titoloAnteprima.replace(/\s*\([^)]*\)/g, '').replace(/^Archetipo:\s*/i, '').trim()
+        : '';
+
+    // Titolo completo mantenuto per la modale
+    let titoloCompleto = titoloAnteprima ? titoloAnteprima.trim() : '';
 
     return `
         <div class="ns-level-container card-cliccabile" onclick="apriApprofondimento(this)">
@@ -1855,14 +2403,15 @@ schedaKarmicaHTML = `
             </div>
 
             <span class="info-responso" style="color: var(--accent-gold); font-weight: bold; font-style: italic; display: block; margin-bottom: 8px;">
-                Archetipo: ${titoloFormattato}
+                ${titoloCard}
             </span>
-            <span style="font-size: 12px; opacity: 0.6; display: block;">➔ Clicca qui per leggere l'analisi completa</span>
+            <span style="font-size: 12px; opacity: 0.6; display: block;"></span>
 
             <div class="testo-segreto" style="display: none;">
-                <div class="carte-popup-container" style="display: flex; justify-content: center; margin-bottom: 25px;">
+                <div class="carte-popup-container" style="display: flex; justify-content: center; margin-bottom: 15px;">
                     <img src="${imgCarta}" alt="Carta ${numeroPulito}" onerror="this.style.display='none';" style="width: 140px; max-width: 50%; height: auto; border-radius: 10px; border: 2px solid var(--accent-gold); box-shadow: 0 8px 20px rgba(0,0,0,0.6);">
                 </div>
+                
                 ${quadrantiPopupHTML}
             </div>
         </div>
@@ -1885,37 +2434,41 @@ function compilaSchedaSicura(valore) {
     let nomeGrezzo = d ? (d.nome || '') : `${valStr}`;
     let titolo = d ? (d.titolo || d.sottotitolo || '') : '';
 
-    // 2. Elimina prefissi "Archetipo:" doppi
-    nomeGrezzo = nomeGrezzo.replace(/^Archetipo:\s*/i, '').replace(/^Archetipo\s*/i, '').trim();
+    // 2. Elimina prefissi tipo "Archetipo:" o "Archetipo 3:" e separa eventuale parentesi
+    let nomePulito = nomeGrezzo
+        .replace(/^Archetipo(?:\s+\d+)?\s*:\s*/i, '')
+        .replace(/^Archetipo\s*/i, '')
+        .trim();
 
-    // 3. Estrae sempre il sottotitolo tra parentesi se presente nel nome
-    if (nomeGrezzo.includes('(')) {
-        let parti = nomeGrezzo.split('(');
-        nomeGrezzo = parti[0].trim();
+    if (nomePulito.includes('(')) {
+        let parti = nomePulito.split('(');
+        nomePulito = parti[0].trim();
         if (!titolo) {
             titolo = parti[1].replace(')', '').trim();
         }
     }
 
-    if (!isNaN(nomeGrezzo)) nomeGrezzo = `Numero ${nomeGrezzo}`;
+    if (!isNaN(nomePulito)) nomePulito = `Numero ${nomePulito}`;
 
-    // 4. Se la funzione originale nel tuo file restituisce ancora <span class="info-responso">, 
-    // garantiamo che ci sia sempre un <br> prima della parentesi:
-    let testoConBr = titolo ? `<br><span class="sottotitolo-archetipo" style="display: block !important; text-align: center !important; font-weight: normal !important; font-size: 0.9em !important; margin-top: 3px !important; color: #ebd197 !important;">(${titolo})</span>` : '';
+    // Titolo completo per la modale (con parentesi se presente)
+    let titoloCompletoModale = titolo ? `${nomePulito} (${titolo})` : nomePulito;
 
     return `
-        <div class="anteprima-card" style="text-align: center !important; display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; width: 100% !important;">
-            <img src="carte/${numOriginale}.png" alt="${nomeGrezzo}" class="img-carta" onerror="this.style.display='none';" style="margin: 10px auto !important; display: block !important;">
-            <h4 class="titolo-archetipo" style="text-align: center !important; margin: 8px 0 4px 0 !important; color: #ebd197 !important; font-style: normal !important; font-weight: 600 !important; font-size: 15px !important; width: 100% !important; display: block !important;">
-                Archetipo: ${nomeGrezzo}
-                ${testoConBr}
-            </h4>
-            <span style="font-size: 12px !important; opacity: 0.6 !important; margin-top: 4px !important; display: block !important; text-align: center !important;">➔ Clicca qui per leggere l'analisi completa</span>
+        <div class="anteprima-card">
+            <img src="carte/${numOriginale}.png" alt="${nomePulito}" class="img-carta" onerror="this.style.display='none';">
+            <div class="card-testi-col">
+                <h4 class="titolo-archetipo">${nomePulito}</h4>
+            </div>
+            <div class="testo-segreto" style="display:none;">
+                <div style="text-align: center; margin-bottom: 15px;">
+                    <img src="carte/${numOriginale}.png" alt="${titoloCompletoModale}" onerror="this.style.display='none';" style="width: 130px; max-width: 50%; height: auto; border-radius: 10px;">
+                </div>
+                <h3 class="archetipo-nome">${titoloCompletoModale}</h3>
+            </div>
         </div>
     `;
 }
 
-// Forza l'assegnazione globale per evitare che altre versioni la sovrascrivano
 window.compilaSchedaSicura = compilaSchedaSicura;
 
 function compilaSchedaOmbra(valoreOmbra) {
@@ -2012,28 +2565,25 @@ function compilaSchedaOmbra(valoreOmbra) {
 }
 
 function creaAnteprimaOmbra(numeroOmbra) {
-    // Gestisce lo 0 permettendo il passaggio, ed esce solo se undefined, null o stringa vuota
     if (numeroOmbra === undefined || numeroOmbra === null || numeroOmbra === '') return '';
-    
     let num = parseInt(numeroOmbra, 10);
     const dbOmbre = window.databaseOmbreMazzo || (typeof databaseOmbreMazzo !== 'undefined' ? databaseOmbreMazzo : null);
     const dbArchetipi = window.databaseArchetipi || (typeof databaseArchetipi !== 'undefined' ? databaseArchetipi : null);
-
     let d = (dbOmbre && dbOmbre[num]) || (dbArchetipi && dbArchetipi[num]) || null;
-    
-    if (!d) return `<div class="scheda-preview">Archetipo non trovato (${num})</div>`;
+    if (!d) return `<div class="scheda-preview"><div class="card-testi-col"><span class="archetipo-nome">Archetipo non trovato (${num})</span></div></div>`;
 
-    let nome = d.nome || `Ombra ${num}`;
-    let titolo = d.titolo || d.sottotitolo || "";
-    
-    let etichettaArchetipo = titolo ? `${nome} (${titolo})` : nome;
+    let nomeGrezzo = d.nome || `Ombra ${num}`;
+    let nomePulito = nomeGrezzo
+        .replace(/^Archetipo(?:\s+\d+)?\s*:\s*/i, '')
+        .replace(/\s*\([^)]*\)/g, '')
+        .trim();
 
     return `
         <div class="scheda-preview">
-            <span class="archetipo-nome" style="display: block; font-weight: bold; margin-bottom: 4px; color: #ffffff;">
-                Archetipo: ${etichettaArchetipo}
-            </span>
-            <small style="color: #888; font-style: italic;">➔ Clicca qui per leggere l'analisi completa</small>
+            <img src="carte/${num}.png" alt="${nomePulito}" class="img-carta" onerror="this.style.display='none';">
+            <div class="card-testi-col">
+                <span class="archetipo-nome">${nomePulito}</span>
+            </div>
         </div>
     `;
 }
