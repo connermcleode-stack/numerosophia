@@ -1262,6 +1262,64 @@ if (document.getElementById('descCiclo4')) {
         card.insertAdjacentHTML('beforeend', `<div class="testo-segreto" style="display:none;">${testoEsteso}</div>`);
     }
 }
+
+function copiaStrutturaOmbraCiclo(idDesc, idEta) {
+    const elDesc = document.getElementById(idDesc);
+    const elEta = document.getElementById(idEta);
+    if (!elDesc || !elEta) return;
+
+    const cardInterna = elDesc.querySelector('.ns-level-container, .card-cliccabile, .anteprima-card');
+    const titoloSpan = cardInterna ? cardInterna.querySelector('.info-responso, .titolo-archetipo, h4') : null;
+    if (!cardInterna || !titoloSpan) return;
+
+    let testiCol = cardInterna.querySelector('.card-testi-col');
+    if (!testiCol) {
+        testiCol = document.createElement('div');
+        testiCol.className = 'card-testi-col';
+        titoloSpan.parentNode.insertBefore(testiCol, titoloSpan);
+        testiCol.appendChild(titoloSpan);
+    }
+
+    if (elEta.parentElement !== testiCol) {
+        testiCol.appendChild(elEta);
+    }
+}
+
+['1', '2', '3', '4'].forEach(n => {
+    copiaStrutturaOmbraCiclo(`descCiclo${n}`, `etaCiclo${n}`);
+});
+
+function allineaSottotitoloInfluenza(idDesc) {
+    const elDesc = document.getElementById(idDesc);
+    if (!elDesc) return;
+
+    const bodyDestra = elDesc.closest('.card-body-destra');
+    if (!bodyDestra) return;
+
+    const sottotitolo = bodyDestra.querySelector('.card-sottotitolo');
+    if (!sottotitolo) return;
+
+    const cardInterna = elDesc.querySelector('.ns-level-container, .card-cliccabile, .anteprima-card');
+    const titoloSpan = cardInterna ? cardInterna.querySelector('.info-responso, .titolo-archetipo, h4') : null;
+    if (!cardInterna || !titoloSpan) return;
+
+    let testiCol = cardInterna.querySelector('.card-testi-col');
+    if (!testiCol) {
+        testiCol = document.createElement('div');
+        testiCol.className = 'card-testi-col';
+        titoloSpan.parentNode.insertBefore(testiCol, titoloSpan);
+        testiCol.appendChild(titoloSpan);
+    }
+
+    if (sottotitolo.parentElement !== testiCol) {
+        testiCol.appendChild(sottotitolo);
+    }
+}
+
+['descCicloForm', 'descCicloProd', 'descCicloConc'].forEach(id => {
+    allineaSottotitoloInfluenza(id);
+});
+
 function ottieniNomeImmagineOmbra(valoreOmbra) {
     const num = parseInt(valoreOmbra, 10);
     return (isNaN(num) || num === 0 || num === 9) ? 'ombra9' : 'ombra' + num;
