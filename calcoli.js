@@ -1430,19 +1430,27 @@ window.aggiornaGraficaOmbre = function(oGiov, oMat, oPrinc) {
     ];
 
     ombreSetup.forEach(ombra => {
-        const imgNome = typeof ottieniNomeImmagineOmbra === 'function' 
-            ? ottieniNomeImmagineOmbra(ombra.valore) 
+        const imgNome = typeof ottieniNomeImmagineOmbra === 'function'
+            ? ottieniNomeImmagineOmbra(ombra.valore)
             : `ombra${ombra.valore}`;
-            
-        const etichettaCompleta = typeof estraiEtichettaOmbra === 'function' 
-            ? estraiEtichettaOmbra(ombra.valore) 
+
+        const etichettaCompleta = typeof estraiEtichettaOmbra === 'function'
+            ? estraiEtichettaOmbra(ombra.valore)
             : `Ombra ${ombra.valore}`;
-        
-        const etichettaPulita = String(etichettaCompleta || '')
-            .replace(/^Archetipo(?:\s+\d+)?\s*:\s*/i, '')
+
+        const etichettaPulita = String(etichettaCompleta || "")
+            .replace(/^Archetipo(?:\s+\d+)?\s*:\s*/i, "")
             .trim();
 
-        const etichettaFormattata = etichettaPulita ? etichettaPulita.replace(/\s*\(/, '<br>(') : '';
+        // Separiamo il nome principale dalla parte tra parentesi
+        let nomePrincipale = etichettaPulita;
+        let sottotitoloParentesi = "";
+
+        if (etichettaPulita.includes('(')) {
+            const parti = etichettaPulita.split('(');
+            nomePrincipale = parti[0].trim();
+            sottotitoloParentesi = `(${parti.slice(1).join('(').trim()}`;
+        }
 
         if (document.getElementById(ombra.idNum)) {
             document.getElementById(ombra.idNum).innerText = ombra.valore;
@@ -1452,17 +1460,19 @@ window.aggiornaGraficaOmbre = function(oGiov, oMat, oPrinc) {
         if (containerDesc) {
             containerDesc.innerHTML = `
                 <div class="anteprima-card" style="cursor: pointer;">
-                    <img src="carte/${imgNome}.png" 
-                         onerror="this.onerror=null; this.src='carte/ombra9.png';" 
-                         alt="Ombra ${ombra.valore}" 
+                    <img src="carte/${imgNome}.png"
+                         onerror="this.onerror=null; this.src='carte/ombra9.png';"
+                         alt="Ombra ${ombra.valore}"
                          class="img-carta">
-                    <h4 class="titolo-archetipo">${etichettaFormattata}</h4>
+                    <div class="card-testi-col">
+                        <h4 class="titolo-archetipo">${nomePrincipale}</h4>
+                        ${sottotitoloParentesi ? `<div class="card-sottotitolo">${sottotitoloParentesi}</div>` : ''}
+                    </div>
                 </div>
-
                 <div class="testo-segreto" style="display: none;">
-                    <img src="carte/${imgNome}.png" 
-                         onerror="this.onerror=null; this.src='carte/ombra9.png';" 
-                         alt="Ombra ${ombra.valore}" 
+                    <img src="carte/${imgNome}.png"
+                         onerror="this.onerror=null; this.src='carte/ombra9.png';"
+                         alt="Ombra ${ombra.valore}"
                          class="img-carta-modale">
                     ${typeof compilaSchedaOmbra === 'function' ? compilaSchedaOmbra(ombra.valore) : 'Sfida evolutiva.'}
                 </div>
@@ -1471,8 +1481,9 @@ window.aggiornaGraficaOmbre = function(oGiov, oMat, oPrinc) {
             containerDesc.onclick = function() {
                 const elSegreto = this.querySelector('.testo-segreto');
                 if (!elSegreto) return;
+
                 const contenutoModal = elSegreto.innerHTML;
-                
+
                 if (typeof apriModal === 'function') {
                     apriModal(contenutoModal);
                 } else if (typeof mostraPopup === 'function') {
@@ -1480,9 +1491,11 @@ window.aggiornaGraficaOmbre = function(oGiov, oMat, oPrinc) {
                 } else if (typeof apriApprofondimento === 'function') {
                     apriApprofondimento(this);
                 } else {
-                    const modalElement = document.getElementById('modalOmbra') || document.getElementById('modalGenerico') || document.getElementById('modaleApprofondimento');
+                    const modalElement = document.getElementById('modalOmbra') ||
+                        document.getElementById('modalGenerico') || document.getElementById('modaleApprofondimento');
                     if (modalElement) {
-                        const modalBody = modalElement.querySelector('.modal-body') || document.getElementById('modaleContenuto') || modalElement;
+                        const modalBody = modalElement.querySelector('.modal-body') ||
+                            document.getElementById('modaleContenuto') || modalElement;
                         modalBody.innerHTML = contenutoModal;
                         modalElement.style.display = 'flex';
                     }
