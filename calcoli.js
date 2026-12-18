@@ -1674,6 +1674,138 @@ function copiaMappaInAppunti() {
  * @param {Object} p2 - Dati persona 2 {nome, cognome, data}
  * @returns {Object} Risultati formattati e numerici per ciascun livello
  */
+// =========================================================================
+// TABELLA PERCENTUALI E SINTESI DINAMICHE (UNICA FONTE DI VERITÀ)
+// =========================================================================
+const tabellaPercentuali = {
+  "1-1": { io: 65, anima: 68, destino: 62, sintesi: "Forte lealtà e protezione, ma alto scontro d'ego e competitività." },
+  "1-2": { io: 84, anima: 88, destino: 82, sintesi: "Opposti complementari (roccia e acqua); ottima armonia se l'1 è delicato." },
+  "1-3": { io: 92, anima: 85, destino: 88, sintesi: "Una delle coppie più felici, solari e stimolanti; attenzione alla testardaggine dell'1." },
+  "1-4": { io: 60, anima: 55, destino: 58, sintesi: "Ambizione comune ma stili opposti: rischio/impulso (1) vs routine/cautela (4)." },
+  "1-5": { io: 88, anima: 76, destino: 80, sintesi: "Passionale ed eccitante, zero noia; l'orgoglio può rendere esplosivi i litigi." },
+  "1-6": { io: 80, anima: 86, destino: 84, sintesi: "Unione adorabile e protettiva; l'1 deve evitare di sottovalutare la dolcezza del 6." },
+  "1-7": { io: 75, anima: 58, destino: 68, sintesi: "Forte intesa intellettuale e anticonformista, ma entrambi faticano ad aprire il cuore." },
+  "1-8": { io: 62, anima: 56, destino: 66, sintesi: "Due capitani sulla stessa nave; ottimi negli affari, serve compromesso in amore." },
+  "1-9": { io: 58, anima: 48, destino: 50, sintesi: "Visioni del mondo opposte (io vs umanità); turbolenta all'inizio, dura se c'è spazio." },
+  "2-2": { io: 64, anima: 70, destino: 58, sintesi: "Rara in amore; grande empatia ma rischio di montagne russe emotive e vittimismo." },
+  "2-3": { io: 86, anima: 80, destino: 82, sintesi: "Creatività, bellezza e passione; il 3 deve dosare le parole per non ferire il 2." },
+  "2-4": { io: 80, anima: 84, destino: 90, sintesi: "Come malta e mattoni: solida, affidabile, ottima per costruire famiglia e lavoro." },
+  "2-5": { io: 82, anima: 60, destino: 64, sintesi: "Forte attrazione iniziale, ma il bisogno di libertà del 5 destabilizza il 2." },
+  "2-6": { io: 88, anima: 94, destino: 90, sintesi: "Altissima compatibilità affettiva; i due numeri più capaci di amare e prendersi cura." },
+  "2-7": { io: 55, anima: 74, destino: 68, sintesi: "Cuore contro mente; inizio faticoso per la chiusura del 7, ma legame duraturo." },
+  "2-8": { io: 76, anima: 78, destino: 82, sintesi: "Molto complementari (forza ed empatia); non bisogna dare per scontato l'altro." },
+  "2-9": { io: 54, anima: 66, destino: 60, sintesi: "2 scioglie le difese del 9; ottimi in affari, in amore il 9 appare troppo distaccato." },
+  "3-3": { io: 92, anima: 74, destino: 76, sintesi: "Eccezione tra numeri uguali: gioia e divertimento, ma tendenza a evitare i problemi." },
+  "3-4": { io: 72, anima: 66, destino: 64, sintesi: "Ottimismo contro pragmatismo; equilibrata nei bei momenti, critica nelle difficoltà." },
+  "3-5": { io: 94, anima: 76, destino: 84, sintesi: "Eccellente intesa sociale e creativa, ma entrambi tendono a restare in superficie." },
+  "3-6": { io: 84, anima: 78, destino: 76, sintesi: "Coppia benvoluta e creativa; il 3 porta leggerezza, il 6 accoglienza e cura." },
+  "3-7": { io: 68, anima: 64, destino: 62, sintesi: "O dura due settimane o tutta la vita; il bambino gioioso incontra il saggio eremita." },
+  "3-8": { io: 74, anima: 56, destino: 62, sintesi: "Ottimi soci in affari, più difficile in amore per via di priorità e disciplina opposte." },
+  "3-9": { io: 86, anima: 88, destino: 90, sintesi: "Alleanza quasi mitica: creatività, tolleranza e grande potenziale di durata." },
+  "4-4": { io: 66, anima: 70, destino: 76, sintesi: "Estrema affidabilità e routine condivisa; il rischio è l'eccessiva rigidità." },
+  "4-5": { io: 64, anima: 56, destino: 54, sintesi: "Ordine contro caos; forte attrazione degli opposti, ma stili di vita inconciliabili." },
+  "4-6": { io: 76, anima: 84, destino: 88, sintesi: "Priorità identiche su casa e famiglia; solide fondamenta se il 4 non è troppo rigido." },
+  "4-7": { io: 74, anima: 86, destino: 85, sintesi: "Terra e cielo: coppia quasi perfetta, il 4 dà stabilità e il 7 apre la mente." },
+  "4-8": { io: 78, anima: 76, destino: 92, sintesi: "Ingranaggi perfetti per amore e affari; serve solo attenzione a non reprimere l'affetto." },
+  "4-9": { io: 50, anima: 54, destino: 52, sintesi: "Realismo contro idealismo; funziona solo mantenendo molta libertà e spazi separati." },
+  "5-5": { io: 90, anima: 82, destino: 78, sintesi: "Intesa travolgente, lealtà e libertà; rischio di eccessi senza un freno reciproco." },
+  "5-6": { io: 76, anima: 72, destino: 70, sintesi: "Forte attrazione fisica e complementarità, ma la gelosia e i ritmi diversi pesano." },
+  "5-7": { io: 84, anima: 88, destino: 86, sintesi: "Una delle migliori combinazioni a lungo termine: stimolo mentale, spirito e libertà." },
+  "5-8": { io: 74, anima: 64, destino: 68, sintesi: "Buon equilibrio tra dinamismo e pragmatismo, ma il 5 teme la rigidità dell'8." },
+  "5-9": { io: 68, anima: 62, destino: 60, sintesi: "Rara e sorprendente: amano viaggiare e cambiare, ma hanno motivazioni opposte." },
+  "6-6": { io: 88, anima: 92, destino: 88, sintesi: "Eccezione armoniosa: devozione totale e cura; attenzione a non soffocarsi a vicenda." },
+  "6-7": { io: 60, anima: 68, destino: 66, sintesi: "Rapporto amore-odio: bisogno di rassicurazioni (6) contro bisogno di solitudine (7)." },
+  "6-8": { io: 74, anima: 76, destino: 80, sintesi: "Complementari su famiglia e successo materiale, a patto che nessuno prevarichi." },
+  "6-9": { io: 90, anima: 94, destino: 92, sintesi: "Tra le migliori coppie in assoluto: compassione, arte, servizio e valori condivisi." },
+  "7-7": { io: 76, anima: 90, destino: 82, sintesi: "Anime gemelle sul piano spirituale e mentale; fondamentale rispettare gli spazi soli." },
+  "7-8": { io: 56, anima: 52, destino: 50, sintesi: "Estremi opposti dello spettro (spirito vs materia); funziona solo con molta distanza." },
+  "7-9": { io: 52, anima: 48, destino: 45, sintesi: "Pochi interessi comuni ma ottimo rispetto della privacy; rischiano vite separate." },
+  "8-8": { io: 68, anima: 60, destino: 66, sintesi: "Grande potere e visione comune, ma alto rischio di competizione e scontri di controllo." },
+  "8-9": { io: 66, anima: 64, destino: 62, sintesi: "Attrazione degli opposti tra successo materiale e idealismo; il rispetto è la chiave." },
+  "9-9": { io: 86, anima: 88, destino: 84, sintesi: "Alleanza potente e indistruttibile basata su ideali condivisi; serve moderazione." },
+
+  // Numeri maestri: 11
+  "1-11": { io: 80, anima: 90, destino: 84, sintesi: "Forte attrazione tra azione (1) e ispirazione (11); l'1 deve rispettare l'ipersensibilità dell'11." },
+  "2-11": { io: 72, anima: 84, destino: 70, sintesi: "Profondissima empatia e telepatia emotiva, ma rischio di sovraccarico ansioso senza un'ancora pratica." },
+  "3-11": { io: 86, anima: 84, destino: 82, sintesi: "Connubio creativo e brillante: il 3 alleggerisce la tensione interiore dell'11." },
+  "4-11": { io: 78, anima: 86, destino: 92, sintesi: "Il 4 dà terra e struttura alle visioni elevate dell'11; coppia solida e complementare." },
+  "5-11": { io: 80, anima: 68, destino: 68, sintesi: "Stimolo mentale e libertà, ma l'imprevedibilità del 5 destabilizza il sistema nervoso dell'11." },
+  "6-11": { io: 86, anima: 95, destino: 90, sintesi: "Armonia altissima: il 6 nutre e protegge l'11, che a sua volta ispira il 6." },
+  "7-11": { io: 64, anima: 88, destino: 78, sintesi: "Legame spirituale e filosofico potentissimo; entrambi necessitano di silenzio e solitudine." },
+  "8-11": { io: 74, anima: 80, destino: 86, sintesi: "L'8 concretizza sul piano materiale le intuizioni dell'11; ottima alleanza evolutiva." },
+  "9-11": { io: 62, anima: 82, destino: 74, sintesi: "Forte connessione ideale e umanitaria, anche se entrambi tendono al distacco terreno." },
+  "11-11": { io: 70, anima: 92, destino: 76, sintesi: "Risonanza psichica e spirituale totale; la sfida è restare radicati nella realtà quotidiana." },
+
+  // Numeri maestri: 22
+  "1-22": { io: 62, anima: 60, destino: 70, sintesi: "Entrambi ambiziosi e potenti; funzionano bene se dividono i ruoli senza scontrarsi sul comando." },
+  "2-22": { io: 80, anima: 86, destino: 90, sintesi: "Il 2 offre supporto emotivo e diplomazia alla grande missione costruttiva del 22." },
+  "3-22": { io: 72, anima: 68, destino: 66, sintesi: "Il 3 porta gioia e creatività, ma può sembrare troppo dispersivo rispetto agli standard del 22." },
+  "4-22": { io: 70, anima: 76, destino: 86, sintesi: "Sintonia operativa straordinaria; devono solo evitare di vivere esclusivamente per il dovere." },
+  "5-22": { io: 62, anima: 58, destino: 56, sintesi: "Grande attrazione iniziale, ma il caos del 5 si scontra con il rigore progettuale del 22." },
+  "6-22": { io: 78, anima: 88, destino: 92, sintesi: "Unione eccellente per costruire famiglia, progetti sociali e stabilità duratura." },
+  "7-22": { io: 74, anima: 88, destino: 88, sintesi: "Mente superiore (7) e realizzazione pratica (22): insieme trasformano grandi idee in realtà." },
+  "8-22": { io: 80, anima: 78, destino: 95, sintesi: "La coppia più potente sul piano della realizzazione materiale, imprenditoriale e di leadership." },
+  "9-22": { io: 58, anima: 68, destino: 72, sintesi: "Condividono l'impatto su larga scala (il 9 per ideale, il 22 per costruzione), ma hanno tempi diversi." },
+  "11-22": { io: 74, anima: 90, destino: 94, sintesi: "Sinergia maestra classica: l'11 sogna e intuisce, il 22 progetta e realizza." },
+  "22-22": { io: 68, anima: 78, destino: 88, sintesi: "Potenziale enorme di costruzione condivisa, ma alta pressione e rischio di manie di controllo." },
+
+  // Numeri maestri: 33
+  "1-33": { io: 78, anima: 86, destino: 84, sintesi: "L'1 protegge il 33 dal farsi carico dei pesi di tutto il mondo; ottimo equilibrio tra forza e cura." },
+  "2-33": { io: 86, anima: 95, destino: 90, sintesi: "Dolcezza, ascolto e dedizione assoluta; devono solo evitare la codipendenza emotiva." },
+  "3-33": { io: 88, anima: 84, destino: 82, sintesi: "Grande intesa espressiva e creativa: il 33 ispira e guida, il 3 diffonde gioia." },
+  "4-33": { io: 76, anima: 84, destino: 88, sintesi: "Il 4 aiuta il 33 a mettere confini sani e a concretizzare la sua vocazione d'aiuto." },
+  "5-33": { io: 74, anima: 72, destino: 70, sintesi: "Forte magnetismo e scambio di crescita, ma il 33 cerca radici mentre il 5 vuole volare." },
+  "6-33": { io: 88, anima: 94, destino: 90, sintesi: "Armonia naturale e valori identici su amore, famiglia e dedizione al prossimo." },
+  "7-33": { io: 64, anima: 78, destino: 74, sintesi: "Il 33 comprende la profondità spirituale del 7 meglio del 6 base, rispettandone il silenzio." },
+  "8-33": { io: 74, anima: 78, destino: 84, sintesi: "L'8 fornisce le risorse e il potere per sostenere le opere e la visione altruistica del 33." },
+  "9-33": { io: 90, anima: 96, destino: 94, sintesi: "Alleanza spirituale e umanitaria al vertice: stesso cuore rivolto al bene collettivo." },
+  "11-33": { io: 84, anima: 95, destino: 90, sintesi: "Connessione animica altissima tra intuizione spirituale (11) e amore incondizionato (33)." },
+  "22-33": { io: 78, anima: 90, destino: 94, sintesi: "Il 22 crea la struttura concreta attraverso cui il 33 può aiutare e guarire su larga scala." },
+  "33-33": { io: 84, anima: 94, destino: 88, sintesi: "Devozione reciproca totale; la sfida principale è non dimenticare i propri bisogni individuali." },
+
+  // Numeri maestri: 44
+  "1-44": { io: 62, anima: 60, destino: 72, sintesi: "Due forze dominanti; funzionano se uniscono le energie verso un grande obiettivo esterno." },
+  "2-44": { io: 78, anima: 82, destino: 84, sintesi: "L'intuito del 2 ammorbidisce l'intensità del 44, offrendo un porto emotivo sicuro." },
+  "3-44": { io: 74, anima: 60, destino: 66, sintesi: "Visione e creatività stimolanti, ma ritmi e senso della responsabilità molto distanti." },
+  "4-44": { io: 80, anima: 80, destino: 94, sintesi: "Straordinaria solidità strutturale: il 4 gestisce il dettaglio, il 44 la visione strategica." },
+  "5-44": { io: 72, anima: 66, destino: 70, sintesi: "Dinamismo e coraggio nel rischio, ma il 5 teme di essere incasellato dalla disciplina del 44." },
+  "6-44": { io: 76, anima: 80, destino: 84, sintesi: "Il 6 porta calore umano e cura nella sfera privata del 44, bilanciandone l'ambizione." },
+  "7-44": { io: 60, anima: 68, destino: 64, sintesi: "Entrambi profondi (spirito vs padronanza materiale), ma necessitano di ampi spazi autonomi." },
+  "8-44": { io: 70, anima: 66, destino: 80, sintesi: "Grande sintonia su potere e realizzazione, ma alto rischio di competizione per il controllo." },
+  "9-44": { io: 68, anima: 74, destino: 76, sintesi: "L'idealismo del 9 incontra la capacità del 44 di manifestare cambiamenti reali nel mondo." },
+  "11-44": { io: 72, anima: 82, destino: 86, sintesi: "Ponte tra cielo e terra: l'11 canalizza la visione, il 44 la radica con forza nella materia." },
+  "22-44": { io: 76, anima: 82, destino: 95, sintesi: "Due architetti della realtà: capacità quasi illimitata di costruire progetti duraturi insieme." },
+  "33-44": { io: 78, anima: 86, destino: 90, sintesi: "Unione potente tra compassione (33) e potere realizzativo (44) al servizio degli altri." },
+  "44-44": { io: 68, anima: 72, destino: 84, sintesi: "Intensità fuori dal comune e grande forza d'impatto; serve umiltà per non scontrarsi sull'ego." }
+};
+
+function riduciPerTabella(n) {
+  const maestri = [11, 22, 33, 44];
+  let num = Math.abs(parseInt(n, 10));
+  if (isNaN(num) || num === 0) return 0;
+  while (num > 9 && !maestri.includes(num)) {
+    num = num.toString().split('').reduce((acc, d) => acc + parseInt(d, 10), 0);
+  }
+  return num;
+}
+
+function getDatiPercentuale(n1, n2, tipo = 'io') {
+  if (!n1 || !n2) return { perc: 0, sintesi: "" };
+  const r1 = riduciPerTabella(n1);
+  const r2 = riduciPerTabella(n2);
+  if (!r1 || !r2) return { perc: 0, sintesi: "" };
+  const chiave = `${Math.min(r1, r2)}-${Math.max(r1, r2)}`;
+  const voce = tabellaPercentuali[chiave];
+  if (!voce) {
+    return { perc: 75, sintesi: "Dinamica in evoluzione da esplorare nel quotidiano." };
+  }
+  const chiaveTipo = ['io', 'anima', 'destino'].includes(tipo) ? tipo : 'io';
+  return {
+    perc: voce[chiaveTipo] ?? voce.io,
+    sintesi: voce.sintesi
+  };
+}
+
 function calcolaCompatibilitaEsclusiva(p1, p2) {
     function formatLocale(num) {
         if (!num) return "-";
@@ -1761,6 +1893,9 @@ window.calcolaStringaNumerica = calcolaStringaNumerica;
 window.eseguiCalcoloCompleto = eseguiCalcoloCompleto;
 window.copiaMappaInAppunti = copiaMappaInAppunti;
 window.calcolaCompatibilitaEsclusiva = calcolaCompatibilitaEsclusiva;
+window.tabellaPercentuali = tabellaPercentuali;
+window.riduciPerTabella = riduciPerTabella;
+window.getDatiPercentuale = getDatiPercentuale;
 
 // ============================================================================
 // CALCOLI E DIZIONARI PER RELAZIONI KARMICHE (CON ESPANSIONI)

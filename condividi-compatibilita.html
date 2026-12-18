@@ -346,13 +346,14 @@ img,
 
     </style>
  <script>
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js')
-                    .then(reg => console.log('Service Worker registrato con successo!', reg))
-                    .catch(err => console.error('Errore nella registrazione del Service Worker:', err));
-            });
-        }
+        if (
+  'serviceWorker' in navigator &&
+  (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')
+) {
+  navigator.serviceWorker.register('./sw.js').catch((err) => {
+    console.warn('SW non registrato in locale:', err);
+  });
+}
     </script>
 </head>
 <body>
@@ -501,98 +502,10 @@ img,
                 };
 
 // 1. CONFIGURAZIONE DEI PROFILI ARCHETIPALI (Valori da 1 a 10 per i 12 parametri)
-const profiliArchetipi = {
-    1: { leadership: 10, cooperazione: 1, creativita: 8, stabilita: 4, liberta: 10, amore: 3, spiritualita: 4, materializzazione: 8, universalita: 2, visione: 10, intuizione: 4, saggezza: 5 },
-    2: { leadership: 2, cooperazione: 10, creativita: 6, stabilita: 7, liberta: 3, amore: 10, spiritualita: 8, materializzazione: 3, universalita: 7, visione: 4, intuizione: 10, saggezza: 8 },
-    3: { leadership: 6, cooperazione: 7, creativita: 10, stabilita: 2, liberta: 9, amore: 7, spiritualita: 5, materializzazione: 4, universalita: 7, visione: 9, intuizione: 7, saggezza: 5 },
-    4: { leadership: 4, cooperazione: 7, creativita: 2, stabilita: 10, liberta: 1, amore: 6, spiritualita: 3, materializzazione: 10, universalita: 2, visione: 5, intuizione: 3, saggezza: 9 },
-    5: { leadership: 7, cooperazione: 4, creativita: 10, stabilita: 2, liberta: 10, amore: 5, spiritualita: 6, materializzazione: 5, universalita: 7, visione: 9, intuizione: 8, saggezza: 5 },
-    6: { leadership: 4, cooperazione: 9, creativita: 7, stabilita: 9, liberta: 3, amore: 10, spiritualita: 6, materializzazione: 7, universalita: 8, visione: 6, intuizione: 7, saggezza: 9 },
-    7: { leadership: 3, cooperazione: 2, creativita: 6, stabilita: 5, liberta: 5, amore: 3, spiritualita: 10, materializzazione: 2, universalita: 9, visione: 10, intuizione: 10, saggezza: 10 },
-    8: { leadership: 10, cooperazione: 4, creativita: 5, stabilita: 9, liberta: 4, amore: 4, spiritualita: 3, materializzazione: 10, universalita: 4, visione: 8, intuizione: 4, saggezza: 7 },
-    9: { leadership: 5, cooperazione: 9, creativita: 8, stabilita: 3, liberta: 7, amore: 10, spiritualita: 10, materializzazione: 3, universalita: 10, visione: 10, intuizione: 9, saggezza: 10 },
-    
-    // Numeri Maestri puri
-    11: { leadership: 7, cooperazione: 9, creativita: 8, stabilita: 3, liberta: 6, amore: 8, spiritualita: 10, materializzazione: 3, universalita: 9, visione: 10, intuizione: 10, saggezza: 9 },
-    22: { leadership: 9, cooperazione: 7, creativita: 6, stabilita: 10, liberta: 4, amore: 7, spiritualita: 8, materializzazione: 10, universalita: 8, visione: 10, intuizione: 8, saggezza: 9 },
-    33: { leadership: 5, cooperazione: 10, creativita: 10, stabilita: 7, liberta: 5, amore: 10, spiritualita: 10, materializzazione: 5, universalita: 10, visione: 9, intuizione: 10, saggezza: 10 },
-    44: { leadership: 10, cooperazione: 6, creativita: 5, stabilita: 10, liberta: 3, amore: 6, spiritualita: 8, materializzazione: 10, universalita: 8, visione: 10, intuizione: 7, saggezza: 10 }
-};
 
-// 2. CONFIGURAZIONE DEI PESI DEI PARAMETRI PER OGNI LIVELLO (Somma libera, usiamo la media pesata)
-const pesiParametri = {
-    io: {
-        leadership: 15, cooperazione: 8, creativita: 8, stabilita: 15, liberta: 12,
-        amore: 5, spiritualita: 2, materializzazione: 15, universalita: 3, visione: 10,
-        intuizione: 2, saggezza: 5
-    },
-    anima: {
-        leadership: 3, cooperazione: 12, creativita: 10, stabilita: 8, liberta: 8,
-        amore: 15, spiritualita: 12, materializzazione: 2, universalita: 10, visione: 5,
-        intuizione: 10, saggezza: 5
-    },
-    destino: {
-        leadership: 10, cooperazione: 8, creativita: 8, stabilita: 10, liberta: 8,
-        amore: 8, spiritualita: 8, materializzazione: 10, universalita: 8, visione: 12,
-        intuizione: 5, saggezza: 10
-    }
-};
 
-// 3. EREDITÀ DEI NUMERI MAESTRI (Blending 70% Maestro / 30% Base Ridotta)
-const ottieniProfiloBlended = (numero) => {
-    const n = Math.abs(numero);
-    const profiloPuro = profiliArchetipi[n];
-    
-    // Se il numero non è presente nella tabella, restituiamo un profilo neutro di fallback
-    if (!profiloPuro) {
-        return profiliArchetipi[1]; 
-    }
 
-    // Mappa delle riduzioni per i Numeri Maestri
-    const riduzioniMaestri = { 11: 2, 22: 4, 33: 6, 44: 8 };
 
-    // Se non è un Maestro, restituisce il profilo originale al 100%
-    if (!riduzioniMaestri[n]) {
-        return { ...profiloPuro };
-    }
-
-    const profiloBaseRidotto = profiliArchetipi[riduzioniMaestri[n]];
-    const profiloBlended = {};
-
-    // Applica la miscelazione 70% Maestro / 30% Ridotto su ciascuna delle 12 chiavi
-    for (const chiave in profiloPuro) {
-        profiloBlended[chiave] = (profiloPuro[chiave] * 0.7) + (profiloBaseRidotto[chiave] * 0.3);
-    }
-
-    return profiloBlended;
-};
-
-// 4. COEFFICIENTE DI RISONANZA ARCHETIPALE (CRA) - Con aggiunta della risonanza 5-33
-const ottieniCRA = (n1, n2) => {
-    const coppia = [Math.abs(n1), Math.abs(n2)].sort((a, b) => a - b).join("-");
-    const risonanze = {
-        "2-6": 4, "7-11": 4, "9-33": 4, "8-44": 4, "4-22": 4,
-        "1-8": 2, "3-5": 2, "5-9": 2, "6-33": 2, "11-22": 2, "22-44": 2, "5-33": 2, // Aggiunto 5-33 per contatto creativo
-        "1-2": -2, "3-4": -2, "5-6": -2, "8-9": -2,
-        "4-5": -4, "7-8": -4, "1-7": -4, "2-8": -4
-    };
-    return risonanze[coppia] !== undefined ? risonanze[coppia] : 0;
-};
-
-// 5. COEFFICIENTE NUMERI MAESTRI (CNM)
-const ottieniCNM = (n1, n2) => {
-    const a = Math.abs(n1);
-    const b = Math.abs(n2);
-    const maestri = [11, 22, 33, 44];
-    if (!maestri.includes(a) || !maestri.includes(b)) return 0;
-    if (a === b) return 4;
-    const coppia = [a, b].sort((x, y) => x - y).join("-");
-    const bonusMaestriDiversi = {
-        "11-22": 2, "22-33": 2, "33-44": 2,
-        "11-33": 1, "22-44": 1
-    };
-    return bonusMaestriDiversi[coppia] !== undefined ? bonusMaestriDiversi[coppia] : 0;
-};
 
 // 6. ASSEGNAZIONE DELLE STELLE PERSONALIZZATA
 const calcolaStelleDaPercentuale = (percentuale) => {
@@ -605,124 +518,173 @@ const calcolaStelleDaPercentuale = (percentuale) => {
     return "☆☆☆☆☆";
 };
 
-// NUOVO: CATEGORIE DI COMPATIBILITÀ E COLORI COORDINATI
-const categoriaCompatibilita = (percentuale) => {
-    if (percentuale >= 90) return { nome: "Armonia Profonda", colore: "#2ec4b6" };
-    if (percentuale >= 82) return { nome: "Grande Sintonia", colore: "#4ade80" };
-    if (percentuale >= 72) return { nome: "Equilibrio Positivo", colore: "#a3e635" };
-    if (percentuale >= 60) return { nome: "Armonia Dinamica", colore: "#facc15" };
-    if (percentuale >= 48) return { nome: "Percorso di Adattamento", colore: "#fb923c" };
-    if (percentuale >= 36) return { nome: "Sfida Costruttiva", colore: "#f87171" };
+function riduciNumero(valore, mantieniMaestri = true) {
+  let n = Math.abs(parseInt(valore, 10) || 0);
+  while (n > 9) {
+    if (mantieniMaestri && (n === 11 || n === 22 || n === 33)) break;
+    n = String(n)
+      .split('')
+      .reduce((acc, cifra) => acc + Number(cifra), 0);
+  }
+  return n;
+}
 
-    return { nome: "Trasformazione Reciproca", colore: "#ef4444" };
+
+// Chiave canonica: es. (11, 8) -> "8-11", (22, 11) -> "11-22"
+function chiaveCoppiaTabella(n1, n2) {
+  const a = Math.abs(parseInt(n1, 10) || 0);
+  const b = Math.abs(parseInt(n2, 10) || 0);
+  return a <= b ? `${a}-${b}` : `${b}-${a}`;
+}
+
+const TABELLA_COMPATIBILITA = {
+  "1-1": { io: 65, anima: 68, destino: 62 },
+  "1-2": { io: 84, anima: 88, destino: 82 },
+  "1-3": { io: 92, anima: 85, destino: 88 },
+  "1-4": { io: 60, anima: 55, destino: 58 },
+  "1-5": { io: 88, anima: 76, destino: 80 },
+  "1-6": { io: 80, anima: 86, destino: 84 },
+  "1-7": { io: 75, anima: 58, destino: 68 },
+  "1-8": { io: 62, anima: 56, destino: 66 },
+  "1-9": { io: 58, anima: 48, destino: 50 },
+  "2-2": { io: 64, anima: 70, destino: 58 },
+  "2-3": { io: 86, anima: 80, destino: 82 },
+  "2-4": { io: 80, anima: 84, destino: 90 },
+  "2-5": { io: 82, anima: 60, destino: 64 },
+  "2-6": { io: 88, anima: 94, destino: 90 },
+  "2-7": { io: 55, anima: 74, destino: 68 },
+  "2-8": { io: 76, anima: 78, destino: 82 },
+  "2-9": { io: 54, anima: 66, destino: 60 },
+  "3-3": { io: 92, anima: 74, destino: 76 },
+  "3-4": { io: 72, anima: 66, destino: 64 },
+  "3-5": { io: 94, anima: 76, destino: 84 },
+  "3-6": { io: 84, anima: 78, destino: 76 },
+  "3-7": { io: 68, anima: 64, destino: 62 },
+  "3-8": { io: 74, anima: 56, destino: 62 },
+  "3-9": { io: 86, anima: 88, destino: 90 },
+  "4-4": { io: 66, anima: 70, destino: 76 },
+  "4-5": { io: 64, anima: 56, destino: 54 },
+  "4-6": { io: 76, anima: 84, destino: 88 },
+  "4-7": { io: 74, anima: 86, destino: 85 },
+  "4-8": { io: 78, anima: 76, destino: 92 },
+  "4-9": { io: 50, anima: 54, destino: 52 },
+  "5-5": { io: 90, anima: 82, destino: 78 },
+  "5-6": { io: 76, anima: 72, destino: 70 },
+  "5-7": { io: 84, anima: 88, destino: 86 },
+  "5-8": { io: 74, anima: 64, destino: 68 },
+  "5-9": { io: 68, anima: 62, destino: 60 },
+  "6-6": { io: 88, anima: 92, destino: 88 },
+  "6-7": { io: 60, anima: 68, destino: 66 },
+  "6-8": { io: 74, anima: 76, destino: 80 },
+  "6-9": { io: 90, anima: 94, destino: 92 },
+  "7-7": { io: 76, anima: 90, destino: 82 },
+  "7-8": { io: 56, anima: 52, destino: 50 },
+  "7-9": { io: 52, anima: 48, destino: 45 },
+  "8-8": { io: 68, anima: 60, destino: 66 },
+  "8-9": { io: 66, anima: 64, destino: 62 },
+  "9-9": { io: 86, anima: 88, destino: 84 },
+  "1-11": { io: 80, anima: 90, destino: 84 },
+  "2-11": { io: 72, anima: 84, destino: 70 },
+  "3-11": { io: 86, anima: 84, destino: 82 },
+  "4-11": { io: 78, anima: 86, destino: 92 },
+  "5-11": { io: 80, anima: 68, destino: 68 },
+  "6-11": { io: 86, anima: 95, destino: 90 },
+  "7-11": { io: 64, anima: 88, destino: 78 },
+  "8-11": { io: 74, anima: 80, destino: 86 },
+  "9-11": { io: 62, anima: 82, destino: 74 },
+  "11-11": { io: 70, anima: 92, destino: 76 },
+  "1-22": { io: 62, anima: 60, destino: 70 },
+  "2-22": { io: 80, anima: 86, destino: 90 },
+  "3-22": { io: 72, anima: 68, destino: 66 },
+  "4-22": { io: 70, anima: 76, destino: 86 },
+  "5-22": { io: 62, anima: 58, destino: 56 },
+  "6-22": { io: 78, anima: 88, destino: 92 },
+  "7-22": { io: 74, anima: 88, destino: 88 },
+  "8-22": { io: 80, anima: 78, destino: 95 },
+  "9-22": { io: 58, anima: 68, destino: 72 },
+  "11-22": { io: 74, anima: 90, destino: 94 },
+  "22-22": { io: 68, anima: 78, destino: 88 },
+  "1-33": { io: 78, anima: 86, destino: 84 },
+  "2-33": { io: 86, anima: 95, destino: 90 },
+  "3-33": { io: 88, anima: 84, destino: 82 },
+  "4-33": { io: 76, anima: 84, destino: 88 },
+  "5-33": { io: 74, anima: 72, destino: 70 },
+  "6-33": { io: 88, anima: 94, destino: 90 },
+  "7-33": { io: 64, anima: 78, destino: 74 },
+  "8-33": { io: 74, anima: 78, destino: 84 },
+  "9-33": { io: 90, anima: 96, destino: 94 },
+  "11-33": { io: 84, anima: 95, destino: 90 },
+  "22-33": { io: 78, anima: 90, destino: 94 },
+  "33-33": { io: 84, anima: 94, destino: 88 },
+  "1-44": { io: 62, anima: 60, destino: 72 },
+  "2-44": { io: 78, anima: 82, destino: 84 },
+  "3-44": { io: 74, anima: 60, destino: 66 },
+  "4-44": { io: 80, anima: 80, destino: 94 },
+  "5-44": { io: 72, anima: 66, destino: 70 },
+  "6-44": { io: 76, anima: 80, destino: 84 },
+  "7-44": { io: 60, anima: 68, destino: 64 },
+  "8-44": { io: 70, anima: 66, destino: 80 },
+  "9-44": { io: 68, anima: 74, destino: 76 },
+  "11-44": { io: 72, anima: 82, destino: 86 },
+  "22-44": { io: 76, anima: 82, destino: 95 },
+  "33-44": { io: 78, anima: 86, destino: 90 },
+  "44-44": { io: 68, anima: 72, destino: 84 }
 };
 
-// 7. UNICO MOTORE DI CALCOLO UNIFICATO PER COMPATIBILITÀ (Versione Ottimizzata e Sensibile)
-const calcolaCompatibilita = (n1, n2, tipo) => {
-    if (!n1 || !n2) return { percentuale: 0, stelle: "☆☆☆☆☆", categoria: "N/A", colore: "#ffffff", cra: 0, cnm: 0 };
+const calcolaCompatibilita = (n1, n2, tipo = "io") => {
+  if (!n1 || !n2) {
+    return { percentuale: 0, stelle: "☆☆☆☆☆", categoria: "N/A", colore: "#ffffff", cra: 0, cnm: 0 };
+  }
 
-    // Recupera i profili blended (70/30 in caso di numeri maestri)
-    const profiloA = ottieniProfiloBlended(n1);
-    const profiloB = ottieniProfiloBlended(n2);
+  const chiave = chiaveCoppiaTabella(n1, n2);
+  const riga = TABELLA_COMPATIBILITA[chiave];
+  const colonna = tipo === "anima" ? "anima" : tipo === "destino" ? "destino" : "io";
 
-    // ✅ Controllo di sicurezza per evitare crash futuri
-    if (!profiloA || !profiloB) {
-        return {
-            percentuale: 24,
-            stelle: "⭐☆☆☆☆",
-            categoria: "Trasformazione Reciproca",
-            colore: "#ef4444",
-            cra: 0,
-            cnm: 0
-        };
-    }
-
-    // Seleziona i pesi in base al tipo ("io", "anima", "destino")
-    const pesiSelezionati = pesiParametri[tipo] || pesiParametri["io"];
-
-    // ✅ Definizione della sensibilità personalizzata per ogni parametro archetipale
-    const sensibilitaParametro = {
-        leadership: 8,
-        cooperazione: 7,
-        creativita: 6,
-        stabilita: 9,
-        liberta: 8,
-        amore: 6,
-        spiritualita: 5,
-        materializzazione: 8,
-        universalita: 5,
-        visione: 7,
-        intuizione: 5,
-        saggezza: 6
-    };
-
-    let sommaDifferenzePesate = 0;
-    let sommaPesi = 0;
-
-    // Calcolo della compatibilità basato sulla distanza dei singoli parametri archetipali
-    for (const chiave in pesiSelezionati) {
-        // ✅ Uso dell'operatore nullish coalescing (??) per preservare i valori validi pari a 0
-        const valoreA = profiloA[chiave] ?? 0;
-        const valoreB = profiloB[chiave] ?? 0;
-        const peso = pesiSelezionati[chiave];
-
-        // Differenza assoluta (scala da 0 a 10)
-        const differenza = Math.abs(valoreA - valoreB);
-        
-        // ✅ Trasformazione in compatibilità usando la sensibilità specifica del parametro (evitando valori negativi)
-        const coeffSensibilita = sensibilitaParametro[chiave] !== undefined ? sensibilitaParametro[chiave] : 8;
-        const compatibilitaParametro = Math.max(0, 100 - (differenza * coeffSensibilita));
-
-        sommaDifferenzePesate += compatibilitaParametro * peso;
-        sommaPesi += peso;
-    }
-
-    // Media pesata iniziale
-    let base = sommaDifferenzePesate / sommaPesi;
-
-    // ✅ Bonus personalizzato quando i partner condividono lo stesso archetipo numerico
-    if (Math.abs(n1) === Math.abs(n2)) {
-        const stessoNum = Math.abs(n1);
-        const bonusStessoNumero = {
-            1: 4,
-            2: 5,
-            3: 4,
-            4: 3,
-            5: 2,
-            6: 5,
-            7: 3,
-            8: 3,
-            9: 5,
-            11: 5,
-            22: 4,
-            33: 6,
-            44: 4
-        };
-        // Applica il bonus specifico, altrimenti usa un default di +4 se il numero non è in tabella
-        base += bonusStessoNumero[stessoNum] ?? 4;
-    }
-
-    // Modificatori CRA e CNM
-    const cra = ottieniCRA(n1, n2);
-    const cnm = ottieniCNM(n1, n2);
-
-    // ✅ Riscrittura pulita e leggibile per definire i limiti della percentuale finale
-    let finale = Math.round(base + cra + cnm);
-    finale = Math.max(24, finale);
-    finale = Math.min(96, finale);
-
+  if (riga && typeof riga[colonna] === "number") {
+    const finale = riga[colonna];
     const infoCategoria = categoriaCompatibilita(finale);
-
-    // ✅ Oggetto restituito super-completo
-    return { 
-        percentuale: finale, 
-        stelle: calcolaStelleDaPercentuale(finale),
-        categoria: infoCategoria.nome,
-        colore: infoCategoria.colore,
-        cra: cra,
-        cnm: cnm
+    return {
+      percentuale: finale,
+      stelle: calcolaStelleDaPercentuale(finale),
+      categoria: infoCategoria.nome,
+      colore: infoCategoria.colore,
+      cra: 0,
+      cnm: 0,
+      fonte: "tabella"
     };
+  }
+
+  // Fallback sul calcolo archetipale solo se la coppia non è presente in tabella
+  return calcolaCompatibilitaArchetipale(n1, n2, tipo);
 };
+
+function ottieniProfiloBlended(valore) {
+  if (valore && typeof valore === 'object') {
+    const num = riduciNumero(valore.io ?? valore.anima ?? valore.destino ?? 1, true);
+    return PROFILI_ARCHETIPO[num] || PROFILI_ARCHETIPO[riduciNumero(num, false)] || PROFILI_ARCHETIPO[1];
+  }
+  const num = riduciNumero(valore, true);
+  return PROFILI_ARCHETIPO[num] || PROFILI_ARCHETIPO[riduciNumero(num, false)] || PROFILI_ARCHETIPO[1];
+}
+
+function ottieniCRA(n1, n2) {
+  const diff = Math.abs(riduciNumero(n1, false) - riduciNumero(n2, false));
+  return diff === 0 ? 6 : diff <= 2 ? 3 : diff >= 6 ? -4 : 0;
+}
+
+function ottieniCNM(n1, n2) {
+  const somma = riduciNumero(riduciNumero(n1, false) + riduciNumero(n2, false), true);
+  return (somma === 11 || somma === 22 || somma === 33) ? 5 : 0;
+}
+
+function categoriaCompatibilita(percentuale) {
+  const p = Number(percentuale) || 0;
+  if (p >= 85) return { nome: 'Sintonia elevata', colore: '#22c55e' };
+  if (p >= 70) return { nome: 'Buona armonia', colore: '#eab308' };
+  if (p >= 50) return { nome: 'Equilibrio da costruire', colore: '#f97316' };
+  return { nome: 'Trasformazione reciproca', colore: '#ef4444' };
+}
+
 
 // ... [Codice intermedio dei nomi dei partner invariato] ...
 
