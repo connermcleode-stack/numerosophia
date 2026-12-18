@@ -10,7 +10,7 @@ window.DESTINO_ANIMA = {
   destino: {
 
 1: {
-  nome: "Il Guerriero (Leader e Pioniere)",
+  nome: "Archetipo: Il Guerriero (Leader e Pioniere)",
   sottotitolo: "Leadership, indipendenza, innovazione e spirito pionieristico",
   introduzione: "Il Destino 1 vi chiama ad affermare la vostra unicità 'nell'arena del mondo'. Avete un potenziale grandioso orientato all'autonomia, all'innovazione e all'adattabilità. Il vostro scopo principale è imparare a gestire le sfide con coraggio e disciplina, difendendo il vostro spazio sacro senza cadere nella dipendenza o nella mediocrità.",
   opportunita: "Forte propensione per l'attività in proprio e la leadership. Capacità contagiosa di adattamento, grande fascino, spinto entusiasmo e spirito pionieristico. Spiccate doti artistiche, commerciali e di grande impatto visivo ed elegante.",
@@ -19,7 +19,7 @@ window.DESTINO_ANIMA = {
   carriera: "Attività in proprio, sport, spettacolo, moda, interior design, architettura, commercio, dirigenza, vendite e politica."
 },
 2: {
-  nome: "Il Fanciullo (Empatico e Mediatore)",
+  nome: "Archetipo: Il Fanciullo (Empatico e Mediatore)",
   sottotitolo: "Sensibilità, intuito, cooperazione e ricerca dell'armonia",
   introduzione: "Il Destino 2 vi chiama a comprendere l'umiltà, la pazienza e l'arte della collaborazione disinteressata. Dotati di profonda sensibilità e intuito, il vostro scopo principale in questa vita è creare ponti, portare pace ed equilibrio tra dare e ricevere, offrendo un supporto prezioso e fedele senza annullare voi stessi.",
   opportunita: "Straordinario intuito, naturale attitudine al lavoro di squadra e di supporto. Personalità pacifica, diplomatica, estremamente affidabile, compassionevole ed onesta. Spiccate inclinazioni artistiche ed espressive (musica, pittura, scrittura).",
@@ -28,7 +28,7 @@ window.DESTINO_ANIMA = {
   carriera: "Assistenza personale, ruoli diplomatici, lavoro sociale, segreteria, organizzazioni benefiche o educative, arte di gruppo (musica, danza, pittura, canto)."
 },
 3: {
-  nome: "Il Giullare (Artista e Comunicatore)",
+  nome: "Archetipo: Il Giullare (Artista e Comunicatore)",
   sottotitolo: "Autoespressione, ottimismo, brillantezza mentale e gioia di vivere",
   introduzione: "Il Destino 3 vi invita ad abbracciare il valore della gioia, della leggerezza e del pensiero positivo. Grazie a una mente vivace e a un naturale carisma, il vostro scopo principale è comunicare, far divertire e portare entusiasmo ed energia nel mondo, esprimendo liberamente i vostri talenti creativi e intellettuali.",
   opportunita: "Lucidità mentale acuta, brillantezza, grande socievolezza ed estro. Naturale senso dell'umorismo e spiccata capacità di autoespressione. Mente veloce nel pianificare, analizzare e memorizzare, con forti attitudini artistiche e comunicative.",
@@ -37,7 +37,7 @@ window.DESTINO_ANIMA = {
   carriera: "Spettacolo, recitazione, scrittura, critica d'arte, ambiente accademico, ricerca scientifica, contabilità, programmazione, analisi di sistemi e gestione aziendale."
 },
 4: {
-  nome: "Il Costruttore (Organizzato e Concreto)",
+  nome: "Archetipo: Il Costruttore (Organizzato e Concreto)",
   sottotitolo: "Stabilità, disciplina, concretezza e senso dell'ordine",
   introduzione: "Il Destino 4 vi chiama a costruire fondamenta solide per il vostro futuro attraverso la pazienza, il metodo e il rispetto delle regole. Con i piedi ben piantati a terra, il vostro scopo principale in questa vita è trasformare le idee in realtà concrete, offrendo affidabilità, struttura e supporto sistematico a voi stessi e agli altri.",
   opportunita: "Straordinaria abilità pratica, precisione ed efficienza organizzativa. Personalità affidabile, metodica, leale, paziente nei dettagli e orientata all'azione concreta. Grande manualità e spiccate capacità nella gestione della materia e del lavoro ben fatto.",
@@ -46,7 +46,7 @@ window.DESTINO_ANIMA = {
   carriera: "Artigianato, edilizia, architettura, ingegneria, economia e finanza, dirigenza aziendale, medicina/chiropratica, insegnamento di arti manuali o fitness, professionismo sportivo e stesura di manuali tecnici."
 },
 5: {
-  nome: "Il Cercatore (Esploratore e Libero Spirito)",
+  nome: "Archetipo: Il Cercatore (Esploratore e Libero Spirito)",
   sottotitolo: "Libertà, versatilità, cambiamento, carisma ed esperienza sensoriale",
   introduzione: "Il Destino 5 vi spinge a liberarvi da ogni costrizione per sperimentare la vita in tutta la sua varietà. Guidati da un profondo bisogno di autonomia e spinti dall'amore per il prossimo, il vostro scopo è imparare a fluire con i cambiamenti, trasformando le avventure, i viaggi e le relazioni in preziosa saggezza e consapevolezza emotiva.",
   opportunita: "Naturale carisma, spiccato intuito, forte magnetismo sociale e grande versatilità. Personalità vivace, dinamica, affettuosa ed estrosa con un'innata sensibilità artistica ed espressiva. Spinta costante all'esplorazione, al viaggio e all'innovazione.",
@@ -55,7 +55,7 @@ window.DESTINO_ANIMA = {
   carriera: "Attività freelance o in proprio, settore turistico ed alberghiero, recitazione e spettacolo, scrittura, arti visive, commercio, imprenditoria, invenzione, politica e riforme sociali."
 },
 6: {
-  nome: "L'Angelo Custode (Protettivo e Mediatore)",
+  nome: "Archetipo: L'Angelo Custode (Protettivo e Mediatore)",
   sottotitolo: "Armonia, responsabilità, creatività, amore per la famiglia ed empatia",
   introduzione: "Il Destino 6 vi invita a ritrovare il cuore e a coltivare l'amore, la tolleranza e la compassione. Dotati di grande sensibilità estetica e spirito umanitario, il vostro scopo è mediare, creare bellezza e prendervi cura degli altri, imparando il 'vivi e lascia vivere' e l'arte del dolce distacco per non farvi travolgere dall'ansia.",
   opportunita: "Straordinario potenziale creativo, profondo senso di responsabilità, altruismo ed spiccato gusto estetico. Inclinazione naturale per la guarigione, l'insegnamento e l'arte. Forte dedizione verso la famiglia, la casa e la tutela degli altri.",
@@ -64,7 +64,7 @@ window.DESTINO_ANIMA = {
   carriera: "Insegnamento, educazione, organizzazioni umanitarie, discipline olistiche e di guarigione, arte, musica, canto, recitazione, interior design, moda e diplomazia."
 },
 7: {
-  nome: "Il Saggio (Filosofo e Mistico)",
+  nome: "Archetipo: Il Saggio (Filosofo e Mistico)",
   sottotitolo: "Introspezione, ricerca della verità, filosofia e apprendimento esperienziale",
   introduzione: "Il Destino 7 vi chiama a superare le illusioni materiali per cercare la verità profonda delle cose. Spinti da un forte spirito analitico e dal bisogno di comprendere ogni 'perché', il vostro scopo è trasformare le lezioni della vita in profonda saggezza, imparando attraverso l'esperienza diretta, la solitudine interiore e la condivisione dell'insegnamento.",
   opportunita: "Profonda forza d'animo, attitudine stoica e innata vocazione filosofica. Mente analitica, perfezionista e votata allo studio. Grande affidabilità, forte senso della giustizia e naturale predisposizione a diventare maestri ed esperti del proprio settore.",
@@ -73,7 +73,7 @@ window.DESTINO_ANIMA = {
   carriera: "Insegnamento, ricerca scientifica, filosofia, settore legale e giudiziario, ambito spirituale e umanitario, chirurgia, falegnameria e professioni che richiedono l'uso di strumenti di precisione."
 },
 8: {
-  nome: "Il Sovrano (Realizzatore e Stratega)",
+  nome: "Archetipo: Il Sovrano (Realizzatore e Stratega)",
   sottotitolo: "Indipendenza, autorevolezza, saggezza, potere organizzativo e rigore",
   introduzione: "Il Destino 8 vi chiama a padroneggiare le leggi della materia e dell'equilibrio, trasformando la saggezza interiore in azione autonoma e di successo. Dotati di grande energia psicofisica e acume psicologico, il vostro scopo è gestire il potere con responsabilità e superare le barriere emotive per esprimere liberamente l'amore e la compassione.",
   opportunita: "Straordinaria forza di carattere, indipendenza e capacità organizzative. Naturale predisposizione per ruoli di alta responsabilità, prestigio e finanza. Forte sensibilità ed innata protezione verso le creature vulnerabili (bambini, anziani, animali).",
@@ -82,7 +82,7 @@ window.DESTINO_ANIMA = {
   carriera: "Dirigenza aziendale, finanza, banche, imprenditoria, turismo, recitazione, protezione degli animali ed enti benefici o assistenziali."
 },
 9: {
-  nome: "Il Liberatore (Ispiratore e Umanitario)",
+  nome: "Archetipo: Il Liberatore (Ispiratore e Umanitario)",
   sottotitolo: "Idealismo, responsabilità, amore incondizionato e vocazione artistica",
   introduzione: "Il Destino 9 vi invita a guidare ed ispirare gli altri ponendo sempre l'essere umano al di sopra della materia. Dotati di profonda sensibilità e vena drammatica, il vostro scopo è risvegliare le coscienze, superare i limiti dell'ego e portare armonia nel mondo traducendo i vostri elevati ideali in azioni concrete.",
   opportunita: "Forte carisma magnetico, spiccato senso di responsabilità, estrema onestà e profondo idealismo. Innata predisposizione per l'arte drammatica, la medicina e il servizio umanitario. Straordinario dono di ispirare, ascoltare ed elevare i talenti altrui.",
@@ -91,7 +91,7 @@ window.DESTINO_ANIMA = {
   carriera: "Attività umanitarie e sociali, arte e teatro drammatico, medicina e terapie olistiche, ricerca e investigazione, istituzioni religiose, amministrazione scolastica e scientifica."
 },
 11: {
-  nome: "Il Genio (Ispiratore e Visionario)",
+  nome: "Archetipo: Il Genio (Ispiratore e Visionario)",
   sottotitolo: "Elevata intuizione, visione spirituale, sensibilità cosmica ed etica",
   introduzione: "Il Destino 11 vi chiama a fungere da ponte tra il piano spirituale e quello terreno, canalizzando un'energia di altissima frequenza. Dotati di profondo intuito e visione cosmica, il vostro scopo è guidare ed ispirare gli altri verso una nuova consapevolezza, integrando i più alti valori morali nella vita quotidiana.",
   opportunita: "Straordinario intuito, elevato senso etico e morale, grande potere di ispirazione e visione artistico-creativa. Naturale inclinazione per la raffinatezza, la cultura e il benessere collettivo. Capacità unica di risvegliare la consapevolezza altrui.",
@@ -100,7 +100,7 @@ window.DESTINO_ANIMA = {
   carriera: "Maestri di crescita personale, educatori, assistenti sociali, guide spirituali, designer, inventori, professioni olistiche, insegnamento di materie culturali e artistiche ad alto valore etico."
 },
 22: {
-  nome: "Il Creatore (Architetto Celeste e Mastro Costruttore)",
+  nome: "Archetipo: Il Creatore (Architetto Celeste e Mastro Costruttore)",
   sottotitolo: "Potenziale illimitato, visione globale, leadership strategica e pragmatismo",
   introduzione: "Il Destino 22 vi affida la straordinaria missione di dare forma concreta a grandi progetti destinati al beneficio della collettività. Unendo la profonda intuizione spirituale (doppio 2) con una straordinaria forza pratica (vibrazione del 4), il vostro scopo è orchestrare e realizzare idee astratte su scala globale con efficienza e tenacia.",
   opportunita: "Apprendimento sorprendentemente rapido, eccezionali doti organizzative, leadership naturale e autocontrollo emotivo. Grande sensibilità e intuito orientati al benessere dell'umanità. Capacità di gestire enormi responsabilità rimanendo caldi, lucidi e focalizzati anche in situazioni complesse.",
@@ -109,7 +109,7 @@ window.DESTINO_ANIMA = {
   carriera: "Leadership nell'alta dirigenza aziendale, politica e diplomazia, regia, grandi opere umanitarie o culturali, architettura e ingegneria, informatica e tecnologia avanzata, insegnamento e scrittura."
 },
 33: {
-  nome: "Il Maestro (Guida Spirituale e Amore Cristico)",
+  nome: "Archetipo: Il Maestro (Guida Spirituale e Amore Cristico)",
   sottotitolo: "Amore incondizionato, servizio all'umanità, creatività elevata ed empatia",
   introduzione: "Il Destino 33 rappresenta il massimo potenziale di guarigione, insegnamento e servizio disinteressato. Unendo l'espressione e la creatività del 3 al senso di responsabilità e armonia del 6 (3+3), il vostro scopo è incarnare l'amore incondizionato e guidare gli altri verso la guarigione emotiva e spirituale con totale dedizione.",
   opportunita: "Straordinaria capacità di ascolto e compassione, carisma naturale, doti di guarigione e grande creatività comunicativa. Innata propensione al sacrificio nobile per il bene della comunità e spiccata sensibilità artistica o pedagogica.",
@@ -118,7 +118,7 @@ window.DESTINO_ANIMA = {
   carriera: "Guida spirituale, terapeuta olistico, medico, insegnante e formatore, artista impegnato, leader di organizzazioni umanitarie o di volontariato, formatore e mediatore."
 },
 44: {
-  nome: "Lo Sciamano (Guaritore e Custode della Terra)",
+  nome: "Archetipo: Lo Sciamano (Guaritore e Custode della Terra)",
   sottotitolo: "Visione sistemica, stabilità, maestria materiale e grandi realizzazioni",
   introduzione: "Il Destino 44 combina la straordinaria capacità organizzativa e metodica del 4 raddoppiata con la frequenza dell'8 (4+4), portando il potere di costruire strutture etiche ed eccezionalmente solide per il futuro dell'umanità. Il vostro scopo è gestire il potere e la materia con la massima integrità morale.",
   opportunita: "Eccezionale senso pratico, mente strategica di alto livello, immensa tenacia e perseveranza. Naturale capacità di gestire progetti di enorme portata, combinando l'etica con la concretezza economica ed esecutiva.",
@@ -127,7 +127,7 @@ window.DESTINO_ANIMA = {
   carriera: "Grandi progetti d'ingegneria o architettura, alta finanza internazionale, direzione di istituzioni, pianificazione strategica globale, gestione di fondazioni e grandi imprese."
 },
 13: {
-  nome: "L'Alchimista (Prova Karmica del Costruttore)",
+  nome: "Archetipo: L'Alchimista (Prova Karmica del Costruttore)",
   sottotitolo: "Numero Karmico: Superamento della pigrizia, lavoro costante e rinnovamento",
   introduzione: "Il Destino Karmico 13 indica che l'anima è chiamata a trasformare le resistenze passate legate alla pigrizia o alla ricerca di scorciatoie. Il vostro scopo è forgiare la forza di volontà attraverso il lavoro metodico, la disciplina e l'accettazione dei cicli di morte e rinascita interiore.",
   opportunita: "Immensa capacità di rigenerazione, tenacia ferrea, senso pratico e grande abilità nel ricostruire su basi solide anche dopo profondi stravolgimenti della vita.",
@@ -136,7 +136,7 @@ window.DESTINO_ANIMA = {
   carriera: "Settore edile o strutturale, ristrutturazioni, agricoltura, chirurgia, psicologia del profondo, gestione delle crisi e pianificazione organizzativa."
 },
 14: {
-  nome: "L'Amante (Prova Karmica del Cercatore)",
+  nome: "Archetipo: L'Amante (Prova Karmica del Cercatore)",
   sottotitolo: "Numero Karmico: Superamento degli eccessi, flessibilità e rispetto dei limiti",
   introduzione: "Il Destino Karmico 14 porta con sé la lezione karmica dell'uso corretto della libertà. Indica la necessità di superare tendenze passate legate ad abusi sensoriali, instabilità o irresponsabilità, imparando a gestire il cambiamento e l'avventura con costante moderazione.",
   opportunita: "Versatilità, dinamismo, intuito brillante, capacità di adattarsi rapidamente alle novità e di ispirare gli altri attraverso l'esperienza diretta e la comunicazione.",
@@ -145,7 +145,7 @@ window.DESTINO_ANIMA = {
   carriera: "Turismo, comunicazione, viaggio e reportage, commercio internazionale, mediazione, sport e attività all'aria aperta."
 },
 16: {
-  nome: "Il Perfezionista (Prova karmica del Saggio)",
+  nome: "Archetipo: Il Perfezionista (Prova karmica del Saggio)",
   sottotitolo: "Numero Karmico: Ridimensionamento dell'orgoglio, intuito e verità profonda",
   introduzione: "Il Destino Karmico 16 vi invita a disfare le costruzioni illusorie dell'ego e dell'orgoglio elaborate in passato. Attraverso improvvisi cambi di rotta o crolli di certezze esteriori, il vostro scopo è scoprire la vera essenza spirituale e fondare la vita sulla verità autentica.",
   opportunita: "Profondo intuito spirituale, capacità di vedere oltre le apparenze, ricerca costante della verità e grande potenziale di risveglio interiore e di trasformazione personale.",
@@ -155,7 +155,7 @@ window.DESTINO_ANIMA = {
 },
 
 19: {
-  nome: "Il Condottiero (Prova Karmica del Guerriero)",
+  nome: "Archetipo: Il Condottiero (Prova Karmica del Guerriero)",
   sottotitolo: "Numero Karmico: Superamento dell'egocentrismo, collaborazione e indipendenza",
   introduzione: "Il Destino Karmico 19 richiede di sanare memorie karmiche legate all'abuso di potere, all'egocentrismo o al rifiuto di chiedere aiuto. Il vostro scopo è sviluppare una vera indipendenza e una leadership carismatica ma aperta all'ascolto, mettendo il proprio valore al servizio degli altri.",
   opportunita: "Grande forza di volontà, carisma brillante, creatività, capacità di guida ed eccezionale potenziale di realizzazione personale e professionale.",
