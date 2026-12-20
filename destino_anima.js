@@ -170,7 +170,7 @@ window.DESTINO_ANIMA = {
 anima: {
 
 1: {
-  nome: "Il Guerriero (L'Anelito all'Autonomia e alla Scintilla Divina)",
+  nome: "Archetipo: Il Guerriero (L'Anelito all'Autonomia e alla Scintilla Divina)",
   sottotitolo: "Spinta all'autenticità, discernimento spirituale e superamento dell'Ego",
   introduzione: "Nel profondo, l'Anima 1 aspira alla totale libertà d'essere e alla manifestazione della propria unicità. È la scintilla spirituale che spinge a sconfiggere il 'drago' interiore (l'ombra e l'ego), trasformando la spada in uno strumento di luce, giustizia e chiarezza per orientare la propria vita con coraggio e nobiltà d'intento.",
   opportunita: "Straordinaria forza di volontà interiore, spirito pioniere, innato discernimento tra ciò che è vero e ciò che è falso, e capacità di evolvere fino al livello di 'Guerriero Consapevole', agendo con gentilezza e compassione.",
@@ -179,7 +179,7 @@ anima: {
   carriera: "Percorsi e vocazioni autonome che richiedano innovazione, visione futuristica, capacità di aprire nuove strade ed esercizio di una guida etica e libera da condizionamenti."
 },
 2: {
-  nome: "Il Fanciullo (L'Anelito all’Innocenza e alla Armonia Simbiotica)",
+  nome: "Archetipo: Il Fanciullo (L'Anelito all’Innocenza e alla Armonia Simbiotica)",
   sottotitolo: "Spinta all'unione, recettività spirituale e risveglio del Bambino Interiore",
   introduzione: "Nel profondo dell'Anima, il Numero 2 custodisce la memoria della pace originaria (il 'giardino dell'Eden'). È il desiderio spirituale di vivere nell'amore incondizionato, nella grazia e nel sentimento puro, vedendo il mondo con la meraviglia del fanciullo e creando ponti di armonia, ascolto ed empatia con ogni creatura.",
   opportunita: "Dono della pura empatia, sensibilità poetica e artistica, innata capacità di portare pace e conciliazione nei cuori altrui, e la fede semplice capace di aprirsi alla grazia della vita.",
@@ -188,7 +188,7 @@ anima: {
   carriera: "Attività di ascolto e supporto psicologico, cammini di cura o mediazione, discipline artistiche (musica, danza, poesia) e tutte le vocazioni che richiedono empatia, accoglienza e capacità di nutrire gli altri."
 },
 3: {
-  nome: "Il Giullare (L'Anelito alla Gioia e al Messaggio Divino)",
+  nome: "Archetipo: Il Giullare (L'Anelito alla Gioia e al Messaggio Divino)",
   sottotitolo: "Spinta alla gioia di vivere, canale d'espressione sacra e risveglio del Messaggero",
   introduzione: "Nel profondo dell'Anima, il Numero 3 incarna il desiderio di celebrare la bellezza della creazione. È la spinta spirituale che riconosce il mondo come un grande teatro divino, anelando a manifestare la propria luce attraverso la gioia, l'arte e la parola, per portare guarigione e sollievo al cuore degli altri senza prendere l'Ego troppo sul serio.",
   opportunita: "Ispirazione ed estro creativo inesauribili, spontaneità, facilità di immedesimazione empatica e l'evoluzione al livello di 'Messaggero Illuminato', capace di unire cielo e terra veicolando verdadi profonde con grazia e leggerezza.",
@@ -197,7 +197,7 @@ anima: {
   carriera: "Canali espressivi d'avanguardia, arti performative con finalità elevata, insegnamento o divulgazione creativa, e tutte le vocazioni che usano la parola e la bellezza per risvegliare le coscienze."
 },
 4: {
-  nome: "Il Costruttore (L'Anelito all'Ordine Cosmico e alla Custodia Sacra)",
+  nome: "Archetipo: Il Costruttore (L'Anelito all'Ordine Cosmico e alla Custodia Sacra)",
   sottotitolo: "Spinta alla stabilità interiore, unione tra Cielo e Terra e radicamento profondo",
   introduzione: "Nel profondo dell'Anima, il Numero 4 custodisce l'energia vitale come la Terra custodisce il seme. È l'anelito spirituale alla stabilità vera, all'integrità e all'armonia della materia. La sua missione profonda è unire il braccio orizzontale dell'immanenza con quello verticale della trascendenza, facendosi tempio e colonna portante della Giustizia divina e dell'ordine cosmico.",
   opportunita: "Fermezza, lealtà ed etica incrollabili, innata capacità di concretizzare idee spirituali in opere materiali durature, forte connessione con le energie della Natura e padronanza della pazienza costruttiva.",
@@ -206,7 +206,7 @@ anima: {
   carriera: "Vocazioni legate alla cura e alla guarigione corporea, progetti ecologici e di tutela della Natura, architettura sacra o strutturazione di istituzioni etiche a beneficio del benessere collettivo."
 },
 5: {
-  nome: "Il Cercatore (L'Anelito alla Libertà Sacra e al Viaggio Interiore)",
+  nome: "Archetipo: Il Cercatore (L'Anelito alla Libertà Sacra e al Viaggio Interiore)",
   sottotitolo: "Spinta alla trasformazione, esplorazione sensoriale e ricerca della Verità",
   introduzione: "Nel profondo dell'Anima, il Numero 5 ricerca la divinità e la totalità attraverso l'esperienza diretta della vita e dei sensi (lo spirito dionisiaco). È l'anelito alla libertà assoluta dai dogmi e dalle catene, una spinta mistica che riconosce nel mondo e nel corpo il campo di sperimentazione per comprendere che il vero 'viaggio' sacro avviene all'interno di se stessi.",
   opportunita: "Straordinario carisma e magnetismo, grande adattabilità ai cambiamenti della vita, sensibilità sensoriale ed estatica, e la capacità di evolvere fino al 'Viaggio Interiore', trasformando la curiosità mondana in ricerca spirituale.",
@@ -215,7 +215,7 @@ anima: {
   carriera: "Percorsi di esplorazione e divulgazione, arti visive ed espressive, discipline orientate al lavoro sul corpo e sui sensi, e tutte le vocazioni eclettiche e non convenzionali che richiedano apertura mentale e spirito pionieristico."
 },
 6: {
-  nome: "L'Angelo Custode (L'Anelito all'Armonia e alle Nozze Mistiche)",
+  nome: "Archetipo: L'Angelo Custode (L'Anelito all'Armonia e alle Nozze Mistiche)",
   sottotitolo: "Spinta alla bellezza elevata, nutrimento dell'anima ed equilibrio nel dono",
   introduzione: "Nel profondo dell'Anima, il Numero 6 ricerca l'unione perfetta (l'archetipo di Eros), il compimento della Bellezza e l'armonia tra Cielo e Terra. È la spinta spirituale ad accudire, proteggere ed educare l'umanità, scorgendo il valore sacro dell'amore, del matrimonio mistico e della cooperazione fra anime.",
   opportunita: "Immenso senso di dedizione e compassione, forte sensibilità artistica ed estetica come via di elevazione, innata capacità di creare ambienti armoniosi e vocazione all'accudimento evolutivo degli altri.",
@@ -224,7 +224,7 @@ anima: {
   carriera: "Percorsi di sviluppo del potenziale umano (psicologia, pedagogia, scienze umane), arti visive e decorative, artigianato estetico, guarigione e tutte le missioni dedicate alla salvaguardia del benessere e dell'armonia collettiva."
 },
 7: {
-  nome: "Il Saggio (L'Anelito alla Verità Sacra e alla Luce della Coscienza)",
+  nome: "Archetipo: Il Saggio (L'Anelito alla Verità Sacra e alla Luce della Coscienza)",
   sottotitolo: "Spinta alla ricerca interiore, percezione sottile e trascendenza dell'Ego",
   introduzione: "Nel profondo dell'Anima, il Numero 7 aspira a comprendere i misteri dell'esistenza e l'ordine invisibile del Cosmo. È il sentiero mistico e rituale dell'anima che cerca la Verità, scorgendo oltre la dualità della materia grazie all'apertura del 'Terzo Occhio' e alla contemplazione del Sacro.",
   opportunita: "Straordinaria energia psichica e intuizione profonda, naturale attitudine alla meditazione e alla comprensione dei simboli, ricerca della perfezione interiore e capacità di raggiungere la saggezza spirituale che unifica tutti i sentieri.",
@@ -233,7 +233,7 @@ anima: {
   carriera: "Vocazioni legate alla ricerca metafisica e spirituale, psicologia del profondo, arti contemplative (come la musica e la geometria sacra), discipline olistiche e percorsi di conoscenza interiore."
 },
 8: {
-  nome: "Il Sovrano (L'Anelito al Potere Sacro e all'Unione di Spirito e Materia)",
+  nome: "Archetipo: Il Sovrano (L'Anelito al Potere Sacro e all'Unione di Spirito e Materia)",
   sottotitolo: "Spinta alla sovranità etica, servizio alla terra ed equilibrio karmico",
   introduzione: "Nel profondo dell'Anima, il Numero 8 agisce come tramite tra il mondo delle idee e quello delle forme tangibili. È l'anelito spirituale a riportare l'equilibrio e l'ordine nel 'regno', dove la gestione del potere e delle risorse materiali non serve all'Ego, ma diventa uno strumento per guarire, prosperare ed elevare l'umanità (fino a sfiorare la vibrazione del Maestro 44, lo Sciamano).",
   opportunita: "Straordinaria forza psicofisica e autorità morale, capacità di radicare principi spirituali nella materia, maestria nel gestire la legge di causa-effetto (Karma) e vocazione a mettere il proprio potere al servizio del benessere collettivo.",
@@ -242,7 +242,7 @@ anima: {
   carriera: "Progetti planetari a impatto sociale ed ecologico, guida di organizzazioni benefiche o etiche, medicina olistica e psicologia del profondo, e tutte le posizioni di leadership in cui la prosperità materiale viene messa al servizio dello Spirito."
 },
 9: {
-  nome: "Il Liberatore (L'Anelito all'Amore Incondizionato e alla Fratellanza Universale)",
+  nome: "Archetipo: Il Liberatore (L'Anelito all'Amore Incondizionato e alla Fratellanza Universale)",
   sottotitolo: "Spinta alla purificazione dell'Ego, canale di guarigione e compassione universale",
   introduzione: "Nel profondo dell'Anima, il Numero 9 è il tramite tra la mente universale e il mondo. È la spinta mistica che riconosce la bellezza come strumento di liberazione delle coscienze, anelando ad amare oltre i confini ristretti dell'Ego o della coppia per diffondere nel mondo un messaggio di compassione, perdono e fratellanza.",
   opportunita: "Ispirazione ed estro artistico-musicale elevati, immensa generosità e carisma spirituale, innata capacità di catarsi emotiva ed evoluzione al livello di 'Filosofo dell'Anima' capace di donare amore incondizionato.",
@@ -251,7 +251,7 @@ anima: {
   carriera: "Arti catartiche e musicali con finalità evolutiva, vocazioni nella medicina olistica e nella guarigione dell'anima, insegnamento illuminato, filosofia e tutte le missioni a tutela dell'umanità e della fratellanza."
 },
 11: {
-  nome: "Il Genio (L'Anelito all'Ispirazione Divina e al Risveglio delle Coscienze)",
+  nome: "Archetipo: Il Genio (L'Anelito all'Ispirazione Divina e al Risveglio delle Coscienze)",
   sottotitolo: "Spinta alla canalizzazione sottile, al riscatto della ferita e al ruolo di Messaggero di Luce",
   introduzione: "Nel profondo dell'Anima, il Numero Maestro 11 aspira a fungere da tramite o canale tra la mente cosmica e il mondo materiale. È il sentiero del 'figlio delle stelle' che, portando in sé una naturale diversità e superando le proprie prove interiori, desidera ispirare gli altri, svelare i misteri dello spirito ed elevare le coscienze verso una nuova era.",
   opportunita: "Straordinaria intuizione e sensibilità metafisica, carisma sognatore, capacità di assorbire e trasmutare le sofferenze dell'esistenza (come la Fenice) ed elevato talento nel canalizzare idee profetiche e miracoli di sincronicità.",
@@ -260,7 +260,7 @@ anima: {
   carriera: "Canale di crescita personale e spirituale (astrologia, numerologia, discipline olistiche e di guarigione), psicologia del profondo, arti visionarie (poesia, pittura, musica, teatro) e ogni percorso che consenta di ispirare una vasta collettività."
 },
 22: {
-  nome: "Il Creatore di Mondi (L'Anelito al Pensiero Creativo e alla Manifestazione Sacra)",
+  nome: "Archetipo:Il Creatore di Mondi (L'Anelito al Pensiero Creativo e alla Manifestazione Sacra)",
   sottotitolo: "Spinta all'architettura cosmica, sintesi di pragmatismo e misticismo, risanamento tangibile",
   introduzione: "Nel profondo dell'Anima, il Numero Maestro 22 incarna l'energia dell'Architetto Celeste. È l'anelito spirituale a tradurre i sogni della mente cosmica in strutture concrete, utilizzando la legge per cui l'energia segue il pensiero, con lo scopo di risanare e portare prosperità e bellezza alla comunità.",
   opportunita: "Potere illimitato di manifestazione e creatività pragmatica, straordinaria forza catalizzatrice, intuizione dei principi sacri della materia (simboleggiati dalla Squadra e dal Compasso) e capacità di co-creare consapevolmente col Divino.",
@@ -269,7 +269,7 @@ anima: {
   carriera: "Grandi opere pubbliche o comunitarie, architettura e ingegneria etica/ecologica, gestione di organizzazioni di risanamento sociale, design trasformativo e tutte le posizioni in cui si concretizzano progetti ambiziosi a beneficio dell'umanità."
 },
 33: {
-  nome: "Il Maestro (L'Anelito alla Compassione Incondizionata e alla Redenzione dell'Amore)",
+  nome: "Archetipo: Il Maestro (L'Anelito alla Compassione Incondizionata e alla Redenzione dell'Amore)",
   sottotitolo: "Spinta alla vibrazione cristica, alla coerenza spirituale e alla comunione profonda",
   introduzione: "Nel profondo dell'Anima, il Numero Maestro 33 (chiamato anche 'Vibrazione di Cristo') aspira all'unione sacra con il Verbo/Logos per mezzo dell'amore assoluto. È la spinta mistica a calarsi nel dolore dell'umanità e ad agire come specchio di luce, guidando gli altri con l'esempio verso la soglia della propria sapienza interiore.",
   opportunita: "Immensa capacità di immedesimazione ed empatia senza giudizio, carisma spirituale ed educativo, naturale inclinazione alla comunione con il Sé (Brahman) e facoltà di compiere 'miracoli' tramite il salto quantico della fede pura.",
@@ -278,7 +278,7 @@ anima: {
   carriera: "Guida e insegnamento spirituale, aiuto ed educazione di categorie vulnerabili (assistenza sociale, psicologica, filantropia), leadership olistica e caritatevole, e percorsi di consapevolezza orientati al risveglio delle coscienze."
 },
 44: {
-  nome: "Lo Sciamano (L'Anelito al Ripristino dell'Equilibrio e alla Guarigione della Terra)",
+  nome: "Archetipo: Lo Sciamano (L'Anelito al Ripristino dell'Equilibrio e alla Guarigione della Terra)",
   sottotitolo: "Spinta alla riconnessione con Gaia, al viaggio iniziatico e alla trasmutazione della ferita",
   introduzione: "Nel profondo dell'Anima, il Numero Maestro 44 aspira a ripristinare l'equilibrio sacro tra mente, corpo e natura. È la spinta mistica dello 'Sciamano' che, avendo vissuto il disagio o la malattia come messaggeri di consapevolezza, trasforma la propria ferita interiore in un canale di guarigione, battendosi per la salvaguardia di Madre Terra e degli esseri più vulnerabili.",
   opportunita: "Straordinaria riserva di energia vitale e radicamento (sintesi di 4 e 8), profondo intuito psicosomatico, sensibilità ecologica e capacità di trascendere la realtà ordinaria attraverso l'ascolto delle sincronicità e dei simboli.",
@@ -287,7 +287,7 @@ anima: {
   carriera: "Discipline olistiche e di guarigione corporea (fisioterapia, chiropratica, pranoterapia, riflessologia, reiki), medicina veterinaria e cura degli animali, ecologia e attivismo ambientale, riforme sociali ed etiche a tutela della comunità."
 },
 13: {
-  nome: "L'Alchimista (La Prova Karmica della Materia e della Metamorfosi)",
+  nome: "Archetipo: L'Alchimista (La Prova Karmica della Materia e della Metamorfosi)",
   sottotitolo: "Spinta alla trasmutazione dell'Ombra, all'accettazione del cambiamento e al risveglio dello Spirito",
   introduzione: "Nel profondo dell'Anima, il Numero Karmico 13 incarna la prova suprema della materia: imparare a non identificarsi con la forma transitoria ma con la luce eterna del Sé. È l'anelito spirituale alla liberazione e all'individuazione, che vede nel destino un alleato e nella realtà esterna uno specchio per guarire le parti rinnegate di sé.",
   opportunita: "Straordinaria capacità di rigenerazione e rinascita dalle crisi, intuito alchemico nel trasformare la sofferenza in consapevolezza, ed elevate potenzialità di integrazione tra mente, corpo e spirito.",
@@ -296,7 +296,7 @@ anima: {
   carriera: "Percorsi di psicologia transpersonale, arti di guaritore/alchimista olistico, attività di ristrutturazione e trasformazione profonda (personale, sociale o materiale) e percorsi orientati alla ricerca spirituale e interiore."
 },
 14: {
-  nome: "L'Amante (La Prova Karmica del Desiderio e dell'Armonia Sensoriale)",
+  nome: "Archetipo: L'Amante (La Prova Karmica del Desiderio e dell'Armonia Sensoriale)",
   sottotitolo: "Spinta all'integrazione tra eros e spirito, al superamento delle dipendenze e alla presenza nell'istante",
   introduzione: "Nel profondo dell'Anima, il Numero Karmico 14 affronta la prova legata al mondo dei sensi e delle passioni. È l'anelito a trascendere la brama compulsiva di stimoli esterni — usata per compensare un senso di vuoto — riscoprendo la sessualità e il piacere come veicoli sacri di connessione spirituale e di profonda presenza nell'istante presente.",
   opportunita: "Elevata sensibilità ed empatia magnetica nelle relazioni, naturale capacità di godere della bellezza e della vita senza colpa, e intuito sottile nell'armonizzare le polarità della materia e dello spirito.",
@@ -305,7 +305,7 @@ anima: {
   carriera: "Arti espressive e sensorie (musica, danza, pittura), percorsi di benessere olistico e tantra, relazioni pubbliche, mediazione affettiva/di coppia e ogni professione che richieda magnetismo e sensibilità emotiva."
 },
 16: {
-  nome: "Il Perfezionista (La Prova Karmica della Mente e della Caduta dell'Ego)",
+  nome: "Archetipo: Il Perfezionista (La Prova Karmica della Mente e della Caduta dell'Ego)",
   sottotitolo: "Spinta al bilanciamento tra mente e cuore, all'umiltà e all'integrazione dell'Ombra",
   introduzione: "Nel profondo dell'Anima, il Numero Karmico 16 affronta la prova del regno mentale e della presunzione dell'Io. È l'anelito a superare il perfezionismo nevrotico e la spinta all'assolutismo, comprendendo che la vera conoscenza nasce dalla sintesi tra l'intelletto e la compassione del cuore, radicata nella terra.",
   opportunita: "Elevate capacità analitiche e intuitive, potenziale capacità di profonda rinascita dopo il crollo delle illusioni egoiche, e naturale predisposizione al risveglio spirituale attraverso la via dell'umiltà.",
@@ -314,7 +314,7 @@ anima: {
   carriera: "Percorsi di ricerca filosofica o spirituale, psicologia e integrazione dell'Ombra, architettura o ristrutturazione trasformativa, e ogni ambito professionale che richieda discernimento analitico unito a una guida etica ed empatica."
 },
 19: {
-  nome: "Il Condottiero (La Prova Karmica dell'Ego e dell'Azione Ispirata)",
+  nome: "Archetipo: Il Condottiero (La Prova Karmica dell'Ego e dell'Azione Ispirata)",
   sottotitolo: "Spinta alla resa alla volontà divina, al servizio disinteressato e al distacco dai risultati",
   introduzione: "Nel profondo dell'Anima, il Numero Karmico 19 affronta la prova finale del viaggio dell'Eroe: il superamento delle pretese dell'ego. È l'anelito spirituale a porsi al servizio dell'umanità, apprendendo l'arte del 'fare senza fare' e agendo non per ambizione o ansia da prestazione, ma come strumento dell'amore universale e della volontà cosmica.",
   opportunita: "Straordinaria forza di visione e leadership etica, capacità di agire con totale determinazione ed efficacia rimanendo centrato nel Sé, e potenziale di profonda trasformazione spirituale attraverso il servizio.",
@@ -327,7 +327,7 @@ anima: {
 //PERSONA
   persona: {
 1: {
-  nome: "Il Guerriero (La Maschera dell'Autonomia e del Pioniere)",
+  nome: "Archetipo: Il Guerriero (La Maschera dell'Autonomia e del Pioniere)",
   sottotitolo: "Immagine di forte indipendenza, assertività, determinazione e confini ben definiti",
   introduzione: "Agli occhi del mondo, la Persona 1 si presenta come un individuo carismatico, autonomo e sicuro di sé, pronto ad affrontare la vita con uno spirito indomabile. È la 'maschera' di chi non sopporta di essere dominato o di ricevere ordini: proietta un'immagine di forte individualismo, leadership naturale e capacità strategica, tesa a delimitare chiaramente il proprio territorio e i propri confini per non subire ingerenze esterne.",
   opportunita: "Presenza sociale d'impatto e autorevole, capacità di ispirare rispetto e di guidare gli altri, approccio pratico e innovativo di fronte alle sfide quotidiane, ed eccellente attitudine a proteggere la propria sfera d'azione.",
@@ -336,7 +336,7 @@ anima: {
   carriera: "Ruoli visibili di comando e autonomia: libera professione, imprenditoria, direzione di progetti innovativi, avanguardia tecnica o artistica, coaching e qualsiasi contesto in cui si richieda un pioniere capace di decidere e agire in prima persona."
 },
 2: {
-  nome: "Il Fanciullo (La Maschera della Mediazione e dell'Empatia)",
+  nome: "Archetipo: Il Fanciullo (La Maschera della Mediazione e dell'Empatia)",
   sottotitolo: "Presenza gentile, tatto, attitudine diplomatica e ricerca costante di armonia",
   introduzione: "Agli occhi del mondo, la Persona 2 appare come una figura dolce, accogliente e profondamente empatica, capace di ingentilire qualsiasi ambiente con la sola presenza. È la 'maschera' del pacificatore e del mediatore nato: proietta un'immagine di grande ascolto, lealtà e sensibilità, mostrandosi sempre disponibile ad appianare i conflitti e a colmare le distanze tra gli individui con straordinario tatto e umiltà.",
   opportunita: "Innata capacità diplomatica, intuito relazionale, attitudine ad abbellire e creare un'atmosfera serena, ed eccellente talento nel ruolo di prezioso collaboratore o braccio destro fidato su cui poter sempre contare.",
@@ -345,7 +345,7 @@ anima: {
   carriera: "Ruoli di mediazione e supporto organizzativo: diplomazia, segreteria di alto livello, psicologia e counseling, professioni di cura o assistenza, oltre a contesti artistici e musicali legati alla spiccata sensibilità e al senso del ritmo."
 },
 3: {
-  nome: "Il Giullare (La Maschera della Creatività e dell'Epressività)",
+  nome: "Archetipo: Il Giullare (La Maschera della Creatività e dell'Epressività)",
   sottotitolo: "Immagine brillante, estroverso carisma, doti oratorie e fascino camaleontico",
   introduzione: "Agli occhi del mondo, la Persona 3 si presenta come una figura estroversa, brillante e irresistibilmente simpatica, capace di animare qualsiasi contesto sociale. È la 'maschera' del comunicatore e dello showman nato: proietta un'immagine di leggerezza, stile e spigliatezza oratoria, attraendo spontaneamente l'attenzione e l'ammirazione degli altri grazie ad una creatività vivace e ad uno spirito eternamente giovane.",
   opportunita: "Straordinaria facilità di inserimento sociale, spiccate doti oratorie e comunicative, charme seduttivo, intuito per la moda e il design, e grande capacità di contagiare l'ambiente con gioia ed entusiasmo.",
@@ -354,7 +354,7 @@ anima: {
   carriera: "Tutti i settori artistici, creativi e a contatto col pubblico: spettacolo, teatro, pubbliche relazioni, giornalismo, marketing, moda, design, vendite e ruoli in cui l'espressività e il carisma personale sono la chiave del successo."
 },
 4: {
-  nome: "Il Costruttore (La Maschera della Solidità e della Struttura)",
+  nome: "Archetipo: Il Costruttore (La Maschera della Solidità e della Struttura)",
   sottotitolo: "Immagine di affidabilità, senso pratico, ordine e presenza rassicurante",
   introduzione: "Agli occhi del mondo, la Persona 4 si presenta come una figura posata, seria e di grande affidabilità, capace di trasmettere un immediato senso di sicurezza e stabilità. È la 'maschera' dell'organizzatore e del lavoratore instancabile: proietta un'immagine di concretezza, attaccamento alle regole ed etica professionale, affrontando la realtà quotidiana con logica, riservatezza e straordinario rigore.",
   opportunita: "Elevata capacità organizzativa e di pianificazione, eccezionale precisione e puntualità, doti amministrative, grande padronanza degli aspetti materiali e presenza rassicurante e costante all'interno di un team o della famiglia.",
@@ -363,7 +363,7 @@ anima: {
   carriera: "Settori che richiedono struttura, metodo e continuità: edilizia e architettura, amministrazione e finanza, organizzazione aziendale, forze dell'ordine, gestione immobiliare, lavoro tecnico-manuale o ambiti legati alla cura concreta del corpo e della materia."
 },
 5: {
-  nome: "Il Cercatore (La Maschera della Libertà e del Magnetismo)",
+  nome: "Archetipo: Il Cercatore (La Maschera della Libertà e del Magnetismo)",
   sottotitolo: "Presenza magnetica, carisma travolgente, fascino dionisiaco e spinta all'avventura",
   introduzione: "Agli occhi del mondo, la Persona 5 si presenta come una figura irresistibilmente magnetica, estroversa e camaleontica, capace di stringere amicizia in un istante con chiunque. È la 'maschera' del libero esploratore e del comunicatore carismatico: proietta un'immagine di fascino sensuale, grande versatilità e continua evoluzione, contagiando chi la circonda con una straripante energia d'intrattenimento e una spiccata curiosità per tutto ciò che è nuovo.",
   opportunita: "Straordinario carisma e facilità di connessione sociale, eccellente eloquenza e linguaggio del corpo, intuito commerciale e comunicativo, versatilità eccezionale e innata capacità di portare dinamismo, entusiasmo e innovazione.",
@@ -372,7 +372,7 @@ anima: {
   carriera: "Settori dinamici e a contatto diretto con il pubblico: vendite e commercio con l'estero, pubbliche relazioni, intrattenimento, spettacolo, mass media, giornalismo, turismo, eventi e tutte le professioni che richiedono frequenti spostamenti, comunicazione visiva e spirito d'avanguardia."
 },
 6: {
-  nome: "L'Angelo Custode (La Maschera della Cura e dell'Armonia)",
+  nome: "Archetipo: L'Angelo Custode (La Maschera della Cura e dell'Armonia)",
   sottotitolo: "Presenza accogliente, spiccato senso estetico, premura e innato spirito di protezione",
   introduzione: "Agli occhi del mondo, la Persona 6 si presenta come una figura estremamente premurosa, responsabile e di classe, capace di infondere immediato conforto e senso di casa. È la 'maschera' del custode e dell'educatore nato: proietta un'immagine di grande disponibilità, armonia e raffinato gusto estetico, mostrandosi sempre pronta ad ascoltare, consigliare e prendere sotto la propria ala chiunque si trovi in una condizione di bisogno o difficoltà.",
   opportunita: "Elevato senso di responsabilità e dedizione, spiccato talento estetico nell'arredamento e nello stile personale, eccellenti doti educative e di counseling, ed enorme capacità di creare un ambiente caldo, protettivo e armonioso.",
@@ -381,7 +381,7 @@ anima: {
   carriera: "Settori educativi, sociali e di cura del potenziale umano (insegnamento, pedagogia, psicologia, lavoro sociale), ma anche professioni legate all'arte, all'estetica e all'armonia visiva (design d'interni, moda, cosmesi, artigianato artistico e architettura)."
 },
 7: {
-  nome: "Il Saggio (La Maschera della Riservatezza e dell'Intelletto)",
+  nome: "Archetipo: Il Saggio (La Maschera della Riservatezza e dell'Intelletto)",
   sottotitolo: "Presenza colta, riservata, perfezionismo analitico e aura di elegante mistero",
   introduzione: "Agli occhi del mondo, la Persona 7 appare come una figura profonda, silenziosa e altamente intellettuale, capace di infondere rispetto per la sua serietà e sobrietà. È la 'maschera' del ricercatore e dell'osservatore raffinato: proietta un'immagine di grande riservatezza, compostezza e autonomia di pensiero, muovendosi nel contesto sociale con cauto distacco e rifiutando istintivamente la volgarità, il clamore e le dinamiche di massa.",
   opportunita: "Elevata competenza tecnica e specialistica, straordinaria capacità analitica e d'osservazione, profonda intuizione, rigore perfezionista ed eleganza sobria che la rendono un'autorità riconosciuta nel proprio campo.",
@@ -390,7 +390,7 @@ anima: {
   carriera: "Settori della ricerca, della scienza e della tecnologia (programmazione, analisi dati, ricerca di laboratorio, farmaceutica), ma anche ambiti specialistici e introspettivi come psicologia, medicina, filosofia, astrologia, discipline olistiche o la composizione musicale."
 },
 8: {
-  nome: "Il Sovrano (La Maschera dell'Autorevolezza e del Potere)",
+  nome: "Archetipo: Il Sovrano (La Maschera dell'Autorevolezza e del Potere)",
   sottotitolo: "Presenza carismatica, forte leadership, ambizione pragmatica e aurea di prestigio",
   introduzione: "Agli occhi del mondo, la Persona 8 si presenta come una figura di grande rilievo, forte e carismatica, capace di incutere rispetto e trasmettere immediata sicurezza. È la 'maschera' del leader e del grande amministratore: proietta un'immagine di spiccata autorevolezza, successo e senso degli affari, affrontando il contesto sociale con straordinaria energia psicofisica, pragmatismo e capacità di raggiungere obiettivi ambiziosi.",
   opportunita: "Straordinarie doti strategiche e organizzative, grande padronanza dell'energia del denaro e delle dinamiche materiali, innata capacità di leadership, tenacia incrollabile e talento nel trasformare idee visionarie in prodotti tangibili e di valore.",
@@ -399,7 +399,7 @@ anima: {
   carriera: "Tutti i ruoli dirigenziali e di alta responsabilità: libera impresa, finanza e commercio, gestione aziendale, campo immobiliare, professioni mediche e psicologiche di livello, e sport ad alto livello agonistico."
 },
 9: {
-  nome: "Il Liberatore (La Maschera del Carisma e dell'Amore Universale)",
+  nome: "Archetipo: Il Liberatore (La Maschera del Carisma e dell'Amore Universale)",
   sottotitolo: "Presenza magnetica, vena artistica e teatrale, carisma umanitario e aura di ispirazione",
   introduzione: "Agli occhi del mondo, la Persona 9 si presenta come una figura affascinante, magnetica e profondamente carismatica, capace di incantare l'ambiente circostante e di toccare le corde emotive di chiunque. È la 'maschera' del filosofo e dell'ispiratore nato: proietta un'immagine di grande generosità, ampiezza di vedute e sensibilità artistica, venendo percepita dagli altri come una guida amorevole a cui rivolgersi spontaneamente per ottenere consiglio, conforto e una visione più alta della vita.",
   opportunita: "Straordinario carisma e presenza scenica, spiccata versatilità e facilità d'apprendimento, talento artistico, musicale o teatrale, profonda empatia e innata capacità di coinvolgere, ispirare ed elevare le coscienze altrui.",
@@ -408,7 +408,7 @@ anima: {
   carriera: "Settori artistici, umanistici e culturali (musica, teatro, letteratura, filosofia), professioni a contatto con ampi pubblici (insegnamento, politica, conferenze), ma anche ambiti medici, infermieristici e di medicina olistica volti alla cura e alla liberazione della persona."
 },
 11: {
-  nome: "Il Genio (La Maschera del Visionario e dell'Ispiratore)",
+  nome: "Archetipo: Il Genio (La Maschera del Visionario e dell'Ispiratore)",
   sottotitolo: "Presenza eccentrica e magnetica, aura d'ispirazione, intuizione elettrica e carica ideale",
   introduzione: "Agli occhi del mondo, la Persona 11 appare come una figura fuori dal comune, dotata di un'aura quasi 'aliena' o avvolta da un alone di mistero, capaci di affascinare e ispirare chiunque la incontri. È la 'maschera' del canale spirituale e del pioniere: proietta un'immagine di straordinaria originalità, spiccata sensibilità e visione del futuro, venendo percepita dagli altri come una guida illuminata o un punto di riferimento per argomenti elevati e fuori dagli schemi convenzionali.",
   opportunita: "Straordinario intuito e capacità di sintonizzarsi con la mente cosmica, fascino e carisma artistico, grande abilità dialettica e di ascolto, e il talento innato di fungere da catalizzatore o guaritore emotivo per le persone che la circondano.",
@@ -417,7 +417,7 @@ anima: {
   carriera: "Arti performative e visive (teatro, cinema, poesia, musica), professioni di guida spirituale e di crescita personale (psicologia, discipline olistiche, astrologia, numerologia, tecniche di guarigione energetica) e ambiti innovativi volti all'evoluzione della consapevolezza umana."
 },
 22: {
-  nome: "Il Creatore (La Maschera del Maestro Costruttore)",
+  nome: "Archetipo: Il Creatore (La Maschera del Maestro Costruttore)",
   sottotitolo: "Presenza imponente, carica elettrizzante, pragmatismo visionario e immensa forza realizzativa",
   introduzione: "Agli occhi del mondo, la Persona 22 appare come una vera e propria 'forza della natura', una figura solida, carismatica e altamente efficiente, capace di incutere rispetto per la sua straordinaria capacità di trasformare le idee in opere concrete. È la 'maschera' dell'architetto e del costruttore universale: proietta un'immagine di grande disciplina, autorevolezza e competenza pragmatica, venendo percepita dagli altri come un leader concreto, in grado di gestire progetti complessi e di apportare benefici tangibili alla comunità.",
   opportunita: "Straordinaria energia psicofisica e carica carismatica, perfetto connubio tra intuizione spirituale e spiccato senso pratico, mente eclettica e capacita eccezionali nel pianificare, organizzare e realizzare progetti di ampio respiro e utilità sociale.",
@@ -426,7 +426,7 @@ anima: {
   carriera: "Grandi ruoli dirigenziali e d'impresa, architettura, ingegneria, progettazione e urbanistica, gestione di opere e servizi pubblici, ruoli ad alto impatto internazionale o qualsiasi ambito in cui sia richiesta una visione strategica per materializzare soluzioni d'avanguardia."
 },
 33: {
-  nome: "Il Maestro (La Maschera della Compassione e della Guida Spirituale)",
+  nome: "Archetipo: Il Maestro (La Maschera della Compassione e della Guida Spirituale)",
   sottotitolo: "Presenza carismatica, amore incondizionato, profonda abnegazione e aura di saggia guida morale",
   introduzione: "Agli occhi del mondo, la Persona 33 si presenta come una figura di straordinaria nobiltà d'animo, accogliente e profonda, capace di trasmettere un'immediata sensazione di pace, saggezza e protezione. È la 'maschera' del maestro e dell'educatore spirituale: proietta un'immagine di totale dedizione, autentica compassione e rettitudine morale, venendo percepita dagli altri come una guida illuminata a cui affidarsi nei momenti di sofferenza o di smarrimento.",
   opportunita: "Straordinario carisma fondato sull'empatia, innata capacità di calarsi nelle sofferenze altrui per alleviarle, talento pedagogico e di counseling, immensa generosità e la capacità di fungere da specchio per far emergere il potenziale di chi la circonda.",
@@ -435,7 +435,7 @@ anima: {
   carriera: "Insegnamento, pedagogia e formazione ad alti livelli, psicologia, assistenza sociale e scienze comportamentali, guida e leadership in organizzazioni umanitarie o spirituali, e tutte le professioni volte al supporto e allo sviluppo delle categorie più fragili."
 },
 44: {
-  nome: "Lo Sciamano (La Maschera del Guaritore e del Custode della Terra)",
+  nome: "Archetipo: Lo Sciamano (La Maschera del Guaritore e del Custode della Terra)",
   sottotitolo: "Presenza radicata, inesauribile carica vitale, pragmatismo olistico e aura di guarigione",
   introduzione: "Agli occhi del mondo, la Persona 44 si presenta come una figura solida, diretta ed essenziale, capace di trasmettere un immediato senso di protezione, radicamento e profondo buon senso. È la 'maschera' del custode della terra e del guaritore pratico: proietta un'immagine di grande integrità, resistenza fisica e mentale, venendo percepita dagli altri come una guida concreta, sensibile al benessere della comunità, degli animali e dell'ambiente e capace di riportare l'equilibrio anche nelle situazioni più precarie.",
   opportunita: "Straordinaria riserva di energia psicofisica, spiccata abilità nelle discipline olistiche e corporee, innata sensibilità per i ritmi della natura, grande pragmatismo riformatore e l'abilità di trasformare le proprie ferite interiori in un potente strumento di guarigione per gli altri.",
@@ -444,7 +444,7 @@ anima: {
   carriera: "Discipline olistiche e di guarigione corporea (fisioterapia, massoterapia, shiatsu, pranoterapia, riflessologia, chiropratica), medicina veterinaria e cura degli animali, ecologia, tutela ambientale, agricoltura sostenibile e ruoli politici o sociali orientati alla salvaguardia dei più deboli."
 },
 13: {
-  nome: "L'Alchimista (La Maschera della Trasformazione e della Rinascita)",
+  nome: "Archetipo: L'Alchimista (La Maschera della Trasformazione e della Rinascita)",
   sottotitolo: "Presenza intensa, capacità di metamorfosi, essenzialità rigorosa e specchio di verità interiore",
   introduzione: "Agli occhi del mondo, la Persona 13 appare come una figura enigmatica, profonda e caratterizzata da una spiccata capacità di rinnovarsi radicalmente, affrontando senza paura la fine di vecchi cicli. È la 'maschera' del trasformatore e del rigeneratore: proietta un'immagine di essenzialità, verità e resilienza, venendo percepita dagli altri come un catalizzatore di cambiamento e come uno specchio che costringe a guardare in faccia la realtà e a lasciare andare ciò che è ormai logoro.",
   opportunita: "Straordinario potenziale di rigenerazione personale e psicologica, la capacità di vedere oltre le illusioni della materia, un'onestà disarmante e il talento innato di guidare o accompagnare le persone attraverso momenti di crisi, rottura e profonda riorganizzazione della vita.",
@@ -453,7 +453,7 @@ anima: {
   carriera: "Professioni legate alla ristrutturazione e al rinnovamento (restauro, design di recupero, riorganizzazione aziendale), psicologia profonda e transpersonale, guarigione e terapia delle crisi, medicina di emergenza o di transizione, e tutti gli ambiti in cui occorre trasformare una risorsa o una situazione stagnante in un'opera del tutto nuova."
 },
 14: {
-  nome: "L'Amante (La Maschera della Passione e della Temperanza)",
+  nome: "Archetipo: L'Amante (La Maschera della Passione e della Temperanza)",
   sottotitolo: "Presenza magnetica, carisma sensoriale, ricerca di armonia e prova dell'equilibrio nei desideri",
   introduzione: "Agli occhi del mondo, la Persona 14 appare come una figura affascinante, emotivamente intensa e dotata di un spiccato magnetismo naturale, capace di attrarre gli altri attraverso il gusto per la bellezza, il movimento e il piacere di vivere. È la 'maschera' del ricercatore di esperienze: proietta un'immagine di grande sensibilità ed eclettismo, venendo percepita come una presenza stimolante e appassionata, ma chiamata al contempo a dimostrare misura per non apparire incostante o guidata dall'impulsività.",
   opportunita: "Naturale talento per la comunicazione sensoriale ed emotiva, straordinaria capacità di entrare in empatia e creare connessioni profonde, sensibilità artistica e la capacità di integrare spiritualità e materia riscoprendo la sacralità del piacere e della vita.",
@@ -462,7 +462,7 @@ anima: {
   carriera: "Discipline olistiche legate al benessere e alla percezione corporea (massaggio, shiatsu, aromaterapia, floriterapia), arti visive e performative, design, moda, musica, comunicazione, PR ed eventi, o qualsiasi ambito in cui occorra creare armonia, mediazione e integrazione tra energie differenti."
 },
 16: {
-  nome: "Il Perfezionista (La Maschera della Catarsi e della Verità)",
+  nome: "Archetipo: Il Perfezionista (La Maschera della Catarsi e della Verità)",
   sottotitolo: "Presenza nitida e rigorosa, acume mentale, sfida dell'umiltà e ricongiungimento tra mente e cuore",
   introduzione: "Agli occhi del mondo, la Persona 16 si presenta come una figura distinta, acuta e rigorosa, dotata di spiccato intelletto e di un'elevata spinta verso la perfezione. È la 'maschera' del ricercatore di verità e del pensatore profondo: proietta un'immagine di grande disciplina mentale, serietà e perspicacia, venendo percepita dagli altri come una persona altamente competente ma talvolta distante o inavvicinabile, chiamata a crollare rispetto alle proprie rigidità per ritrovare l'autenticità del cuore.",
   opportunita: "Straordinario acume analitico e discernimento, profonda capacità di indagine e comprensione dei meccanismi sottili della realtà, integrità concettuale e il talento innato di smantellare le illusioni e le strutture mentali ormai obsolete.",
@@ -471,7 +471,7 @@ anima: {
   carriera: "Ricerca scientifica e filosofica, analisi strutturale, psicologia profonda, architettura e ingegneria di revisione, critica d'arte o letteraria, e tutti i contesti di diagnosi o ristrutturazione dove occorre individuare l'errore per ripartire da basi autentiche e solide."
 },
 19: {
-  nome: "Il Condottiero (La Maschera del Sole e della Guida)",
+  nome: "Archetipo: Il Condottiero (La Maschera del Sole e della Guida)",
   sottotitolo: "Presenza solare, carisma di leadership, superamento dell'ego e azione ispirata",
   introduzione: "Agli occhi del mondo, la Persona 19 si distingue per un'aura radiosa, autorevole e profondamente carismatica, capace di trasmettere immediate qualità di guida e determinazione. È la 'maschera' del condottiero e del punto di riferimento: proietta un'immagine di forte individualità, dignità e visione, venendo percepita dagli altri come una figura nata per guidare e per trascinare, chiamata tuttavia a trascendere le pretese del proprio ego per porre la propria forza al servizio del bene comune.",
   opportunita: "Straordinaria capacità di incanalare la volontà e ispirare fiducia, visione ad ampio raggio, spiccata abitudine al successo attraverso la giusta intenzione e il talento innato di agire con equanimità e coraggio anche di fronte ai grandi ostacoli.",
@@ -482,7 +482,7 @@ anima: {
 },
   quintessenza: {
 1: {
-    nome: "Il Guerriero (La Quintessenza della Determinazione e dell'Autonomia)",
+    nome: "Archetipo: Il Guerriero (La Quintessenza della Determinazione e dell'Autonomia)",
     sottotitolo: "Integrazione dell'individualità, coraggio di esistere e centratura nel Sé",
     introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 1, il punto di equilibrio risiede nel ritrovare una ferma autonomia interiore. Questa frequenza invita a non dipendere dal giudizio esterno e a canalizzare la propria forza di volontà in modo costruttivo e focalizzato.",
     opportunità: "Capacità di iniziativa, leadership naturale, autonomia di pensiero e forza di rigenerazione personale di fronte alle avversità.",
@@ -491,7 +491,7 @@ anima: {
     carriera: "Ruoli di guida, imprenditoria, progetti indipendenti, innovazione e qualsiasi campo che richieda pionierismo e potere decisionale."
   },
 2: {
-  nome: "Il Fanciullo (La Quintessenza della Sensibilità e dell'Unione)",
+  nome: "Archetipo: Il Fanciullo (La Quintessenza della Sensibilità e dell'Unione)",
   sottotitolo: "Integrazione della polarità, ricettività alchemica, empatia e armonia relazionale",
   introduzione: "Quando numero del Destino e numero dell'Io convergono nella Quintessenza 2, il centro di equilibrio risiede nel risveglio del Fanciullo interiore: la capacità di accogliere, collaborare e sentire profondamente senza difese. Questa frequenza invita a bilanciare la propria azione con l'ascolto e ad agire come ponte e mediatore, trasformando la sensibilità in una raffinata forza d'unione.",
   opportunita: "Straordinaria intuizione relazionale, talento diplomatico, capacità di creare armonia nei contesti di conflitto e innata grazia nel sentire le esigenze sottili degli altri.",
@@ -500,7 +500,7 @@ anima: {
   carriera: "Mediazione, counseling, psicologia, relazioni pubbliche, arti figurative o musicali, attività di cura e supporto e qualsiasi ruolo che richieda diplomazia, ascolto e cooperazione."
 },
 3: {
-  nome: "Il Giullare (La Quintessenza della Creatività e della Comunicazione)",
+  nome: "Archetipo: Il Giullare (La Quintessenza della Creatività e della Comunicazione)",
   sottotitolo: "Integrazione della gioia, espressione spontanea, leggerezza alchemica e potere della parola",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 3, il punto d'arrivo e di centratura risiede nell'Archetipo del Giullare: la capacità di esprimere il proprio mondo interiore con spontaneità, entusiasmo e ironia. Questa frequenza invita a liberarsi dalle rigidità mentali e dalle maschere troppo serie, ritrovando l'equilibrio attraverso l'arte, il contatto umano e la libera manifestazione del proprio talento creativo.",
   opportunita: "Straordinario carisma comunicativo, vivacità di pensiero, spiccato talento artistico ed espressivo, capacità di portare entusiasmo e di smorzare le tensioni negli ambienti più complessi.",
@@ -509,7 +509,7 @@ anima: {
   carriera: "Comunicazione, giornalismo, scrittura, teatro, arti visive, intrattenimento, public speaking, e qualsiasi ambito professionale in cui il talento espressivo, la socievolezza e la creatività siano fondamentali."
 },
 4: {
-  nome: "Il Costruttore (La Quintessenza della Stabilità e della Forma)",
+  nome: "Archetipo: Il Costruttore (La Quintessenza della Stabilità e della Forma)",
   sottotitolo: "Integrazione della disciplina, radicamento alchemico, ordine e manifestazione concreta",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 4, il punto d'equilibrio e di sintesi risiede nell'Archetipo del Costruttore. Questa frequenza invita a passare dalle idee ai fatti, portando stabilità, ordine e presenza nella vita quotidiana. La centratura si raggiunge attraverso la pazienza, la perseveranza e la capacità di erigere strutture solide e durature nel tempo.",
   opportunita: "Straordinario senso pratico, tenacia inossidabile, forte senso di responsabilità, affidabilità e naturale predisposizione nell'organizzare e concretizzare progetti complessi.",
@@ -518,7 +518,7 @@ anima: {
   carriera: "Architettura, ingegneria, edilizia, amministrazione e gestione finanziaria, organizzazione aziendale, artigianato e tutte le professioni che richiedono rigore, metodo e creazione di basi solide."
 },
 5: {
-  nome: "Il Cercatore (La Quintessenza della Libertà e dell'Esperienza)",
+  nome: "Archetipo: Il Cercatore (La Quintessenza della Libertà e dell'Esperienza)",
   sottotitolo: "Integrazione del cambiamento, dinamismo alchemico, curiosità e spirito d'avventura",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 5, il punto d'equilibrio e di sintesi si trova nell'Archetipo del Cercatore. Questa frequenza invita a liberarsi dai condizionamenti e dagli schemi rigidi per abbracciare l'esistenza come un viaggio di continua scoperta. La centratura si raggiunge attraverso la flessibilità, il coraggio di sperimentare e la capacità di vivere la libertà come responsabilità ed espansione di coscienza.",
   opportunita: "Straordinaria adattabilità alle novità, versatilità, mente aperta e priva di pregiudizi, talento nella comunicazione interdisciplinare e spiccato spirito d'esplorazione.",
@@ -527,7 +527,7 @@ anima: {
   carriera: "Viaggi e turismo, giornalismo d'inchiesta, ricerca, pubbliche relazioni, commercio internazionale, innovazione tecnologica, coaching e tutte le attività che richiedono dinamismo e spirito d'adattamento."
 },
 6: {
-  nome: "L'Angelo Custode (La Quintessenza dell'Armonia e della Cura)",
+  nome: "Archetipo: L'Angelo Custode (La Quintessenza dell'Armonia e della Cura)",
   sottotitolo: "Integrazione dell'amore etico, guarigione alchemica, responsabilità e bellezza",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 6, il punto di sintesi e di centratura risiede nell'Archetipo dell'Angelo Custode. Questa frequenza invita a portare armonia, bellezza e guarigione nelle relazioni e negli ambienti in cui si vive. La stabilità interiore si raggiunge integrando il servizio amorevole verso gli altri con il rispetto dei propri confini, trasformando l'empatia in una guida salda ed equilibrata.",
   opportunita: "Spiccata sensibilità estetica ed etica, innata capacità di conciliazione e pacificazione, talento nell'accoglienza e profonda dedizione al benessere delle persone amate e della comunità.",
@@ -536,7 +536,7 @@ anima: {
   carriera: "Counseling, attività terapeutiche e di cura, Shiatsu e discipline olistiche, design d'interni, architettura sostenibile, insegnamento, risorse umane e ruoli di mediazione familiare o sociale."
 },
 7: {
-  nome: "Il Saggio (La Quintessenza della Conoscenza e dell'Introspezione)",
+  nome: "Archetipo: Il Saggio (La Quintessenza della Conoscenza e dell'Introspezione)",
   sottotitolo: "Integrazione della verità interiore, discriminazione alchemica, analisi e spiritualità",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 7, la centratura e l'equilibrio profondo si raggiungono nell'Archetipo del Saggio. Questa frequenza invita al distacco dalle illusioni superficiali per esplorare le leggi sottili della vita. La sintesi interiore si ottiene coltivando il silenzio, lo studio e la meditazione, permettendo alla mente analitica di dialogare in perfetta sintonia con l'intuizione spirituale.",
   opportunita: "Straordinaria profondità d'analisi, lucido intuito, acuto spirito critico, predisposizione alla ricerca scientifica o filosofico-esoterica e capacità di comprendere la reale essenza delle cose.",
@@ -545,7 +545,7 @@ anima: {
   carriera: "Ricerca scientifica o filosofica, analisi dati, studi esoterici e numerologici, insegnamento universitario, scrittura, informatica, diagnostica e tutte le discipline che richiedono specializzazione e profondità."
 },
 8: {
-  nome: "Il Sovrano (La Quintessenza del Potere e della Realizzazione)",
+  nome: "Archetipo: Il Sovrano (La Quintessenza del Potere e della Realizzazione)",
   sottotitolo: "Integrazione dell'autorevolezza, maestria alchemica, abbondanza e giustizia",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 8, il centro d'equilibrio e di massima sintesi si trova nell'Archetipo del Sovrano. Questa frequenza richiede di assumere pienamente la responsabilità del proprio potere personale e materiale. La centratura si raggiunge attraverso la capacità di governare le proprie risorse con etica e visione, bilanciando il mondo spirituale con quello visibile senza cedere al controllo o alla brama.",
   opportunita: "Elevata capacità organizzativa e gestionale, forte carisma direttivo, intuito finanziario e strategico, senso di giustizia e straordinaria perseveranza nel tradurre grandi visioni in realtà concrete.",
@@ -554,7 +554,7 @@ anima: {
   carriera: "Alta direzione aziendale, finanza e gestione patrimoniale, legge e magistratura, imprenditoria, gestione di grandi progetti e tutte le professioni che richiedono leadership, pragmatismo e visione strategica."
 },
 9: {
-  nome: "Il Liberatore (La Quintessenza dell'Amore Universale e della Trasmutazione)",
+  nome: "Archetipo: Il Liberatore (La Quintessenza dell'Amore Universale e della Trasmutazione)",
   sottotitolo: "Integrazione del compimento, altruismo alchemico, compassione e saggezza transpersonale",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 9, il punto di equilibrio e di massima integrazione risiede nell'Archetipo del Liberatore. Questa frequenza rappresenta il compimento del viaggio dell'anima: invita ad ampliare i propri confini individuali per abbracciare una visione cosmica e umanitaria. La centratura si raggiunge imparando l'arte del lasciare andare, trasformando ogni vissuto personale in saggezza al servizio del bene comune.",
   opportunita: "Profonda empatia e visione d'insieme, intuito spirituale superiore, magnetismo generoso, attitudine alla guarigione interiore e straordinaria capacità di guidare gli altri attraverso le fasi di transizione e chiusura di ciclo.",
@@ -563,7 +563,7 @@ anima: {
   carriera: "Progetti umanitari e di cooperazione internazionale, counseling e discipline olistiche, insegnamento spirituale o filosofico, arte espressiva a impatto sociale, psicologia e ruoli d'orientamento o trasformazione energetica e personale."
 },
 11: {
-  nome: "Il Genio (La Quintessenza dell'Intuizione e della Luce)",
+  nome: "Archetipo: Il Genio (La Quintessenza dell'Intuizione e della Luce)",
   sottotitolo: "Integrazione della visione profetica, canale alchemico, illuminazione e maestria intuitiva",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 11, il centro di equilibrio risiede nell'Archetipo del Genio. Questa frequenza richiede di canalizzare una potente energia intuitiva e spirituale nel mondo concreto. La centratura si raggiunge agendo come ponte tra l'invisibile e la realtà quotidiana, trasformando le intuizioni folgoranti in ispirazione e guida per se stessi e per gli altri, senza farsi travolgere dall'iper-sensibilità.",
   opportunita: "Straordinario intuito profetico, percezione elettrizzante delle dinamiche sottili, carisma spirituale, spiccata creatività d'avanguardia e capacità di ispirare profonde trasformazioni negli altri.",
@@ -572,7 +572,7 @@ anima: {
   carriera: "Guida spirituale o filosofica, ricerca d'avanguardia, counseling e discipline olistiche, invenzione tecnologica o artistica, psicologia profonda e contesti di innovazione ideativa."
 },
 22: {
-  nome: "Il Creatore (La Quintessenza dell'Architetto Cosmico)",
+  nome: "Archetipo: Il Creatore (La Quintessenza dell'Architetto Cosmico)",
   sottotitolo: "Integrazione della grande manifestazione, maestria di struttura, visione globale e concretezza",
   introduzione: "Quando numero del Destino e numero dell'Io convergono nella Quintessenza 22, il punto d'equilibrio e di sintesi si trova nell'Archetipo del Creatore. Questa frequenza unisce la grande intuizione spirituale con una capacità pratica fuori dal comune. La centratura si ottiene traducendo ideali elevati e progetti di vasta portata in strutture concrete capaci di portare beneficio a un'intera comunità o sistema.",
   opportunita: "Geniale visione sistemica, straordinaria efficienza realizzativa, talento nel combinare utopia e pragmatismo, e spiccata attitudine alla leadership su progetti complessi a lungo termine.",
@@ -581,7 +581,7 @@ anima: {
   carriera: "Architettura di grandi opere, imprenditoria etica su vasta scala, direzione di istituzioni internazionali, pianificazione urbanistica o ambientale, e gestione di progetti complessi a impatto sociale."
 },
 33: {
-  nome: "Il Maestro (La Quintessenza della Guida e del Servizio Incondizionato)",
+  nome: "Archetipo: Il Maestro (La Quintessenza della Guida e del Servizio Incondizionato)",
   sottotitolo: "Integrazione dell'amore cosmico, guarigione alchemica suprema, guida etica e insegnamento",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 33, la massima sintesi e centratura risiede nell'Archetipo del Maestro. Questa frequenza incarna l'amore incondizionato, la compassione attiva e l'insegnamento illuminato. L'equilibrio interiore si raggiunge facendosi strumento di cura ed elevazione per l'umanità, fondendo la protezione responsabile del numero base 6 con l'espressione universale della maestria interiore.",
   opportunita: "Profondo magnetismo d'amore e compassione, talento naturale nell'insegnamento e nella trasmissione di conoscenze elevate, capacità di guarigione emotiva e carisma di guida altruista.",
@@ -590,7 +590,7 @@ anima: {
   carriera: "Insegnamento etico e spirituale, medicina olistica e cura integrata, leadership umanitaria, coordinamento di organizzazioni no-profit di rilievo globale, e mentorship per la crescita della persona."
 },
 44: {
-  nome: "Lo Sciamano (La Quintessenza della Maestria della Materia e dello Spirito)",
+  nome: "Archetipo: Lo Sciamano (La Quintessenza della Maestria della Materia e dello Spirito)",
   sottotitolo: "Integrazione del potere alchemico, guarigione sistemica, radicamento profondo e sovranità etica",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 44, il centro d'equilibrio risiede nell'Archetipo dello Sciamano. È una frequenza di sintesi rara e imponente che unisce la padronanza delle leggi materiali (8) con la capacità di canalizzare e ancorare le energie invisibili della terra e del cosmo. La stabilità si raggiunge agendo da custode dell'equilibrio tra i mondi e usando la propria forza per curare e strutturare le basi della vita.",
   opportunita: "Straordinaria forza di rigenerazione e guarigione energetica/fisica, capacità di ancorare progetti di immensa portata, innato senso di giustizia alchemica e sovranità interiore inamovibile.",
@@ -599,7 +599,7 @@ anima: {
   carriera: "Guarigione sistemica e sciamanica, grande imprenditoria ecologica o di rigenerazione territoriale, leadership di crisi, gestione alchemica di risorse e progetti di ristrutturazione globale."
 },
 13: {
-  nome: "L'alchimista (La Quintessenza della Trasmutazione e della Rinascita)",
+  nome: "Archetipo: L'alchimista (La Quintessenza della Trasmutazione e della Rinascita)",
   sottotitolo: "Superamento dell'inerzia karmica, morte del superfluo, disciplina e costante rinascita",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 13, la centratura interiore si ottiene attraversando la prova della trasformazione profonda. Questa frequenza richiede di superare la pigrizia, la rigidità e l'attaccamento alle vecchie forme (il karma del lavoro insoddisfacente o della resistenza al cambiamento) per lasciar morire ciò che non serve più. L'equilibrio si raggiunge ricostruendo sulle ceneri con costanza, pazienza e rigore.",
   opportunita: "Straordinaria forza di rigenerazione e resilienza, talento nel tagliare i rami secchi, profonda determinazione pratico-organizzativa e capacità di guidare gli altri nei momenti di vera crisi o ristrutturazione.",
@@ -608,7 +608,7 @@ anima: {
   carriera: "Ristrutturazione aziendale, chirurgia, psicologia del trauma, lavoro di bonifica o rigenerazione ambientale, e tutte le professioni che richiedono il coraggio di trasformare e ricostruire da zero."
 },
 14: {
-  nome: "L'Amante (La Quintessenza della Temperanza e della Libertà Responsabile)",
+  nome: "Archetipo: L'Amante (La Quintessenza della Temperanza e della Libertà Responsabile)",
   sottotitolo: "Integrazione del limite, padronanza degli appetiti sensoriali, misura e flessibilità",
   introduzione: "Quando numero del Destino e numero dell'Io convergono nella Quintessenza 14, il centro d'equilibrio richiede la trasmutazione del karma legato agli eccessi, all'impulsività o all'abuso della libertà personale. La lezione alchemica è ritrovare la misura e l'armonia tra mente, corpo e spirito. La stabilità si raggiunge imparando l'autocontrollo consapevole e canalizzando la spinta al cambiamento verso scopi costruttivi.",
   opportunita: "Grande spirito di adattamento, equilibrio energetico, intelligenza intuitiva, talento nell'armonizzare gli opposti e innata capacità di vivere la vera libertà interiore attraverso la moderazione.",
@@ -617,7 +617,7 @@ anima: {
   carriera: "Discipline olistiche di riequilibrio energetico, nutrizione e salute, gestione dello stress, mediazione di conflitti, diplomazia e qualsiasi ambito richieda la sintesi tra flessibilità e moderazione."
 },
 16: {
-  nome: "Il Perfezionista (La Quintessenza del Risveglio e della Verità Spoglia)",
+  nome: "Archetipo: Il Perfezionista (La Quintessenza del Risveglio e della Verità Spoglia)",
   sottotitolo: "Superamento dell'orgoglio, crollo delle false illusioni, umiltà e illuminazione interiore",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 16, la sintesi alchemica passa attraverso la prova della verità essenziale. Questo karma richiede il crollo di tutte le strutture costruite sull'Ego, sull'orgoglio o su illusioni rassicuranti ma false. La centratura e l'equilibrio profondo del Saggio si raggiungono spogliandosi delle maschere e accettando di fondare la propria vita solo su ciò che è autentico, eterno e spirituale.",
   opportunita: "Lucidità di visione folgorante, spiccata intuizione spirituale, profondo distacco dai valori effimeri della materia e capacità di rinascere più forti e autentici dopo ogni crollo.",
@@ -626,7 +626,7 @@ anima: {
   carriera: "Psicanalisi profonda, ricerca scientifica o filosofico-esoterica d'avanguardia, gestione e superamento delle crisi personali o istituzionali, e qualsiasi disciplina che richieda la spietata ricerca della verità."
 },
 19: {
-  nome: "Il Condottiero (La Quintessenza dell'Azione Ispirata e del Servizio)",
+  nome: "Archetipo: Il Condottiero (La Quintessenza dell'Azione Ispirata e del Servizio)",
   sottotitolo: "Trascendenza dell'Ego, resa alla volontà superiore, leadership etica e amore in azione",
   introduzione: "Quando numero del Destino e numero dell'Io si fondono nella Quintessenza 19, il punto di equilibrio massimo risiede nel superamento del karma del personalismo, dell'orgoglio e dell'ambizione egocentrica. È la tappa finale dell'individuazione: richiede di arrendersi alla volontà del Cielo per porre la propria forza solare e il proprio carisma al servizio dell'umanità, apprendendo la nobile 'arte del non fare'.",
   opportunita: "Presenza solare straordinaria, carisma naturale, visione ad ampio raggio, spiccata capacità di guidare gli altri verso mete elevate e successo attraverso l'azione pura e disinteressata.",
