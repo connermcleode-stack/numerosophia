@@ -180,46 +180,11 @@
       margin-top: 15px;
     }
 
-    /* Pulsante Home Affiancato */
-    .btn-home {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: rgba(0, 0, 0, 0.3);
-      border: 1px solid var(--card-border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--accent-gold);
-      text-decoration: none;
-      flex-shrink: 0;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    }
-
-    .btn-home:hover {
-      border-color: var(--accent-gold);
-      transform: scale(1.05);
-      background: rgba(212, 175, 55, 0.1);
-    }
-
-    .btn-home:active {
-      transform: scale(0.95);
-    }
-
-    .btn-home svg {
-      width: 18px;
-      height: 18px;
-      fill: none;
-      stroke: var(--accent-gold);
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
+   
 
     .btn-submit {
       width: auto;
-      min-width: 130px;
+      min-width: 170px;
       height: 42px;
       padding: 0 24px;
       border: none;
@@ -510,12 +475,7 @@ img,
 
       <!-- Pulsanti Home e Calcola Affiancati e Centrati -->
       <div class="btn-container">
-        <a href="index.html" class="btn-home" title="Torna alla Home">
-          <svg viewBox="0 0 24 24">
-            <line x1="19" y1="12" x2="5" y2="12"></line>
-            <polyline points="12 19 5 12 12 5"></polyline>
-          </svg>
-        </a>
+       
         <button class="btn-submit" onclick="gestisciCalcoloRelazione()">Calcola</button>
       </div>
 
@@ -696,5 +656,6 @@ img,
       }
     }
   </script>
+<script src="nav-bar.js" defer></script>
 </body>
 </html>

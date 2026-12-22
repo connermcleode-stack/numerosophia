@@ -205,34 +205,7 @@
             gap: 10px;
         }
 
-        .btn-home-arrow {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 42px;
-            height: 38px;
-            background: var(--input-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 8px;
-            color: var(--gold-primary);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            flex-shrink: 0;
-        }
-
-        .btn-home-arrow svg {
-            width: 18px;
-            height: 18px;
-            stroke: var(--gold-primary);
-            fill: none;
-            stroke-width: 2;
-        }
-
-        .btn-home-arrow:active {
-            transform: scale(0.95);
-            border-color: var(--gold-primary);
-        }
-
+        
         .btn-calculate {
             flex-grow: 1;
             height: 38px;
@@ -741,9 +714,7 @@
             </div>
 
             <div class="actions-row">
-                <a href="index.html" class="btn-home-arrow" aria-label="Torna alla Home">
-                    <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
-                </a>
+                
                 <button type="button" class="btn-calculate" onclick="calculateLineage()">Calcola</button>
             </div>
         </div>
@@ -1161,5 +1132,6 @@
             document.getElementById('results').style.display = 'block';
         }
     </script>
+<script src="nav-bar.js" defer></script>
 </body>
 </html>

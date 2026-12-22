@@ -1639,12 +1639,24 @@ if (quintessenza) {
     }
 
     // Aggiornamento dello stato visivo globale dei Risultati
+    const containerPrincipale = document.querySelector('.container');
     if (haCalcolatoQualcosa) {
         if (document.getElementById('risultati')) document.getElementById('risultati').style.display = 'block';
         if (document.getElementById('btnCopia')) document.getElementById('btnCopia').style.display = 'block';
         if (document.getElementById('btnSalva')) document.getElementById('btnSalva').style.display = 'block';
+
+        // Compila la targa dorata compatta in alto
+        const targaNome = document.getElementById('targaNome');
+        const targaData = document.getElementById('targaData');
+        if (targaNome) targaNome.innerText = `${nome} ${cognome}`.trim() || 'Lettura Numerologica';
+        if (targaData) targaData.innerText = dataNascita || '';
+
+        // Attiva la vista compatta (nasconde form/Tetraktys)
+        if (containerPrincipale) containerPrincipale.classList.add('risultati-attivi');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
         if (document.getElementById('risultati')) document.getElementById('risultati').style.display = 'none';
+        if (containerPrincipale) containerPrincipale.classList.remove('risultati-attivi');
     }
 }
 

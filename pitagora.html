@@ -1223,6 +1223,179 @@ p.testo-clicca {
     padding-left: 0 !important;
 }
 
+/* === STATO RISULTATI ATTIVI (nasconde header, Tetraktys, form e bottoni) === */
+.container.risultati-attivi .blocco-input-iniziale {
+    display: none !important;
+}
+
+.container.risultati-attivi {
+    padding-top: 16px !important;
+}
+
+.targa-risultati {
+    display: none;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.18) 0%, rgba(15, 25, 43, 0.92) 55%, rgba(212, 175, 55, 0.12) 100%);
+    border: 1px solid rgba(212, 175, 55, 0.65);
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45), inset 0 0 12px rgba(212, 175, 55, 0.08);
+    cursor: pointer;
+}
+
+.container.risultati-attivi .targa-risultati {
+    display: block;
+}
+
+.targa-nome {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #ebd197;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.targa-data {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #e0dbd1;
+    margin: 3px 0 6px 0;
+    letter-spacing: 1px;
+}
+
+.targa-sottotitolo {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: #c5a059;
+    margin: 0;
+}
+
+.targa-azioni {
+    display: none;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.container.risultati-attivi .targa-azioni {
+    display: flex;
+}
+
+.targa-azioni button {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 6px 12px !important;
+    font-size: 11px !important;
+    height: 32px !important;
+    line-height: 1 !important;
+    border-radius: 6px !important;
+}
+
+/* ============================================================================
+   STILE IDENTICO A .targa-risultati (FOTO 7) SU TUTTE LE CARD
+   ============================================================================ */
+.card {
+    background: linear-gradient(
+        135deg,
+        rgba(212, 175, 55, 0.18) 0%,
+        rgba(15, 25, 43, 0.92) 55%,
+        rgba(212, 175, 55, 0.12) 100%
+    ) !important;
+    border: 1px solid rgba(212, 175, 55, 0.65) !important;
+    border-radius: 12px !important;
+    box-shadow:
+        0 4px 16px rgba(0, 0, 0, 0.45),
+        inset 0 0 12px rgba(212, 175, 55, 0.08) !important;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:active {
+    transform: scale(0.99);
+    border-color: rgba(235, 209, 151, 0.9) !important;
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.55),
+        inset 0 0 16px rgba(212, 175, 55, 0.14) !important;
+}
+
+/* Titoli di sezione nello stesso oro della targa */
+.sezione-titolo {
+    color: #ebd197 !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.45) !important;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px !important;
+}
+
+/* Cerchio numero: stesso blu-oro della targa */
+.card .numero-evidenziato {
+    color: #ebd197 !important;
+    border: 1px solid rgba(212, 175, 55, 0.55) !important;
+    background: linear-gradient(
+        135deg,
+        rgba(212, 175, 55, 0.16) 0%,
+        rgba(15, 25, 43, 0.95) 70%
+    ) !important;
+    box-shadow: inset 0 0 8px rgba(212, 175, 55, 0.08);
+}
+
+/* Sottotitoli in linea con la targa */
+.card .card-sottotitolo {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-style: italic !important;
+    font-size: 14px !important;
+    color: #c5a059 !important;
+}
+
+/* Bottoni COPIA / SALVA coerenti con la foto 7 */
+.targa-azioni button.btn-secondary,
+#btnCopia {
+    background: rgba(15, 25, 43, 0.95) !important;
+    color: #e0dbd1 !important;
+    border: 1px solid rgba(212, 175, 55, 0.45) !important;
+}
+
+.targa-azioni button:not(.btn-secondary),
+#btnSalva,
+button[onclick="eseguiCalcoloCompleto()"] {
+    background: #8e7355 !important;
+    color: #fff8e7 !important;
+    border: 1px solid rgba(235, 209, 151, 0.5) !important;
+}
+
+/* Modale coordinata */
+#modaleApprofondimento > div {
+    background: linear-gradient(
+        135deg,
+        rgba(212, 175, 55, 0.14) 0%,
+        rgba(12, 21, 36, 0.98) 45%,
+        rgba(12, 21, 36, 0.99) 100%
+    ) !important;
+    border: 1px solid rgba(212, 175, 55, 0.65) !important;
+    box-shadow:
+        0 10px 32px rgba(0, 0, 0, 0.8),
+        inset 0 0 14px rgba(212, 175, 55, 0.08) !important;
+}
+
+/* Forza STESSA identica grandezza su tutti i titoli archetipo (anche dentro Influenze / Cicli / Giorno Personale) */
+.container .card .card-body-destra :is(h1, h2, h3, h4, .titolo-archetipo, .archetipo-nome, .info-responso, .nome-archetipo, strong) {
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+}
+
+/* Sottotitoli / frasi tra parentesi / età: tutti uguali e più piccoli */
+.container .card .card-body-destra :is(.card-sottotitolo, .sottotitolo-archetipo, .parentesi-nota, small, em, i) {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-style: italic !important;
+    font-size: 12px !important;
+    line-height: 1.25 !important;
+}
+
+
     </style> 
 
     <script>
@@ -1243,6 +1416,22 @@ p.testo-clicca {
                     .catch(err => console.error('Errore nella registrazione del Service Worker:', err));
             });
         }
+
+function tornaAlForm() {
+    const container = document.querySelector('.container');
+    if (container) container.classList.remove('risultati-attivi');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+window.pitagoraGestisciIndietro = function () {
+  const container = document.querySelector('.container');
+  if (container && container.classList.contains('risultati-attivi')) {
+    tornaAlForm();
+    return true;
+  }
+  return false;
+};
+
     </script>
 </head>
 <body>
@@ -1259,6 +1448,19 @@ p.testo-clicca {
 <div class="container">
   
     <div class="header-logo">
+<div id="targaRisultati" class="targa-risultati" onclick="tornaAlForm()" title="Tocca per modificare i dati">
+    <div id="targaNome" class="targa-nome"></div>
+    <div id="targaData" class="targa-data"></div>
+    <div class="targa-sottotitolo">tocca i numeri per scoprire i talenti</div>
+</div>
+
+<div class="targa-azioni">
+    <button type="button" class="btn-secondary" onclick="copiaMappaInAppunti()">COPIA</button>
+    <button type="button" onclick="salvaNelDatabase()">💾 SALVA</button>
+</div>
+
+<div class="blocco-input-iniziale">
+
         <!-- Tetraktys Dorata Luminosa con Effetto Bagliore -->
         <svg viewBox="0 0 100 100" class="main-sacred-symbol" style="width: 95px; height: 95px; display: block; margin: 0 auto 15px auto; filter: drop-shadow(0px 0px 6px rgba(255, 223, 112, 0.7));">
             <!-- Fila 1 (1 punto) -->
@@ -1320,8 +1522,6 @@ p.testo-clicca {
         <!-- RIGA UNICA OTTIMIZZATA PER TUTTI I PULSANTI -->
         <div style="display: flex; gap: 6px; justify-content: center; align-items: center; margin: 20px auto 0 auto; width: 100%; max-width: 400px; padding: 0 5px;">
             
-            <!-- 1. Freccia Torna alla Scelta -->
-            <a href="index.html" class="btn-home" style="margin: 0; padding: 0; font-size: 15px; display: flex; align-items: center; justify-content: center; width: 40px; height: 42px; min-width: 40px; box-sizing: border-box; text-decoration: none;">⬅</a>
             
             <!-- 2. Tasto Copia (Appare a sinistra di Calcola) -->
             <button id="btnCopia" class="btn-secondary" onclick="copiaMappaInAppunti()" style="display: none; margin: 0; padding: 0 12px; font-size: 12px; font-weight: bold; cursor: pointer; letter-spacing: 0.5px; height: 42px; width: fit-content; line-height: 42px; box-sizing: border-box;">COPIA</button>
@@ -1333,10 +1533,11 @@ p.testo-clicca {
             <button id="btnSalva" type="button" onclick="salvaNelDatabase()" style="display: none; margin: 0; padding: 0; background: #8e7355; color: white; border: none; border-radius: 8px; font-size: 15px; cursor: pointer; transition: background 0.2s; width: 40px; height: 42px; min-width: 40px; line-height: 42px; box-sizing: border-box;">💾</button>
             
         </div>
+	</div>
         
         <div id="risultati" class="risultati">
     <div id="bloccoAnagrafica" style="display:none;">
-        <div class="sezione-titolo" style="color: #8e7355; border-bottom-color: #d4e6f1; text-align: center; margin-top: 40px;">I Numeri Fondamentali</div>
+        <div class="sezione-titolo" style="color: #8e7355; border-bottom-color: #d4e6f1; text-align: center; margin-top: 10px;">I Numeri Fondamentali</div>
         <div class="grid-cards">
             <div class="card" style="border-left-color: #8e7355;">
                 <div class="card-header-flex">
@@ -2989,5 +3190,6 @@ function apriApprofondimento(elementoCard, tipoInfluenza = null) {
 }
 
 </script>
+<script src="nav-bar.js" defer></script>
 </body>
 </html>

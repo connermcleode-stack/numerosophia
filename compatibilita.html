@@ -258,24 +258,7 @@
             width: 100%;
         }
 
-        /* Tasto con freccia (Torna alla Home) */
-        .btn-back-icon {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 42px;
-            height: 42px;
-            background-color: var(--button-bg);
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            color: var(--accent-gold);
-            border-radius: 6px;
-            cursor: pointer;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-            flex-shrink: 0;
-        }
-
+     
         .btn-back-icon:hover {
             background-color: #3d1a25;
             border-color: var(--accent-gold);
@@ -283,11 +266,7 @@
             box-shadow: 0 6px 16px rgba(212, 175, 55, 0.25);
         }
 
-        .btn-back-icon svg {
-            width: 18px;
-            height: 18px;
-            stroke: var(--accent-gold);
-        }
+        
 
         /* Pulsante principale Calcola */
         .btn-calc {
@@ -800,15 +779,8 @@ img,
 
             </div>
             
-            <!-- Azioni: Tasto Freccia Home + Tasto CALCOLA (Dimensioni e proporzioni stile Pitagora) -->
+            <!-- Azioni: Tasto CALCOLA (Dimensioni e proporzioni stile Pitagora) -->
             <div class="actions-container">
-                <a href="index.html" class="btn-back-icon" title="Torna alla Home">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="19" y1="12" x2="5" y2="12"></line>
-                        <polyline points="12 19 5 12 12 5"></polyline>
-                    </svg>
-                </a>
-                
                 <button onclick="eseguiCalcoloAffinita()" class="btn-calc">
                     CALCOLA
                 </button>
@@ -2584,5 +2556,6 @@ function chiudiPopupArchivio() {
     line-height: 1.5 !important;
 }
 </style>
+<script src="nav-bar.js" defer></script>
 </body>
 </html>

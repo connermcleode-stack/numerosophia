@@ -20,6 +20,7 @@ const FILES_TO_CACHE = [
   'destino_anima.js',
   'manifest.json',
   'icona-numerosophia.png',
+  'nav-bar.js',
 
   // --- CARTE BASE & MAESTRE ---
   'carte/0.png',
