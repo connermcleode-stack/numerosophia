@@ -1395,6 +1395,176 @@ button[onclick="eseguiCalcoloCompleto()"] {
     line-height: 1.25 !important;
 }
 
+/* ============================================================================
+   LAYOUT DI ESPORTAZIONE (SFONDO BIANCO -> BIANCO PANNA + BORDINI ORO)
+   ============================================================================ */
+.export-sheet {
+    position: fixed;
+    left: -9999px;
+    top: 0;
+    width: 900px;
+    padding: 36px 34px 30px 34px;
+    background: linear-gradient(160deg, #ffffff 0%, #fcf9f2 45%, #f4ecdb 100%);
+    color: #2b2418;
+    font-family: 'Montserrat', sans-serif;
+    border: 2px solid rgba(197, 160, 89, 0.75);
+    box-sizing: border-box;
+}
+
+.export-header {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f2e4 60%, #f1e6cf 100%);
+    border: 1.5px solid #c5a059;
+    border-radius: 14px;
+    padding: 18px 20px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(153, 125, 63, 0.14);
+}
+
+.export-nome {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6b5222;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.export-data {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4f4330;
+    margin: 5px 0 4px 0;
+    letter-spacing: 1px;
+}
+
+.export-sottotitolo {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: #9c7a36;
+    margin: 0;
+}
+
+.export-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 24px;
+    align-items: start;
+}
+
+.export-col {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.export-sezione-titolo {
+    font-family: 'Cinzel', serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #7c5f27;
+    text-align: center;
+    padding-bottom: 6px;
+    margin: 0 0 10px 0;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.6);
+}
+
+.export-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    margin-bottom: 9px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(250, 244, 232, 0.98) 60%, rgba(242, 232, 211, 0.95) 100%);
+    border: 1px solid rgba(197, 160, 89, 0.72);
+    box-shadow: 0 3px 10px rgba(153, 125, 63, 0.12), inset 0 0 10px rgba(212, 175, 55, 0.08);
+}
+
+.export-left {
+    width: 82px;
+    flex: 0 0 82px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+}
+
+.export-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #6b5222;
+    line-height: 1.15;
+}
+
+.export-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid #c5a059;
+    background: linear-gradient(135deg, #fffdf8 0%, #f2e6cb 100%);
+    color: #6b5222;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.export-img {
+    width: 42px;
+    height: 62px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid rgba(197, 160, 89, 0.75);
+    flex-shrink: 0;
+}
+
+.export-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.export-archetipo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #3f3119;
+    line-height: 1.2;
+}
+
+.export-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 12.5px;
+    color: #8c6d31;
+    line-height: 1.2;
+    margin-top: 2px;
+}
+
+.export-footer {
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(197, 160, 89, 0.45);
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8c6d31;
+}
+
+
 
     </style> 
 
@@ -1433,6 +1603,8 @@ window.pitagoraGestisciIndietro = function () {
 };
 
     </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
 
@@ -1445,6 +1617,19 @@ window.pitagoraGestisciIndietro = function () {
     </div>
 </div>
 
+<div id="modaleEsporta" style="display: none; position: fixed; z-index: 10000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.8); align-items: center; justify-content: center;">
+    <div style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(12, 21, 36, 0.98) 45%, rgba(12, 21, 36, 0.99) 100%); border: 1px solid rgba(212, 175, 55, 0.65); padding: 24px 20px; border-radius: 14px; max-width: 340px; width: 90%; text-align: center; position: relative; box-shadow: 0 10px 32px rgba(0,0,0,0.8);">
+        <span onclick="chiudiModaleEsporta()" style="position: absolute; top: 10px; right: 16px; font-size: 26px; cursor: pointer; color: #a69f95;">&times;</span>
+        <h3 style="font-family: 'Cinzel', serif; color: #ebd197; margin: 0 0 8px 0; font-size: 18px; letter-spacing: 1px;">ESPORTA QUADRO</h3>
+        <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: #c5a059; font-size: 15px; margin: 0 0 18px 0;">Scegli il formato da scaricare</p>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+            <button type="button" onclick="esportaQuadro('png')" style="margin: 0; padding: 12px; background: #8e7355; color: #fff8e7; border: 1px solid rgba(235, 209, 151, 0.5); border-radius: 8px; font-size: 13px; cursor: pointer;">🖼️ Scarica come Foto (PNG)</button>
+            <button type="button" onclick="esportaQuadro('pdf')" style="margin: 0; padding: 12px; background: rgba(15, 25, 43, 0.95); color: #ebd197; border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 8px; font-size: 13px; cursor: pointer;">📄 Scarica come PDF</button>
+        </div>
+    </div>
+</div>
+
+
 <div class="container">
   
     <div class="header-logo">
@@ -1454,8 +1639,9 @@ window.pitagoraGestisciIndietro = function () {
     <div class="targa-sottotitolo">tocca i numeri per scoprire i talenti</div>
 </div>
 
+<!-- Dentro .targa-azioni -->
 <div class="targa-azioni">
-    <button type="button" class="btn-secondary" onclick="copiaMappaInAppunti()">COPIA</button>
+    <button type="button" class="btn-secondary" onclick="apriModaleEsporta()">ESPORTA</button>
     <button type="button" onclick="salvaNelDatabase()">💾 SALVA</button>
 </div>
 
@@ -1524,7 +1710,7 @@ window.pitagoraGestisciIndietro = function () {
             
             
             <!-- 2. Tasto Copia (Appare a sinistra di Calcola) -->
-            <button id="btnCopia" class="btn-secondary" onclick="copiaMappaInAppunti()" style="display: none; margin: 0; padding: 0 12px; font-size: 12px; font-weight: bold; cursor: pointer; letter-spacing: 0.5px; height: 42px; width: fit-content; line-height: 42px; box-sizing: border-box;">COPIA</button>
+            <button id="btnCopia" class="btn-secondary" onclick="apriModaleEsporta()" style="display: none; margin: 0; padding: 0 12px; font-size: 12px; font-weight: bold; cursor: pointer; letter-spacing: 0.5px; height: 42px; width: fit-content; line-height: 42px; box-sizing: border-box;">ESPORTA</button>
             
             <!-- 3. Tasto Calcola (Centro) -->
             <button onclick="eseguiCalcoloCompleto()" style="display: block; margin: 0; padding: 0 16px; background: #8e7355; color: white; border: none; border-radius: 8px; font-size: 14px; font-weight: bold; cursor: pointer; transition: background 0.2s; letter-spacing: 0.5px; height: 42px; width: fit-content; min-width: 100px; box-sizing: border-box;">CALCOLA</button>
@@ -3191,5 +3377,207 @@ function apriApprofondimento(elementoCard, tipoInfluenza = null) {
 
 </script>
 <script src="nav-bar.js" defer></script>
+<script>
+function apriModaleEsporta() {
+    const m = document.getElementById('modaleEsporta');
+    if (m) m.style.display = 'flex';
+}
+
+function chiudiModaleEsporta() {
+    const m = document.getElementById('modaleEsporta');
+    if (m) m.style.display = 'none';
+}
+
+function risolviUrlCarta(imgEl, numTesto) {
+    const rawSrc = imgEl ? (imgEl.currentSrc || imgEl.getAttribute('src') || '') : '';
+    if (rawSrc) {
+        try {
+            return new URL(rawSrc, window.location.href).href;
+        } catch (e) {
+            return rawSrc;
+        }
+    }
+    const baseNum = String(numTesto || '').split('/')[0].trim();
+    if (!baseNum) return '';
+    return new URL(`./carte/${baseNum}.png`, window.location.href).href;
+}
+
+function leggiCardPerExport(label, idNum, idDesc, extraSottotitolo = '') {
+    const num = document.getElementById(idNum)?.innerText?.trim() || '';
+    const descEl = document.getElementById(idDesc);
+    if (!num && !descEl) return '';
+
+    const imgEl = descEl ? descEl.querySelector('img') : null;
+    const imgSrc = risolviUrlCarta(imgEl, num);
+
+    let titolo = '';
+    if (descEl) {
+        const tEl = descEl.querySelector('.titolo-archetipo, .archetipo-nome, .info-responso, h4');
+        titolo = tEl ? tEl.innerText.replace(/\s*\([^)]*\)/g, '').trim() : '';
+    }
+
+    let nota = extraSottotitolo;
+    if (!nota && descEl) {
+        const sEl = descEl.querySelector('.card-sottotitolo, .sottotitolo-archetipo');
+        if (sEl) nota = sEl.innerText.trim();
+    }
+
+    const isFileProtocol = window.location.protocol === 'file:';
+    const corsAttr = isFileProtocol ? '' : 'crossorigin="anonymous"';
+
+    return `
+        <div class="export-card">
+            <div class="export-left">
+                <div class="export-label">${label}</div>
+                <div class="export-num">${num}</div>
+            </div>
+            ${imgSrc ? `<img class="export-img" src="${imgSrc}" alt="${titolo}" ${corsAttr} onerror="this.style.display='none';">` : ''}
+            <div class="export-text">
+                <div class="export-archetipo">${titolo}</div>
+                ${nota ? `<div class="export-note">${nota}</div>` : ''}
+            </div>
+        </div>
+    `;
+}
+
+async function attendiImmagini(container) {
+    const imgs = Array.from(container.querySelectorAll('img'));
+    await Promise.all(imgs.map(img => {
+        if (img.complete) return Promise.resolve();
+        return new Promise(resolve => {
+            img.addEventListener('load', resolve, { once: true });
+            img.addEventListener('error', resolve, { once: true });
+        });
+    }));
+}
+
+function creaElementoExport() {
+    const nome = (document.getElementById('nome')?.value || '').trim();
+    const cognome = (document.getElementById('cognome')?.value || '').trim();
+    const data = (document.getElementById('dataNascita')?.value || '').trim();
+    const titoloNome = `${nome} ${cognome}`.trim() || 'Quadro Numerologico';
+
+    const eta1 = document.getElementById('etaCiclo1')?.innerText?.trim() || '';
+    const eta2 = document.getElementById('etaCiclo2')?.innerText?.trim() || '';
+    const eta3 = document.getElementById('etaCiclo3')?.innerText?.trim() || '';
+    const eta4 = document.getElementById('etaCiclo4')?.innerText?.trim() || '';
+
+    const wrap = document.createElement('div');
+    wrap.className = 'export-sheet';
+    wrap.innerHTML = `
+        <div class="export-header">
+            <div class="export-nome">${titoloNome}</div>
+            <div class="export-data">${data}</div>
+            <div class="export-sottotitolo">Quadro Numerologico Pitagorico</div>
+        </div>
+
+        <div class="export-grid">
+            <div class="export-col">
+                <div>
+                    <div class="export-sezione-titolo">I Numeri Fondamentali</div>
+                    ${leggiCardPerExport('Anima', 'numAnima', 'descAnima')}
+                    ${leggiCardPerExport('Persona', 'numPersona', 'descPersona')}
+                    ${leggiCardPerExport('Io', 'numEspressione', 'descEspressione')}
+                </div>
+
+                <div>
+                    <div class="export-sezione-titolo">Destino e Carattere</div>
+                    ${leggiCardPerExport('Giorno di Nascita', 'numGiornoIsolato', 'descGiornoIsolato')}
+                    ${leggiCardPerExport('Destino', 'numCammino', 'descCammino')}
+                    ${leggiCardPerExport('Anno Personale', 'numAnnoPers', 'descAnnoPers')}
+                    ${leggiCardPerExport('Giorno Personale', 'numGiornoPers', 'descGiornoPers')}
+                </div>
+
+                <div>
+                    <div class="export-sezione-titolo">Le Ombre (Sfide Evolutive)</div>
+                    ${leggiCardPerExport('Ombra Giovinezza', 'numOmbraGiov', 'descOmbraGiov')}
+                    ${leggiCardPerExport('Ombra Maturità', 'numOmbraMat', 'descOmbraMat')}
+                    ${leggiCardPerExport('Ombra Principale', 'numOmbraPrinc', 'descOmbraPrinc')}
+                </div>
+            </div>
+
+            <div class="export-col">
+                <div>
+                    <div class="export-sezione-titolo">Le 3 Influenze Fondamentali</div>
+                    ${leggiCardPerExport('Mese', 'numCicloForm', 'descCicloForm', "L'Impronta della Relazione e della Memoria")}
+                    ${leggiCardPerExport('Giorno', 'numCicloProd', 'descCicloProd', "L'Impronta d'Azione e il Talento Pratico")}
+                    ${leggiCardPerExport('Anno', 'numCicloConc', 'descCicloConc', "La Vibrazione di Sfondo e la Visione")}
+                </div>
+
+                <div>
+                    <div class="export-sezione-titolo">I 4 Cicli di Realizzazione</div>
+                    ${leggiCardPerExport('1° - Ciclo Formativo', 'numCiclo1', 'descCiclo1', eta1)}
+                    ${leggiCardPerExport('2° - Ciclo della Crescita', 'numCiclo2', 'descCiclo2', eta2)}
+                    ${leggiCardPerExport('3° - Ciclo della Produttività', 'numCiclo3', 'descCiclo3', eta3)}
+                    ${leggiCardPerExport('4° - Ciclo della Raccolta', 'numCiclo4', 'descCiclo4', eta4)}
+                </div>
+
+                <div>
+                    <div class="export-sezione-titolo">Il Punto d'Arrivo</div>
+                    ${leggiCardPerExport('Quintessenza', 'numQuintessenza', 'descQuintessenza')}
+                </div>
+            </div>
+        </div>
+
+        <div class="export-footer">NUMEROSOPHIA</div>
+    `;
+    return { wrap, fileName: `Numerosophia_${titoloNome.replace(/\s+/g, '_')}` };
+}
+
+async function esportaQuadro(formato) {
+    chiudiModaleEsporta();
+    if (typeof html2canvas === 'undefined') {
+        alert('Libreria di esportazione non caricata. Verifica la connessione internet.');
+        return;
+    }
+
+    const { wrap, fileName } = creaElementoExport();
+    document.body.appendChild(wrap);
+
+    try {
+        await attendiImmagini(wrap);
+
+        const isFileProtocol = window.location.protocol === 'file:';
+        const canvas = await html2canvas(wrap, {
+            scale: 2,
+            useCORS: !isFileProtocol,
+            allowTaint: isFileProtocol,
+            backgroundColor: '#ffffff'
+        });
+
+        if (formato === 'png') {
+            const link = document.createElement('a');
+            link.download = `${fileName}.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        } else if (formato === 'pdf') {
+            if (!window.jspdf || !window.jspdf.jsPDF) {
+                alert('Libreria PDF non caricata.');
+                return;
+            }
+            const { jsPDF } = window.jspdf;
+            const imgData = canvas.toDataURL('image/jpeg', 0.95);
+            const pdf = new jsPDF({
+                orientation: 'portrait',
+                unit: 'mm',
+                format: 'a4'
+            });
+            const pageW = pdf.internal.pageSize.getWidth();
+            const pageH = pdf.internal.pageSize.getHeight();
+            const imgH = (canvas.height * pageW) / canvas.width;
+
+            if (imgH <= pageH) {
+                pdf.addImage(imgData, 'JPEG', 0, (pageH - imgH) / 2, pageW, imgH);
+            } else {
+                const scaledW = (canvas.width * pageH) / canvas.height;
+                pdf.addImage(imgData, 'JPEG', (pageW - scaledW) / 2, 0, scaledW, pageH);
+            }
+            pdf.save(`${fileName}.pdf`);
+        }
+    } finally {
+        wrap.remove();
+    }
+}
+</script>
 </body>
 </html>
