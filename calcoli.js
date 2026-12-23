@@ -125,7 +125,6 @@ function eseguiCalcoloCompleto() {
     // 1. Recupero Input dal DOM
     const nome = document.getElementById('nome').value.trim();
     const cognome = document.getElementById('cognome').value.trim();
-    const soprannome = document.getElementById('soprannome')?.value.trim() || "";
     const dataRaw = document.getElementById('dataNascita').value.trim();
     let haCalcolatoQualcosa = false;
 
@@ -137,7 +136,7 @@ function eseguiCalcoloCompleto() {
     let dataNascita = dataRaw ? dataRaw : "";
     const annoTarget = parseInt(document.getElementById('anno')?.value || document.getElementById('annoCorrente')?.value) || 2026;
 
-    if (!nome && !cognome && !soprannome && !dataNascita) {
+    if (!nome && !cognome && !dataNascita) {
         alert("Inserisci almeno un campo per generare la tavola.");
         return;
     }
@@ -158,7 +157,6 @@ function eseguiCalcoloCompleto() {
 
     testoCopiaGlobale = "--- QUADRO NUMEROLOGICO PITAGORICO COMPLETO ---\n\n";
     if (nome || cognome) testoCopiaGlobale += `Analisi per: ${nome} ${cognome}\n`;
-    if (soprannome) testoCopiaGlobale += `Firma Alternativa: ${soprannome}\n`;
     if (dataNascita) testoCopiaGlobale += `Data di Nascita: ${dataNascita}\n`;
     testoCopiaGlobale += `----------------------------------------------\n\n`;
 
@@ -1612,31 +1610,6 @@ if (quintessenza) {
     document.getElementById('sezioneQuintessenza').style.display = 'none';
 }
 
-    // 5. SOPRANNOME / FIRMA ALTERNATIVA
-    if (soprannome) {
-        const soprannomePulito = pulisciTesto(soprannome);
-        const datiSoprannome = calcolaStringaNumerica(soprannomePulito);
-
-        if (document.getElementById('numAnimaSop')) document.getElementById('numAnimaSop').innerText = format(datiSoprannome.anima);
-        if (document.getElementById('descAnimaSop')) document.getElementById('descAnimaSop').innerHTML = compilaSchedaSicura(datiSoprannome.anima);
-        
-        if (document.getElementById('numPersonaSop')) document.getElementById('numPersonaSop').innerText = format(datiSoprannome.persona);
-        if (document.getElementById('descPersonaSop')) document.getElementById('descPersonaSop').innerHTML = compilaSchedaSicura(datiSoprannome.persona);
-        
-        if (document.getElementById('numEspressioneSop')) document.getElementById('numEspressioneSop').innerText = format(datiSoprannome.espressione);
-        if (document.getElementById('descEspressioneSop')) document.getElementById('descEspressioneSop').innerHTML = compilaSchedaSicura(datiSoprannome.espressione);
-
-        if (document.getElementById('sezioneSoprannome')) document.getElementById('sezioneSoprannome').style.display = 'block';
-        
-        testoCopiaGlobale += `\nENERGIA ACQUISITA (SOPRANNOME):\n`;
-        testoCopiaGlobale += `- Anima Soprannome: ${format(datiSoprannome.anima)}\n`;
-        testoCopiaGlobale += `- Persona Soprannome: ${format(datiSoprannome.persona)}\n`;
-        testoCopiaGlobale += `- Espressione Soprannome: ${format(datiSoprannome.espressione)}\n`;
-        
-        haCalcolatoQualcosa = true;
-    } else {
-        if (document.getElementById('sezioneSoprannome')) document.getElementById('sezioneSoprannome').style.display = 'none';
-    }
 
     // Aggiornamento dello stato visivo globale dei Risultati
     const containerPrincipale = document.querySelector('.container');
